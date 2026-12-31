@@ -1,0 +1,31 @@
+---
+import '../styles/tokens.css';
+import '../styles/global.css';
+import brand from '../data/brand.json';
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>页面未找到｜{brand.nameZh}</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body data-pagefind-ignore="all" style="min-block-size:100dvh;display:grid;place-items:center;background:#031433;color:#eef5ff;padding:24px;">
+    <main data-pagefind-ignore="all" style="max-inline-size:480px;text-align:center;padding:36px 28px;border-radius:20px;background:rgba(10,32,76,0.72);border:1px solid rgba(244,193,93,0.4);">
+      <p style="font-size:56px;font-weight:900;color:#f4c15d;line-height:1;">404</p>
+      <h1 style="margin-block-start:12px;font-size:26px;font-weight:800;">页面未找到</h1>
+      <p style="margin-block-start:10px;color:#c9dcf7;font-size:15px;">
+        你访问的页面不存在或已移动。光速云提供流量计算器、七款套餐详情、专题指南、HTML 网站地图与本地站内检索，请从下方入口继续浏览。
+      </p>
+      <div style="margin-block-start:22px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+        <a class="btn-primary" href="/">返回首页</a>
+        <a class="btn-secondary" href="/sitemap/">网站地图</a>
+        <a class="btn-secondary" href="/search/">站内搜索</a>
+        <a class="btn-secondary" href={brand.telegramUrl} rel="noopener noreferrer">联系站长</a>
+      </div>
+    </main>
+  </body>
+</html>

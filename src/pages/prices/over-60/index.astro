@@ -1,0 +1,84 @@
+---
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'included', label: '60元以上覆盖的三款高阶方案' },
+  { id: 'standard-vs-custom', label: '标准高额度与定制询价的本质区别' },
+  { id: 'decision-tips', label: '高预算用户的三项核对原则' },
+];
+
+const faqs = [
+  {
+    question: '为什么 680 元定制套餐参考流量只有 500 GB，比 68 元量子B版还少 68 GB？',
+    answer: '因为两者卖的不是同一种服务形态。量子B版是共享资源池标准月付；定制套餐展示价对应的是全 IPLC、特定原生家宽静态 IP 属性与 1 对 1 协助的独立定制报价参考，不可单纯比流量大小。',
+  },
+  {
+    question: '预算到 150 元/月以上且需求超过 938 GB，怎么走下一步？',
+    answer: '先通过本地流量统计排除误走代理的国内流量；若净需求仍超过 938 GB，请参照定制核对清单联系站长 @XXFF555333 单独确认扩容方案。',
+  },
+];
+---
+
+<SubPageLayout
+  title="60元以上光速云套餐对照｜高额度与定制询价"
+  description="整理光速云月度预算在 60 元以上的三档产品：量子B版（68元/568GB）、无界A版（138元/938GB）与定制套餐（展示价680元/月参考）。"
+  canonicalPath="/prices/over-60/"
+  eyebrow="预算筛选｜≥60元/月"
+  h1="每月预算 60 元以上：高额度与定制档解析"
+  lead="超过 60 元预算区间后，光速云提供了两款大容量常规月付和一款面向业务或专属网络条件的定制询价档。这一区间的关键是区分“买更多流量”还是“买专属配置”。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '60元以上预算' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '量子B版详情', href: '/plans/quantum-b/' },
+    { label: '无界A版详情', href: '/plans/boundless-a/' },
+    { label: '定制套餐详情', href: '/plans/custom/' },
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+  ]}
+>
+  <div class="answer-first">
+    <strong>直接区分：</strong>追求<strong>高额流量池与最低满载单价</strong>，看 <a href="/plans/quantum-b/">量子B版（¥68/月，568 GB）</a> 与 <a href="/plans/boundless-a/">无界A版（¥138/月，938 GB）</a>；追求<strong>特定地区原生静态 IP 或一对一技术协助</strong>，才去了解 <a href="/plans/custom/">定制套餐（展示价 ¥680/月参考）</a>。
+  </div>
+
+  <h2 id="included">60 元以上覆盖的三款高阶方案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">套餐名称</th>
+          <th scope="col">价格与属性</th>
+          <th scope="col">额度与核心卖点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="/plans/quantum-b/">量子B版</a></td>
+          <td>¥68/月（标准月付）</td>
+          <td>568 GB/月，满载单价最低（约 ¥0.120/GB），标注专业客服</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/boundless-a/">无界A版</a></td>
+          <td>¥138/月（标准月付）</td>
+          <td>938 GB/月上限（≠ 无限），标注 7×24 专业运维</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/custom/">定制套餐</a></td>
+          <td>展示价 ¥680/月（定制询价）</td>
+          <td>参考赠送 500 GB/月，全 IPLC 与 1 对 1 技术支持</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="standard-vs-custom">标准高额度与定制询价的本质区别</h2>
+  <p>预算上探到这个量级时，最容易出现的误解就是“贵十倍一定等于流量多十倍”。事实上，常规高额度档位（量子B版、无界A版）靠的是规模化标准池把每 GB 单价压到 0.12–0.15 元；而定制套餐的溢价主要用来承担独享或纯净地区 IP 资源、定制路由配置以及人工一对一部署维护成本。个人高清影音和重度下载完全停留在标准月付轨道即可，不必碰定制档。</p>
+
+  <h2 id="decision-tips">高预算用户的三项核对原则</h2>
+  <ul>
+    <li>看清 938 GB 封顶：即使是最高标准月付无界A版，也不等同于无限流量。</li>
+    <li>看清运维标注差异：量子B版源资料写“专业客服”，无界A版与前两档月付标注“7×24 专业运维”。</li>
+    <li>先做定制询价确认：涉及商业店铺、直播或内网访问前，把带宽承诺、IP 地区、超额收费及部署费全部落实成明确书面答复。</li>
+  </ul>
+  <p>再补充一个高预算档位特有的资金效率建议：如果你目前的预估月需求卡在 580–630 GB 附近，先别急着把月预算从 68 元一口气提到 138 元。先用一周时间检视客户端流量排行，看看是否存在云盘备份或软件大更新走了代理通道——只要清掉这几十 GB 的非必要流量，稳稳留在量子B版一年就能省下整整 840 元。而如果是团队型高强度业务、确需稳定超过 938 GB 或指定纯净静态地址，再带着完整需求清单走定制沟通渠道更为明智。</p>
+</SubPageLayout>

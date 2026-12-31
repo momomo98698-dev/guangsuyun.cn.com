@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "id": "hero-sky-horizon",
+      "path": "src/assets/hero/hero-sky-horizon.webp",
+      "source": "bespoke_ai_generated",
+      "dimensions": "1600x900",
+      "alpha": false,
+      "role": "深蓝星空与低角度发光地平线主视觉背景（无云朵、无文字、无旧版地球）"
+    },
+    {
+      "id": "hero-glass-cloud",
+      "path": "src/assets/cloud/hero-glass-cloud.webp",
+      "source": "bespoke_ai_generated_alpha_extracted",
+      "dimensions": "948x610",
+      "alpha": true,
+      "role": "右侧透明蓝色玻璃云朵主体与金色发光星环"
+    },
+    {
+      "id": "hero-cloud-reflection",
+      "path": "src/assets/cloud/hero-cloud-reflection.webp",
+      "source": "derived_from_hero_glass_cloud",
+      "dimensions": "948x342",
+      "alpha": true,
+      "role": "地平线镜面云朵柔化倒影"
+    },
+    {
+      "id": "logo-mark",
+      "path": "src/assets/logo/logo-mark.webp",
+      "source": "extracted_from_approved_reference_upscaled_4x",
+      "dimensions": "276x167",
+      "alpha": true,
+      "role": "页头与页脚蓝金星环纯图形 Logo"
+    },
+    {
+      "id": "logo-mark-svg",
+      "path": "src/assets/logo/logo-mark.svg",
+      "source": "original_vector_authored",
+      "dimensions": "96x64 viewBox",
+      "alpha": true,
+      "role": "矢量 Logo 与 public/favicon.svg"
+    },
+    {
+      "id": "scenario-light",
+      "path": "src/assets/icons/scenario-light.webp",
+      "source": "extracted_from_approved_reference_upscaled_3x",
+      "dimensions": "324x225",
+      "alpha": true,
+      "role": "轻度使用 3D 蓝金云朵图标"
+    },
+    {
+      "id": "scenario-daily",
+      "path": "src/assets/icons/scenario-daily.webp",
+      "source": "extracted_from_approved_reference_upscaled_3x",
+      "dimensions": "266x263",
+      "alpha": true,
+      "role": "日常使用 3D 蓝金叠层图标"
+    },
+    {
+      "id": "scenario-heavy",
+      "path": "src/assets/icons/scenario-heavy.webp",
+      "source": "extracted_from_approved_reference_upscaled_3x",
+      "dimensions": "263x264",
+      "alpha": true,
+      "role": "大流量需求 3D 蓝金闪电图标"
+    },
+    {
+      "id": "footer-wave-bg",
+      "path": "src/assets/backgrounds/footer-wave-bg.webp",
+      "source": "bespoke_ai_generated_alpha_top",
+      "dimensions": "1556x310",
+      "alpha": true,
+      "role": "页脚深蓝波浪与上下金色流光光轨背景（无文字、无图标）"
+    },
+    {
+      "id": "og-cover",
+      "path": "public/images/og-cover.png",
+      "source": "composited_from_independent_assets",
+      "dimensions": "1200x630",
+      "alpha": false,
+      "role": "Open Graph 社交分享封面图"
+    }
+  ]
+}

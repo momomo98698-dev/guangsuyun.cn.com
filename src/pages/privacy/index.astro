@@ -1,0 +1,52 @@
+---
+import { OFFICIAL_SOURCES } from '../../data/official-sources';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import brand from '../../data/brand.json';
+
+const promoEnabled = process.env.PROMO_ENABLED !== 'false';
+
+const toc = [
+  { id: 'local-calc', label: '本地计算与零上传说明' },
+  { id: 'no-account', label: '无站内账号与支付系统' },
+  { id: 'external-links', label: '外链与推广披露' },
+  { id: 'contact-correction', label: '信息核对与联系边界' },
+];
+---
+
+<SubPageLayout
+  title="隐私与本地计算说明｜光速云官方信息页"
+  description="说明光速云单页与多级信息站的本地计算机制、零用户输入上传原则、无站内账号系统以及外部推广注册链接披露。"
+  canonicalPath="/privacy/"
+  eyebrow="站点与合规｜隐私边界"
+  h1="隐私与本地计算说明"
+  lead="本站严格坚持最小数据原则：你的流量计算输入、滑杆调整、筛选偏好与浏览器环境信息全部停留在本地终端，不会被上传或持久化采集。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '隐私与本地计算说明' }]}
+  toc={toc}
+  pageType="WebPage"
+  relatedLinks={[
+    { label: '返回流量计算器', href: '/#calculator' },
+    { label: '联系与纠错', href: '/contact/' },
+    { label: '常见问题百科', href: '/faq/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.mdnClipboard, OFFICIAL_SOURCES.brandTelegram]}
+>
+  <h2 id="local-calc">本地计算与零上传说明</h2>
+  <p>首页智能流量计算器采用纯客户端 TypeScript 模块运行。当你拖动“每日用量”“使用天数”滑杆，或在高级选项中输入流量倍率、切换计费口径时，所有运算均在当前浏览器标签页内存中即时完成，不向任何服务器发起接口请求。自动化浏览器 E2E 检测已验证，访问及操作全过程产生 0 条未授权外部网络请求。</p>
+
+  <h2 id="no-account">无站内账号与支付系统</h2>
+  <p>本站点（<code>{brand.domain}</code>）不包含注册表单、登录密码框、支付收银台或订单管理系统，也不提供订阅地址解析、账号诊断或节点测速服务。请勿在任何渠道向不明第三方发送你的个人订阅密钥、支付凭证或账户密码。</p>
+
+  <h2 id="external-links">外链与推广披露</h2>
+  <p>页面中仅包含两类明确标注的外部链接：</p>
+  <ul>
+    <li><strong>站长 Telegram 联系入口：</strong><code>{brand.telegramUrl}</code>（<code>{brand.telegramHandle}</code>），用于信息核对、定制咨询与资料纠错。</li>
+    {promoEnabled ? (
+      <li><strong>授权官网注册入口：</strong>标注于首屏「官网注册入口」按钮及指南侧栏，已附带 <code>rel="nofollow sponsored noopener noreferrer"</code> 属性。含推广链接，通过该链接注册可能为本站带来佣金。离开本站进入第三方域名后，其隐私与结算条款由目标站点独立负责。</li>
+    ) : (
+      <li><strong>无推广构建说明：</strong>当前版本已关闭外部推广注册入口开关，全站不包含任何商业推广外链；全部套餐数据与计算逻辑保持一致。</li>
+    )}
+  </ul>
+
+  <h2 id="contact-correction">信息核对与联系边界</h2>
+  <p>本站展示的七款套餐参数来源为项目方于 {brand.confirmedOn} 确认的版本快照，不含第三方统计追踪代码（无 GA、GTM 或百度统计脚本）。如发现文案误写或资料过期，请前往 <a href="/contact/">联系与纠错页</a> 反馈。</p>
+</SubPageLayout>

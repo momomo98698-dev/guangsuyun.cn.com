@@ -1,0 +1,326 @@
+---
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+---
+
+<SubPageLayout
+  title="站内全文检索｜光速云官方信息站"
+  description="在光速云全站已构建的静态文档、七款套餐参数、选型指南与常见问题百科中快速检索关键词，所有检索均在浏览器本地完成。"
+  canonicalPath="/search/"
+  eyebrow="辅助工具｜本地全文检索"
+  h1="站内全文检索"
+  lead="输入套餐名、价格数字、别名（如 147）、计费术语（如 30天刷新、倍率）或排障关键词，浏览器将基于本地静态索引实时返回匹配段落。零查询词上传，无站外追踪。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '站内全文检索' }]}
+  pageType="WebPage"
+  robotsOverride="noindex, nofollow"
+  pagefindIgnore={true}
+  bodyIgnorePagefind={true}
+  relatedLinks={[
+    { label: 'HTML 网站地图', href: '/sitemap/' },
+    { label: '返回流量计算器', href: '/#calculator' },
+    { label: '套餐总览', href: '/plans/' },
+    { label: '常见问题百科', href: '/faq/' },
+  ]}
+>
+  <form id="site-search-form" class="search-form" role="search" aria-label="光速云站内搜索" novalidate>
+    <label for="site-search-input" class="search-label">检索关键词</label>
+    <div class="search-bar">
+      <input
+        id="site-search-input"
+        type="search"
+        name="q"
+        placeholder="试试：光速云、147、30天刷新"
+        autocomplete="off"
+        maxlength="80"
+        class="search-input"
+      />
+      <button type="submit" class="search-submit">搜索</button>
+    </div>
+    <div class="search-chips" aria-label="常用检索示例">
+      <span class="search-chips-label">热搜示例：</span>
+      <button type="button" class="search-chip" data-query="光速云">光速云</button>
+      <button type="button" class="search-chip" data-query="147">147</button>
+      <button type="button" class="search-chip" data-query="30天刷新">30天刷新</button>
+      <button type="button" class="search-chip" data-query="轻量B版">轻量B版</button>
+      <button type="button" class="search-chip" data-query="倍率">倍率</button>
+      <button type="button" class="search-chip" data-query="定制">定制</button>
+    </div>
+  </form>
+
+  <div id="site-search-status" class="search-status" role="status" aria-live="polite">
+    请输入关键词后点击“搜索”或按回车键开始本地检索。
+  </div>
+
+  <ol id="site-search-results" class="search-results" aria-label="检索结果列表"></ol>
+
+  <div class="callout-info" style="margin-block-start:24px;">
+    <strong>隐私与边界说明：</strong>站内检索依托构建期生成的静态 Pagefind 分片索引运行。你的输入字符仅停留在当前标签页内存中，不会被发送到任何第三方服务器。本页面已标注 <code>noindex, nofollow</code>，不会进入 XML 网站地图。
+  </div>
+
+  <style>
+    .search-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-block-end: 18px;
+    }
+    .search-label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-ink-title);
+    }
+    .search-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      flex: 1 1 240px;
+      min-inline-size: 0;
+      min-block-size: 46px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(112, 158, 224, 0.6);
+      background: #ffffff;
+      color: var(--color-ink-title);
+      font-size: 15.5px;
+    }
+    .search-input:focus-visible {
+      outline: 2.5px solid var(--color-brand-blue);
+      outline-offset: 2px;
+      border-color: var(--color-brand-blue);
+    }
+    .search-submit {
+      min-inline-size: 96px;
+      min-block-size: 46px;
+      padding: 10px 20px;
+      border-radius: 12px;
+      border: 0;
+      background: linear-gradient(180deg, #ffecb4 0%, #f4c15d 100%);
+      color: #0b1c3e;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .search-submit:hover {
+      filter: brightness(1.04);
+    }
+    .search-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-chips-label {
+      font-size: 12.5px;
+      color: var(--color-ink-muted);
+    }
+    .search-chip {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(112, 158, 224, 0.45);
+      background: #edf5ff;
+      color: #0d3272;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .search-chip:hover {
+      border-color: var(--color-brand-blue);
+      background: #dfeeff;
+    }
+    .search-status {
+      padding: 12px 15px;
+      border-radius: 12px;
+      background: #f0f6ff;
+      border: 1px solid rgba(154, 190, 232, 0.55);
+      color: #163460;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-block-end: 16px;
+    }
+    .search-status.is-empty {
+      background: #fff6e0;
+      border-color: var(--color-gold-border);
+      color: #4f3607;
+    }
+    .search-results {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .search-results :global(.search-result-card) {
+      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid rgba(154, 190, 232, 0.55);
+      padding: 16px 18px;
+      box-shadow: 0 2px 8px rgba(8, 26, 66, 0.04);
+    }
+    .search-results :global(.search-result-title) {
+      display: inline-block;
+      color: var(--color-brand-blue);
+      font-size: 16.5px;
+      font-weight: 800;
+      text-decoration: none;
+      line-height: 1.4;
+      margin-block-end: 4px;
+    }
+    .search-results :global(.search-result-title:hover) {
+      text-decoration: underline;
+    }
+    .search-results :global(.search-result-url) {
+      display: block;
+      font-size: 12px;
+      color: #56709a;
+      margin-block-end: 6px;
+      word-break: break-all;
+    }
+    .search-results :global(.search-result-excerpt) {
+      margin: 0;
+      font-size: 14px;
+      color: var(--color-ink-body);
+      line-height: 1.68;
+    }
+    .search-results :global(mark) {
+      background: #ffe8a3;
+      color: #081a42;
+      padding: 0 2px;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+  </style>
+
+  <script is:inline type="module">
+    const form = document.getElementById('site-search-form');
+    const input = document.getElementById('site-search-input');
+    const statusEl = document.getElementById('site-search-status');
+    const resultsEl = document.getElementById('site-search-results');
+
+    let pagefindPromise = null;
+    async function loadPagefind() {
+      if (!pagefindPromise) {
+        pagefindPromise = import('/pagefind/pagefind.js')
+          .then(async (mod) => {
+            if (typeof mod.init === 'function') {
+              await mod.init();
+            }
+            return mod;
+          })
+          .catch(() => null);
+      }
+      return pagefindPromise;
+    }
+
+    function decodeHtmlEntities(str) {
+      const txt = document.createElement('textarea');
+      txt.innerHTML = str;
+      return txt.value;
+    }
+
+    function appendSafeHighlightedText(container, rawExcerpt) {
+      const parts = String(rawExcerpt || '').split(/(<mark>[\s\S]*?<\/mark>)/gi);
+      for (const part of parts) {
+        const match = part.match(/^<mark>([\s\S]*?)<\/mark>$/i);
+        if (match) {
+          const mark = document.createElement('mark');
+          mark.textContent = decodeHtmlEntities(match[1].replace(/<[^>]+>/g, ''));
+          container.appendChild(mark);
+        } else {
+          const plain = part.replace(/<[^>]+>/g, '');
+          container.appendChild(document.createTextNode(decodeHtmlEntities(plain)));
+        }
+      }
+    }
+
+    function clearResults() {
+      while (resultsEl.firstChild) resultsEl.removeChild(resultsEl.firstChild);
+    }
+
+    async function runSearch(rawQuery) {
+      const query = String(rawQuery || '').trim();
+      clearResults();
+      statusEl.classList.remove('is-empty');
+
+      if (!query) {
+        statusEl.classList.add('is-empty');
+        statusEl.textContent = '请输入至少一个关键词（如“光速云”“147”或“30天刷新”），空输入不执行检索。';
+        return;
+      }
+
+      statusEl.textContent = `正在检索「${query}」…`;
+      const pf = await loadPagefind();
+      if (!pf) {
+        statusEl.classList.add('is-empty');
+        statusEl.textContent = '当前环境尚未生成本地 Pagefind 索引，请先执行构建命令后再试。';
+        return;
+      }
+
+      try {
+        const search = await pf.search(query);
+        const items = search?.results || [];
+        if (items.length === 0) {
+          statusEl.classList.add('is-empty');
+          statusEl.textContent = `未找到与「${query}」匹配的页面。可尝试缩短关键词（如“轻量B版”“938”“年付”），或前往 HTML 网站地图浏览全部目录。`;
+          return;
+        }
+
+        const limit = Math.min(items.length, 20);
+        const loaded = await Promise.all(items.slice(0, limit).map((r) => r.data()));
+        statusEl.textContent = `共找到 ${items.length} 个匹配页面（当前展示前 ${loaded.length} 条）。`;
+
+        for (const data of loaded) {
+          const li = document.createElement('li');
+          li.className = 'search-result-card';
+
+          const a = document.createElement('a');
+          a.className = 'search-result-title';
+          const safeUrl = typeof data.url === 'string' && data.url.startsWith('/') ? data.url : '/';
+          a.href = safeUrl;
+          a.textContent = data.meta?.title || safeUrl;
+
+          const urlSpan = document.createElement('span');
+          urlSpan.className = 'search-result-url';
+          urlSpan.textContent = safeUrl;
+
+          const p = document.createElement('p');
+          p.className = 'search-result-excerpt';
+          appendSafeHighlightedText(p, data.excerpt || '');
+
+          li.appendChild(a);
+          li.appendChild(urlSpan);
+          li.appendChild(p);
+          resultsEl.appendChild(li);
+        }
+      } catch {
+        statusEl.classList.add('is-empty');
+        statusEl.textContent = `查询「${query}」包含无法解析的字符或暂不可用，请改用纯中文、字母或数字重试。`;
+      }
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = input.value;
+      const nextUrl = new URL(window.location.href);
+      if (val.trim()) nextUrl.searchParams.set('q', val.trim());
+      else nextUrl.searchParams.delete('q');
+      window.history.replaceState({}, '', nextUrl.toString());
+      runSearch(val);
+    });
+
+    document.querySelectorAll('.search-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = btn.getAttribute('data-query') || '';
+        input.value = q;
+        form.dispatchEvent(new Event('submit', { cancelable: true }));
+      });
+    });
+
+    const initialQ = new URLSearchParams(window.location.search).get('q');
+    if (initialQ) {
+      input.value = initialQ;
+      runSearch(initialQ);
+    }
+  </script>
+</SubPageLayout>

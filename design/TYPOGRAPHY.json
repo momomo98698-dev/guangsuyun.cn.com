@@ -1,0 +1,16 @@
+{
+  "fontFamilySans": "\"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+  "fontFamilyNum": "\"SF Pro Display\", \"DIN Alternate\", \"Inter\", \"PingFang SC\", system-ui, sans-serif",
+  "scale": {
+    "heroH1": { "ref778": "88px", "desktop": "104px", "mobile": "56px", "weight": 900, "lineHeight": 1.05 },
+    "heroSubtitle": { "ref778": "27px", "desktop": "31px", "mobile": "19px", "weight": 600 },
+    "sectionH2": { "ref778": "28-32px", "desktop": "33px", "mobile": "22px", "weight": 800 },
+    "gaugeNumber": { "ref778": "42px", "desktop": "44px", "mobile": "32px", "weight": 900 },
+    "resultBar": { "ref778": "20px", "desktop": "19px", "mobile": "15.5px", "weight": 700 },
+    "tableHeader": { "ref778": "19px", "mobile": "15px", "weight": 700 },
+    "tableCell": { "ref778": "19px", "mobile": "14px", "weight": 600 },
+    "faqSummary": { "ref778": "18.5px", "mobile": "16px", "weight": 700 },
+    "footerBrand": { "ref778": "28px", "mobile": "28px", "weight": 800 },
+    "footerContact": { "ref778": "20px", "mobile": "16px", "weight": 600 }
+  }
+}

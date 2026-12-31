@@ -1,0 +1,86 @@
+{
+  "environment": "local-headless-chrome-lab",
+  "distDir": "dist-production",
+  "lcpMs": 0,
+  "lcpTargetMs": 2500,
+  "lcpStatus": "PASS",
+  "cls": 0,
+  "clsTarget": 0.1,
+  "clsStatus": "PASS",
+  "fieldInpStatus": "NOT_RUN",
+  "fieldInpNote": "No real-user CrUX/field telemetry yet (local pre-launch delivery).",
+  "totalTransferKB": 354.1,
+  "requestCount": 14,
+  "resources": [
+    {
+      "type": "stylesheet",
+      "name": "index.D7fzAI7j.css",
+      "bytes": 25210
+    },
+    {
+      "type": "stylesheet",
+      "name": "index.q35jfGFJ.css",
+      "bytes": 14163
+    },
+    {
+      "type": "image",
+      "name": "hero-sky-horizon.BTG5hx59_Z9abpt.webp",
+      "bytes": 39296
+    },
+    {
+      "type": "document",
+      "name": "127.0.0.1:53661",
+      "bytes": 56533
+    },
+    {
+      "type": "image",
+      "name": "hero-glass-cloud.D0lNuF92_Z1H9RLm.webp",
+      "bytes": 153004
+    },
+    {
+      "type": "image",
+      "name": "footer-wave-bg.Do2MsYcn_Z2sBWmh.webp",
+      "bytes": 9232
+    },
+    {
+      "type": "image",
+      "name": "logo-mark.7tMS9qpx_1MX4xk.webp",
+      "bytes": 1208
+    },
+    {
+      "type": "image",
+      "name": "hero-cloud-reflection.Daynfpek_Z4yeci.webp",
+      "bytes": 34696
+    },
+    {
+      "type": "image",
+      "name": "scenario-light.OBikD6sL_Zhmy0t.webp",
+      "bytes": 2172
+    },
+    {
+      "type": "image",
+      "name": "scenario-daily.DBo9d-l3_g5pFX.webp",
+      "bytes": 3250
+    },
+    {
+      "type": "image",
+      "name": "scenario-heavy.Bpgx0QA6_Z2wJhP6.webp",
+      "bytes": 3182
+    },
+    {
+      "type": "script",
+      "name": "TrafficCalculator.astro_astro_type_script_index_0_lang.BVV0wSXG.js",
+      "bytes": 17979
+    },
+    {
+      "type": "image",
+      "name": "logo-mark.7tMS9qpx_Z1nnGmH.webp",
+      "bytes": 1528
+    },
+    {
+      "type": "other",
+      "name": "favicon.svg",
+      "bytes": 1171
+    }
+  ]
+}

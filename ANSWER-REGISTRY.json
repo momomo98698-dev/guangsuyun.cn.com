@@ -1,0 +1,558 @@
+{
+  "generatedOn": "2026-12-30",
+  "totalAnswers": 69,
+  "answers": [
+    {
+      "answerId": "ANS-001-1",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "流量是怎么估算的？",
+      "shortAnswer": "默认按“预计计费流量 = 每日用量 × 使用天数 × 流量倍率”计算。例如默认示例为 5 GB/天 × 30 天 × 1 倍 = 150 GB。若你输入的是已经计费后的流量，请在高级选项中切换口径以免重复乘倍率。所有计算均在本地浏览器完成，不上传任何输入；实际消耗仍可能受节点计费规则及倍率变动影响。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-2",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "月付和年付有什么区别？",
+      "shortAnswer": "月付套餐（极速A版 ¥25/月、流光C版 ¥34/月、量子B版 ¥68/月、无界A版 ¥138/月）按月付费，每 30 天自动刷新对应额度；年付轻量B版为 ¥99/年一次付清（折算约 ¥8.25/月，并非实际月付价格），购买日起每 30 天刷新 69 GB，适合每月用量稳定在 69 GB 以内且愿意一次付清的用户。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-3",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "如何联系站长？",
+      "shortAnswer": "可通过官方唯一登记的 Telegram 联系方式 @XXFF555333（https://t.me/XXFF555333）联系站长咨询套餐详情、超过 938 GB/月的大额需求或定制方案。页面底部同时提供一键复制联系方式按钮。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-4",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "光速云有哪些套餐？",
+      "shortAnswer": "当前项目方确认清单共收录 7 款产品：轻量B版（¥99/年，69 GB/月）、极速A版（¥25/月，168 GB/月）、流光C版（¥34/月，268 GB/月）、量子B版（¥68/月，568 GB/月）、无界A版（¥138/月，938 GB/月）、一次性套餐（¥147/次，共 247 GB）以及定制套餐（展示价 ¥680/月，500 GB/月）。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-5",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "一次性套餐如何计算？",
+      "shortAnswer": "一次性套餐（原始产品名：致敬斯诺克147永久C套餐）售价 ¥147/次，提供总计 247 GB 流量，不是每月 247 GB。每次使用都会从同一份 247 GB 总量中扣减，不按月刷新。产品原名中的“永久”不作为永久服务承诺，具体有效期与叠加规则以实际服务条款为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-6",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "轻量B版的年付价格是多少？",
+      "shortAnswer": "轻量B版为年付套餐，一次付清 ¥99/年，每月额度 69 GB（从购买日起每 30 天刷新）。按 12 个月折算月均约为 ¥8.25，但该套餐不支持以 ¥8.25 单月购买，且原资料注明不参加优惠打折。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-7",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "极速A版和流光C版有什么区别？",
+      "shortAnswer": "两款均为月付套餐、每 30 天自动刷新且原资料均标注全 IEPL 与全节点 1 倍计费。极速A版为 ¥25/月含 168 GB/月；流光C版为 ¥34/月含 268 GB/月。流光C版每月多 ¥9，增加 100 GB 流量额度，更适合预计月用量落在 168–268 GB 之间的用户。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-001-8",
+      "url": "/",
+      "canonicalUrl": "https://guangsuyun.cn.com/",
+      "question": "预计用量超过现有套餐怎么办？",
+      "shortAnswer": "标准月付套餐中额度最高的是无界A版（938 GB/月；“无界”不代表无限流量）。若你的预计月用量超过 938 GB，计算器会提示标准月付套餐额度不足，不会自动把定制套餐视为可覆盖任意流量，建议联系站长 @XXFF555333 确认定制配置与报价。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-002-1",
+      "url": "/billing/",
+      "canonicalUrl": "https://guangsuyun.cn.com/billing/",
+      "question": "同样花 150 元左右，一年买轻量B版还是买一次性套餐更划算？",
+      "shortAnswer": "这取决于消费时间结构。如果每月均匀消耗 50–65 GB、计划稳定使用一整年，轻量B版 99 元可获得最多 12×69=828 GB 的分月可用总额；如果你全年只偶尔用几个星期、总需求不到 247 GB 且不希望每月清零，一次性套餐 147 元更灵活。两者不可直接按月均单价硬排。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-002-2",
+      "url": "/billing/",
+      "canonicalUrl": "https://guangsuyun.cn.com/billing/",
+      "question": "为什么本页提醒“未注明折扣有效期前不作优惠承诺”？",
+      "shortAnswer": "原资料明确注明轻量B版与一次性套餐不支持优惠打折及长期订阅折扣，其余常规月付也仅记录标准标价快照，实际是否叠加优惠、续费是否同价均应以当期结算页为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-004-1",
+      "url": "/faq/",
+      "canonicalUrl": "https://guangsuyun.cn.com/faq/",
+      "question": "为什么本页百科和首页上的三条 FAQ 内容定位不同？",
+      "shortAnswer": "首页仅保留最核心的三条入门短答和五条折叠问答以维持清爽版式；本页则按五大主题扩展条款边界、异常输入处理、结转说明与隐私原则，作为全站最完整的问答核对入口。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-004-2",
+      "url": "/faq/",
+      "canonicalUrl": "https://guangsuyun.cn.com/faq/",
+      "question": "套餐数据最后一次确认时间是什么时候？",
+      "shortAnswer": "当前公开展示的七款套餐价格、周期与流量额度来自项目方于 2026-12-27 确认的 V4.1.1 数据快照；后续若发生调整，以实际结算页和更新后的官方登记信息为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-005-1",
+      "url": "/guide/traffic-selection-pillar/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guide/traffic-selection-pillar/",
+      "question": "这份万字指南中的所有套餐数值依据哪个版本？",
+      "shortAnswer": "全部七款产品名称、标价、周期与额度均统一读取自项目方于 2026-12-27 确认的 JC-001 数据源（V4.1.1），与首页流量计算器及套餐一览表保持单一事实源一致。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-005-2",
+      "url": "/guide/traffic-selection-pillar/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guide/traffic-selection-pillar/",
+      "question": "如果读完全篇依然拿不准选 25 元极速A版还是 99 元轻量B版怎么办？",
+      "shortAnswer": "当你缺乏连续两三个月的历史真实用量记录时，保守做法是先花 25 元购入一期极速A版完成真实周期测量；确认月峰值稳低于 65 GB 且未来一年持续需要后，再评估是否转入年付轻量B版。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-005-3",
+      "url": "/guide/traffic-selection-pillar/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guide/traffic-selection-pillar/",
+      "question": "指南里的场景算例是不是光速云官方统计的用户平均值？",
+      "shortAnswer": "不是。所有算例均为基于常见网络行为码率与体积的规划演示模型，目的是帮读者建立数量级直觉，不代表光速云平台真实用户分布或实测报告。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-006-1",
+      "url": "/guides/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/",
+      "question": "新手第一次查看光速云专题中心，应该先读哪一篇？",
+      "shortAnswer": "建议先用首页流量计算器跑出自己的大概月用量，再根据需求跳转：如果只想快速分清账期差异，阅读《账期规则详解》；如果想把计费原理、七款套餐对比、排查与询价一次性读透，直接进入《万字选型支柱指南》。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-006-2",
+      "url": "/guides/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/",
+      "question": "这些指南里的结论有没有包含第三方测速跑分？",
+      "shortAnswer": "没有。本项目未执行外部节点测速，也不引用未经授权的第三方榜单。文中所有带宽峰值（如 2.5 Gbps）与线路描述（IEPL/IPLC）均明确标注为源资料记载，未经独立实测验证。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-006-3",
+      "url": "/guides/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/",
+      "question": "发现指南中某条套餐规则与实际结算页不一致怎么办？",
+      "shortAnswer": "请通过官方联系页或 Telegram @XXFF555333 反馈具体套餐名与差异截图（切勿发送密码或订阅地址），我们会核实版本并同步更新单一数据源。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-007-1",
+      "url": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "question": "推演三年总支出时，为什么没有把“年付折算优惠”或续费涨价算进去？",
+      "shortAnswer": "因为光速云 2026-12-27 确认的源资料中，轻量B版与一次性套餐明确不支持优惠打折，其他月付套餐也未承诺未来三年固定不变价或长期折扣率。推演表只做当前核实标价的静态等比放大，避免凭空编造未核实的折扣假设。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-007-2",
+      "url": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "question": "如果我一年只稳定使用 4 个月，连续三年下来选极速A版还是一次性套餐更省？",
+      "shortAnswer": "假设每次使用只耗掉 40 GB、三年累计 480 GB，按需买 12 个独立月份极速A版（每次停开无闲置）需 300 元，而买两份一次性套餐（共 494 GB）需 294 元，两者几乎打平但一次性方案少了反复启停的麻烦；如果单月用量冲到 120 GB，还是按需启停极速A版明显更划算。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-007-3",
+      "url": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "question": "轻量B版三年满载理论单价和量子B版接近，那两者能互换吗？",
+      "shortAnswer": "不能。两者虽然满载每 GB 理论标价都约在 0.120 元附近，但轻量B版上限仅 69 GB/月且需全年预付锁期；量子B版上限高达 568 GB/月且按月灵活启停。它们服务的是完全不同体量的需求层级。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-008-1",
+      "url": "/guides/device-and-client-prep/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/device-and-client-prep/",
+      "question": "老款 macOS 10.14 或 Android 4.4 还能使用源资料列出的客户端吗？",
+      "shortAnswer": "源资料客户端入口标注的系统下限为 Android 5.0+、iOS 12.0+、macOS 10.15+ 和 Windows 10+。低于这些版本时可能出现兼容性风险，请以实际客户端发布说明为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-008-2",
+      "url": "/guides/device-and-client-prep/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/device-and-client-prep/",
+      "question": "“不限设备数量”是不是允许把订阅链接发到公开群里大家一起用？",
+      "shortAnswer": "绝对不行。设备数、并发公网 IP 数与账号共享许可属于不同条款维度，公开传播订阅地址既会导致流量瞬间耗尽，也可能触发风控并泄露个人使用凭据。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-009-1",
+      "url": "/guides/light-b-vs-one-time/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/light-b-vs-one-time/",
+      "question": "这两款特殊套餐能叠加页面其他优惠码吗？",
+      "shortAnswer": "不能。V4.1.1 原资料对轻量B版和一次性套餐都明确标注为“不支持优惠打折”，下单预算请直接按 99 元和 147 元准备。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-009-2",
+      "url": "/guides/light-b-vs-one-time/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/light-b-vs-one-time/",
+      "question": "如果我只想留作半年后的出差备用，平时一丁点不用，选哪个？",
+      "shortAnswer": "平时完全不用只等半年后集中用一次时，一次性套餐（共 247 GB）避免了前六个月每月 69 GB 白白刷新浪费；但请提前确认长期未使用的有效期限规则。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-010-1",
+      "url": "/guides/over-limit-and-custom-checklist/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/over-limit-and-custom-checklist/",
+      "question": "为什么定制套餐不直接标出每 100 GB 加收多少钱？",
+      "shortAnswer": "因为定制配置涉及 IPLC 路由、地区 IP 属性、带宽保障以及是否独享等多重变量，没有统一自助单价。所有超额计费与扩容报价均需根据具体业务需求人工核定。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-010-2",
+      "url": "/guides/over-limit-and-custom-checklist/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/over-limit-and-custom-checklist/",
+      "question": "如果我的净月耗是 1,200 GB，可以先买无界A版再叠加其他方案吗？",
+      "shortAnswer": "当前源资料未明确说明多份月付套餐能否在同一账号内叠加或按需重置流量，请直接联系站长确认可行组合，切勿未经核实自行重复下单。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-011-1",
+      "url": "/guides/reset-cycle-30days/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/reset-cycle-30days/",
+      "question": "我 1 月 31 日购买的轻量B版，2 月只有 28 天怎么刷新？",
+      "shortAnswer": "源资料记载轻量B版从购买日起每 30 天自动刷新，具体遇到大小月或闰年时后台是否按严格 720 小时还是自然日顺延，以实际用户面板显示的下次重置时间为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-011-2",
+      "url": "/guides/reset-cycle-30days/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/reset-cycle-30days/",
+      "question": "一次性套餐也会每 30 天刷新吗？",
+      "shortAnswer": "不会。一次性套餐（¥147/次，共 247 GB）不按周期刷新，每次联网消耗都从同一份 247 GB 总量池中扣减，用完即止。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-012-1",
+      "url": "/guides/speed-a-vs-stream-c/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/speed-a-vs-stream-c/",
+      "question": "极速A版和流光C版在节点、线路和倍率上有区别吗？",
+      "shortAnswer": "按 2026-12-27 确认的 V4.1.1 源资料记载，两款均标注全 IEPL、单节点标称峰值 2.5 Gbps、60+ 节点常规地区清单、全节点 1 倍计费及 7×24 专业运维，核心差异集中在价格与月度流量额度。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-012-2",
+      "url": "/guides/speed-a-vs-stream-c/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/speed-a-vs-stream-c/",
+      "question": "计算器刚好算出 150 GB 时，为什么推荐极速A版而不是流光C版？",
+      "shortAnswer": "因为计算器的默认初筛规则是“寻找能完整覆盖需求且价格最低的标准月付档”。150 GB 距离极速A版上限 168 GB 仍有 18 GB 余量，因此优先推荐 25 元极速A版；只有超过 168 GB 时才会切至流光C版。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-013-1",
+      "url": "/guides/traffic-multiplier-math/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/traffic-multiplier-math/",
+      "question": "我从系统网络监控看到用了 10 GB，选了 2 倍节点，应该按多少算？",
+      "shortAnswer": "系统监控记录的是未乘倍率的“实际传输量”。在首页计算器“实际传输量”口径下填入 10 GB 并把倍率设为 2，得出预计计费流量为 20 GB。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-013-2",
+      "url": "/guides/traffic-multiplier-math/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/traffic-multiplier-math/",
+      "question": "如果我直接从商家账单抄来“已消耗 20 GB”，倍率还用填 2 吗？",
+      "shortAnswer": "不能再乘倍率。应把“流量输入口径”切换到“已是计费量（不重复乘倍率）”，这样即便高级选项里倍率仍为 2，系统也会严格保持 20 GB 输出。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-014-1",
+      "url": "/guides/troubleshooting-quota/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/troubleshooting-quota/",
+      "question": "我明明没看视频，为什么两天就少了几十 GB 流量？",
+      "shortAnswer": "常见元凶包括开启全局代理后系统后台自动下载更新（如 macOS/Windows 更新、游戏补丁）、云相册全量上传原图、软件安装包镜像同步，以及部分测速应用连续跑大文件测试。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-014-2",
+      "url": "/guides/troubleshooting-quota/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/troubleshooting-quota/",
+      "question": "遇到节点连不上，能把订阅链接贴给你们帮忙测吗？",
+      "shortAnswer": "不能。本站不读取任何用户账号或订阅链接。请先核对剩余额度、到期时间与系统时间同步情况；若确属服务侧问题，再通过官方联系渠道反馈现象描述。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-015-1",
+      "url": "/guides/usage-estimation-examples/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/usage-estimation-examples/",
+      "question": "为什么表中 2.3 GB/天在 30 天和 31 天下的结论不一样？",
+      "shortAnswer": "轻量B版每月额定 69 GB，按 30 天平均正好是 2.3 GB/天；但遇到需要按自然月 31 天估算时，2.3 × 31 等于 71.3 GB，会小幅超过 69 GB。规划预算时务必按你真实使用的最大周期天数检查余量。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-015-2",
+      "url": "/guides/usage-estimation-examples/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/usage-estimation-examples/",
+      "question": "每天 5.6 GB 刚好等于 168 GB，我应该选极速A版还是流光C版？",
+      "shortAnswer": "按数学公式 5.6 × 30 = 168 GB，极速A版在零误差情况下刚好够用；但实际使用中系统补丁、视频预加载和网页重传很容易产生几个 GB 的波动。如果你长期贴着 160–168 GB 边缘，多付 9 元升至流光C版（268 GB）通常更稳妥。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-015-3",
+      "url": "/guides/usage-estimation-examples/",
+      "canonicalUrl": "https://guangsuyun.cn.com/guides/usage-estimation-examples/",
+      "question": "这张对照表假设的流量倍率是多少？",
+      "shortAnswer": "本表全部数值均基于 1 倍计费（即已计费流量等于实际传输量）计算，与光速云 V4.1.1 源资料中 P01 至 P06 标注的 1× 口径一致。若未来使用到其他高倍率线路，需先用首页计算器调整倍率后再查档。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-016-1",
+      "url": "/plans/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/",
+      "question": "为什么光速云套餐总览要把定制套餐和标准月付分开说明？",
+      "shortAnswer": "定制套餐（展示价 680 元/月，含 500 GB/月参考额度）属于独立询价配置，带宽、地区与计费规则需人工确认，与按固定额度自动刷新的四款标准月付套餐不具备直接等量对比条件，因此单独隔离。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-016-2",
+      "url": "/plans/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/",
+      "question": "在四款标准月付套餐中，用满额度时哪一档每 GB 标价最低？",
+      "shortAnswer": "按源资料标价除以月额度计算，极速A版约 0.149 元/GB，流光C版约 0.127 元/GB，量子B版约 0.120 元/GB，无界A版约 0.147 元/GB。在全部用满额度的前提下，量子B版处于最低位；但实际支出应结合真实消耗量，避免为用不完的额度多付月费。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-016-3",
+      "url": "/plans/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/",
+      "question": "如果我的月度消耗波动非常大，该看哪一类套餐？",
+      "shortAnswer": "当某个月消耗 20 GB、下个月突然用到 200 GB 时，长期按高档月付会产生较多闲置额度。此时可以评估是否以按量扣减的一次性套餐应对波动高峰，或先用极速A版按月观察连续两三个周期的真实账单。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-017-1",
+      "url": "/plans/boundless-a/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/boundless-a/",
+      "question": "如果我每月需要 1,000 GB（约 1 TB），无界A版够不够用？",
+      "shortAnswer": "不够用。无界A版月度上限为明确记载的 938 GB，1,000 GB 会产生约 62 GB 的缺口。此时计算器会提示标准月付套餐额度不足，建议联系站长确认可行方案。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-017-2",
+      "url": "/plans/boundless-a/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/boundless-a/",
+      "question": "无界A版的单位 GB 标价为什么比量子B版略高？",
+      "shortAnswer": "138 ÷ 938 ≈ 0.147 元/GB，略高于量子B版的 0.120 元/GB。这说明从量子B版往上升档主要卖的是“单账号更高封顶容量”，而非单纯压缩每 GB 成本。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-018-1",
+      "url": "/plans/custom/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/custom/",
+      "question": "定制套餐是不是一定包含美国原生家宽静态 IP？",
+      "shortAnswer": "源资料记载商家称提供美国原生家宽 IP、纯净静态 IP（标注非机房广播段、非 IDC 属性），其他地区 IP 类型需逐项确认。本站未执行实测，询价时请要求明确对应地区与独享条件。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-018-2",
+      "url": "/plans/custom/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/custom/",
+      "question": "如果我想买 1000 GB 流量，直接拍展示价 680 元可以吗？",
+      "shortAnswer": "不可以这样假定。680 元/月对应的是“赠送 500 GB/月”的展示参考值，扩大流量额度、带宽保障及部署费用均需向站长单独确认报价。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-019-1",
+      "url": "/plans/light-b/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/light-b/",
+      "question": "轻量B版是否支持使用优惠码折上折？",
+      "shortAnswer": "不支持。源资料明确注明轻量B版属于特殊套餐，不支持优惠打折；标价 ¥99/年为一次付清金额。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-019-2",
+      "url": "/plans/light-b/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/light-b/",
+      "question": "购买轻量B版后如果第 4 个月需要 120 GB 怎么办？",
+      "shortAnswer": "轻量B版每月额度上限固定为 69 GB（从购买日起每 30 天自动刷新），单期 120 GB 会明显超出本档承载能力，因此存在季节性大流量波动的用户更适合标准月付档。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-020-1",
+      "url": "/plans/one-time-147/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/one-time-147/",
+      "question": "一次性套餐是每个月发 247 GB 吗？",
+      "shortAnswer": "绝对不是。247 GB 是 147 元一次付费后获得的全部总流量，不会按月刷新，每次使用都会从这同一份余额中扣减，用完即止。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-020-2",
+      "url": "/plans/one-time-147/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/one-time-147/",
+      "question": "既然原名里写了“永久C套餐”，是不是保证永久有效？",
+      "shortAnswer": "本站明确不将产品原名中的“永久”二字解释为永久服务承诺。原资料表述为按次购买总量用完为止，具体有效期、是否支持多份叠加以及运营变更规则均以实际服务条款为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-021-1",
+      "url": "/plans/quantum-b/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/quantum-b/",
+      "question": "每天消耗 10 GB、一个月 30 天（共 300 GB），该选量子B版吗？",
+      "shortAnswer": "是的。300 GB 超过流光C版的 268 GB 上限，首页计算器会准确匹配量子B版（568 GB/月，¥68/月），并为你留出 268 GB 的充足剩余空间。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-021-2",
+      "url": "/plans/quantum-b/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/quantum-b/",
+      "question": "量子B版的源资料有没有单独写明 7×24 运维？",
+      "shortAnswer": "核对 V4.1.1 源资料发现，极速A版、流光C版和无界A版标注了 7×24 专业运维，而量子B版写的是“专业客服”、未单列 7×24 运维。实际售后响应时间请以官方服务说明为准。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-022-1",
+      "url": "/plans/speed-a/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/speed-a/",
+      "question": "每天稳定用 5.6 GB，极速A版还够用吗？",
+      "shortAnswer": "按 30 天计算，5.6 × 30 = 168 GB，恰好触及极速A版上限。虽然理论上刚好够用，但没有任何安全余量，只要本月遇到系统更新或额外视频浏览就会超额，建议考虑流光C版留出缓冲。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-022-2",
+      "url": "/plans/speed-a/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/speed-a/",
+      "question": "极速A版和轻量B版相比最大的优势是什么？",
+      "shortAnswer": "极速A版首付门槛更低（仅需 25 元/月）、月额度翻倍有余（168 GB 对比 69 GB），非常适合尚不清楚自身真实消耗水平的用户做首月摸底。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-023-1",
+      "url": "/plans/stream-c/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/stream-c/",
+      "question": "我每个月实际只用 175 GB，选极速A版还是流光C版？",
+      "shortAnswer": "175 GB 已经超过极速A版的 168 GB 月度上限，标准月付初筛会直接命中流光C版（268 GB/月，¥34/月），并额外留出 93 GB 安全余量。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-023-2",
+      "url": "/plans/stream-c/",
+      "canonicalUrl": "https://guangsuyun.cn.com/plans/stream-c/",
+      "question": "流光C版的满载单价在四款月付里排第几？",
+      "shortAnswer": "用满 268 GB 时折合每 GB 标价约 0.127 元，仅高于量子B版（约 0.120 元/GB），明显优于极速A版（约 0.149 元/GB）和无界A版（约 0.147 元/GB）。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-024-1",
+      "url": "/prices/over-60/",
+      "canonicalUrl": "https://guangsuyun.cn.com/prices/over-60/",
+      "question": "为什么 680 元定制套餐参考流量只有 500 GB，比 68 元量子B版还少 68 GB？",
+      "shortAnswer": "因为两者卖的不是同一种服务形态。量子B版是共享资源池标准月付；定制套餐展示价对应的是全 IPLC、特定原生家宽静态 IP 属性与 1 对 1 协助的独立定制报价参考，不可单纯比流量大小。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-024-2",
+      "url": "/prices/over-60/",
+      "canonicalUrl": "https://guangsuyun.cn.com/prices/over-60/",
+      "question": "预算到 150 元/月以上且需求超过 938 GB，怎么走下一步？",
+      "shortAnswer": "先通过本地流量统计排除误走代理的国内流量；若净需求仍超过 938 GB，请参照定制核对清单联系站长 @XXFF555333 单独确认扩容方案。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-025-1",
+      "url": "/prices/under-35/",
+      "canonicalUrl": "https://guangsuyun.cn.com/prices/under-35/",
+      "question": "为什么 35 元以内预算页把 99 元/年的轻量B版也放进来？",
+      "shortAnswer": "因为按月折算后轻量B版约为 8.25 元/月，属于低月均预算区间；但我们在表格和正文都明确强调实际下单需一次付清 99 元，不可按 8.25 元单月支付。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-025-2",
+      "url": "/prices/under-35/",
+      "canonicalUrl": "https://guangsuyun.cn.com/prices/under-35/",
+      "question": "25 元极速A版和 34 元流光C版，差 9 元对预算党来说值不值？",
+      "shortAnswer": "如果你真实月耗在 150 GB 以上，非常值——多 9 元直接换来 100 GB 增量空间（0.09 元/GB）；如果长期不到 130 GB，守住 25 元极速A版更精简。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-027-1",
+      "url": "/recommend/backup-onetime/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/backup-onetime/",
+      "question": "我打算把一次性套餐当备用线，一年可能只用 40 GB，会不会过期作废？",
+      "shortAnswer": "源资料表述为按总量扣减、用完为止，不按周期刷新；但本站不把原名里的“永久”解释为永久存续承诺。长期闲置前的有效期限与叠加规则，建议向站长或实际条款核对。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-027-2",
+      "url": "/recommend/backup-onetime/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/backup-onetime/",
+      "question": "如果总需求只有 180 GB 但打算在 25 天内一次用完，选一次性套餐还是流光C版？",
+      "shortAnswer": "集中在一个月内消耗完 180 GB 时，流光C版仅需 34 元（含 268 GB），而一次性套餐需要 147 元（共 247 GB），此时标准月付便宜超过四倍。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-028-1",
+      "url": "/recommend/daily-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/daily-users/",
+      "question": "平时 130 GB 左右，偶尔看剧冲到 180 GB，应该直接选流光C版吗？",
+      "shortAnswer": "建议优先关注流光C版（34 元/月，268 GB/月）。因为多出的 9 元能换回 100 GB 增量空间，避免在出现追剧高峰的那一个月被迫贴线断流。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-028-2",
+      "url": "/recommend/daily-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/daily-users/",
+      "question": "日常用户有没有必要跳过流光C版直接买量子B版？",
+      "shortAnswer": "只要你的峰值很少超过 250 GB，就没有必要跳过。直接买 68 元量子B版会多出一倍固定支出，并带来超过三百 GB 的闲置月额度。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-029-1",
+      "url": "/recommend/heavy-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/heavy-users/",
+      "question": "每天 18 GB × 30 天 = 540 GB，为什么首选量子B版？",
+      "shortAnswer": "540 GB 恰好落在量子B版 568 GB 上限以内，月付只需 68 元且满载单价是四款常规月付里最低的；只有突破 568 GB 后才需升级至无界A版。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-029-2",
+      "url": "/recommend/heavy-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/heavy-users/",
+      "question": "高流量场景下，定制套餐能不能替代无界A版省钱？",
+      "shortAnswer": "不能。定制套餐展示价为 680 元/月（参考 500 GB/月），主要针对专属线路与 IP 属性需求，单看流量规模价格远高于无界A版（138 元/月，938 GB/月）。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-030-1",
+      "url": "/recommend/light-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/light-users/",
+      "question": "每天 2 GB × 30 天 = 60 GB，首页为什么还高亮极速A版？",
+      "shortAnswer": "因为首页默认执行“标准月付初筛”，且不擅自假定用户愿意一次性预付全年费用。在高级选项中将付款周期偏好改为“接受年付”后，系统才会单独把轻量B版列为年付可选方案。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-030-2",
+      "url": "/recommend/light-users/",
+      "canonicalUrl": "https://guangsuyun.cn.com/recommend/light-users/",
+      "question": "每月稳稳只用 35 GB，有必要买极速A版吗？",
+      "shortAnswer": "如果你不确定未来一年会不会长期使用，先花 25 元用一个月极速A版校验真实需求更稳妥；如果确定全年稳定且低于 69 GB/月，转入轻量B版能省下不少年支出。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-031-1",
+      "url": "/sitemap/",
+      "canonicalUrl": "https://guangsuyun.cn.com/sitemap/",
+      "question": "HTML 网站地图和 sitemap.xml 有什么区别？",
+      "shortAnswer": "HTML 网站地图面向真人读者，按核心枢纽、七款套餐、场景筛选、专题指南与站点合规分组浏览；sitemap.xml 面向搜索引擎抓取器，列出所有可索引规范 URL 及其更新日期。",
+      "verifiedOn": "2026-12-27"
+    },
+    {
+      "answerId": "ANS-031-2",
+      "url": "/sitemap/",
+      "canonicalUrl": "https://guangsuyun.cn.com/sitemap/",
+      "question": "为什么站内搜索页和 404 页没有出现在网站地图中？",
+      "shortAnswer": "站内搜索页（/search/）与错误提示页（/404.html）属于辅助系统页面，已明确标注 noindex, nofollow，避免将动态查询空页或报错页混入规范索引集合。",
+      "verifiedOn": "2026-12-27"
+    }
+  ]
+}

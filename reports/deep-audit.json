@@ -1,0 +1,69 @@
+{
+  "generatedOn": "2026-12-30",
+  "distDir": "dist-production",
+  "pagesScanned": 32,
+  "pagesWithSources": 24,
+  "uniqueFaqQuestions": 69,
+  "distinctOgImages": 9,
+  "ogDetails": [
+    {
+      "file": "images/og-billing.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-cost-matrix.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-cover.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-faq.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-guides.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-pillar.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-plans.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-sitemap.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    },
+    {
+      "file": "images/og-usage-table.png",
+      "width": 1200,
+      "height": 630,
+      "format": "png"
+    }
+  ],
+  "gitignoreExcludesPrivate": true,
+  "externalHttpSkipped": true,
+  "externalHttpResults": [],
+  "errorCount": 0,
+  "errors": []
+}

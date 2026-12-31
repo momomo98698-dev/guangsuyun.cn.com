@@ -1,0 +1,54 @@
+{
+  "name": "guangsuyun-landing",
+  "type": "module",
+  "version": "1.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4321",
+    "check": "astro check",
+    "test": "vitest run",
+    "build": "node scripts/build.mjs production",
+    "preview": "node scripts/serve-preview.mjs",
+    "data:validate": "node scripts/validate-data.mjs",
+    "plans:validate": "node scripts/validate-plans.mjs",
+    "test:calculator": "vitest run tests/calculator.test.ts",
+    "test:matcher": "vitest run tests/plan-matcher.test.ts",
+    "test:e2e": "node scripts/e2e-test.mjs",
+    "visual:capture": "node scripts/visual-capture.mjs",
+    "visual:compare": "node scripts/visual-compare.mjs",
+    "visual:report": "node scripts/visual-report.mjs",
+    "test:visual": "npm run visual:capture && npm run visual:compare && npm run visual:report",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "links:audit": "node scripts/links-audit.mjs",
+    "privacy:audit": "node scripts/privacy-audit.mjs",
+    "performance:audit": "node scripts/performance-audit.mjs",
+    "build:preview": "INDEXABLE=false node scripts/build.mjs preview",
+    "build:production": "node scripts/build.mjs production",
+    "build:no-promo": "PROMO_ENABLED=false node scripts/build.mjs no-promo",
+    "search:index": "pagefind --site dist-production",
+    "keywords:build": "node scripts/build-keyword-engine.mjs",
+    "audit:v43": "node scripts/v43-audit.mjs",
+    "audit:deep": "node scripts/deep-audit.mjs",
+    "audit:cwv": "node scripts/cwv-a11y-audit.mjs",
+    "audit:seo-expansion": "node scripts/seo-expansion-e2e.mjs",
+    "review:check": "node scripts/check-review-due.mjs",
+    "release:check": "node scripts/release-check.mjs",
+    "indexnow:dry-run": "node scripts/indexnow.mjs --dry-run"
+  },
+  "dependencies": {
+    "astro": "^5.16.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.6",
+    "pagefind": "^1.6.0",
+    "pixelmatch": "^7.1.0",
+    "playwright-core": "^1.56.1",
+    "pngjs": "^7.0.0",
+    "sharp": "^0.34.5",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

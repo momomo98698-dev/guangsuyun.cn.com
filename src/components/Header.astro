@@ -1,0 +1,98 @@
+---
+import { Image } from 'astro:assets';
+import logoMark from '../assets/logo/logo-mark.webp';
+import brand from '../data/brand.json';
+
+interface Props {
+  isSubPage?: boolean;
+}
+
+const { isSubPage = false } = Astro.props;
+const prefix = isSubPage ? '/' : '';
+---
+
+<header class="site-header is-wide" id="site-header">
+  <div class="container header-inner">
+    <a class="brand-lockup" href={isSubPage ? '/' : '#top'} aria-label={`${brand.nameZh} 首页`}>
+      <Image
+        src={logoMark}
+        alt="光速云蓝金星环标识"
+        class="brand-logo-img"
+        width={56}
+        height={34}
+        loading="eager"
+        decoding="async"
+      />
+      <span class="brand-text-group">
+        <span class="brand-name-zh">{brand.nameZh}</span>
+        <span class="brand-domain">{brand.domain}</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="主导航">
+      <button
+        class="menu-button"
+        type="button"
+        popovertarget="site-menu"
+        popovertargetaction="toggle"
+        aria-controls="site-menu"
+      >
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+        <span>菜单</span>
+      </button>
+
+      <ul id="site-menu" class="site-menu">
+        <li><a href={`${prefix}#calculator`}>流量计算</a></li>
+        <li><a href={`${prefix}#plans`}>套餐</a></li>
+        <li><a href={`${prefix}#faq`}>常见问题</a></li>
+        <li><a href={`${prefix}#contact`}>联系站长</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const header = document.getElementById('site-header');
+  const inner = header?.querySelector<HTMLElement>('.header-inner');
+  const menu = document.getElementById('site-menu');
+
+  function syncNavLayout() {
+    if (!header || !inner || !menu) return;
+    const wasOpen = menu.matches(':popover-open');
+    header.classList.add('is-wide');
+    const fits = window.innerWidth >= 600 && inner.scrollWidth <= inner.clientWidth + 1;
+
+    if (fits) {
+      menu.removeAttribute('popover');
+      header.classList.add('is-wide');
+    } else {
+      header.classList.remove('is-wide');
+      menu.setAttribute('popover', 'auto');
+      if (wasOpen && typeof menu.showPopover === 'function') {
+        try {
+          menu.showPopover();
+        } catch {
+          // ignore if already open
+        }
+      }
+    }
+  }
+
+  if (header && menu) {
+    const ro = new ResizeObserver(syncNavLayout);
+    ro.observe(header);
+    syncNavLayout();
+
+    menu.addEventListener('click', (e) => {
+      if ((e.target as HTMLElement)?.closest('a') && menu.hasAttribute('popover')) {
+        try {
+          menu.hidePopover();
+        } catch {
+          // ignore
+        }
+      }
+    });
+  }
+</script>

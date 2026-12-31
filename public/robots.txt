@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guangsuyun.cn.com/sitemap.xml

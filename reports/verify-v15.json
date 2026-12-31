@@ -1,0 +1,38 @@
+{
+  "cspLine": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'none'; object-src 'none'",
+  "failed": 0,
+  "results": [
+    {
+      "name": "URL preset + 12-month compare",
+      "pass": true,
+      "detail": {
+        "dailyVal": "2",
+        "advOpen": true,
+        "cmpText": "年付 · 轻量B版¥99/年年付一次付清 ¥99（每月 69 GB），折算月均 ¥8.25 并非单月价按需月付（4 个月）¥100仅在活跃的 4 个月续费 极速A版（¥25/月），闲置 8 个月零支出一次性总量包（1 份）¥147按总计 2"
+      }
+    },
+    {
+      "name": "Calculator share URL button feedback",
+      "pass": true,
+      "detail": "已复制本地参数链接：?daily=2&days=30&pref=annual_ok&months=4"
+    },
+    {
+      "name": "Home under strict CSP: 0 console/page errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Pagefind WASM search under strict CSP",
+      "pass": true,
+      "detail": {
+        "hits": 20,
+        "sErrors": []
+      }
+    },
+    {
+      "name": "6-item checklist copy template feedback",
+      "pass": true,
+      "detail": "已复制六项核对模板，请补充数值后再发送（切勿包含密码或订阅链接）。"
+    }
+  ]
+}

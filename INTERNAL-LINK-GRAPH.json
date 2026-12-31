@@ -1,0 +1,7489 @@
+{
+  "generatedOn": "2026-12-30",
+  "totalNodes": 31,
+  "totalEdges": 1458,
+  "deadLinks": 0,
+  "orphanPages": [],
+  "unreachablePages": [],
+  "maxClickDepth": 1,
+  "nodes": [
+    {
+      "route": "/",
+      "inDegree": 253,
+      "outDegree": 31,
+      "depth": 0
+    },
+    {
+      "route": "/billing/",
+      "inDegree": 43,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/contact/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/faq/",
+      "inDegree": 37,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "inDegree": 38,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "inDegree": 33,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/device-and-client-prep/",
+      "inDegree": 36,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/light-b-vs-one-time/",
+      "inDegree": 43,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/over-limit-and-custom-checklist/",
+      "inDegree": 46,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/reset-cycle-30days/",
+      "inDegree": 40,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/speed-a-vs-stream-c/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/traffic-multiplier-math/",
+      "inDegree": 36,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/troubleshooting-quota/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "inDegree": 33,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/",
+      "inDegree": 53,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/boundless-a/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/custom/",
+      "inDegree": 40,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/light-b/",
+      "inDegree": 41,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/one-time-147/",
+      "inDegree": 42,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/quantum-b/",
+      "inDegree": 40,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/speed-a/",
+      "inDegree": 42,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/plans/stream-c/",
+      "inDegree": 39,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/prices/over-60/",
+      "inDegree": 37,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/prices/under-35/",
+      "inDegree": 39,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/privacy/",
+      "inDegree": 35,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/recommend/backup-onetime/",
+      "inDegree": 37,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/recommend/daily-users/",
+      "inDegree": 36,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/recommend/heavy-users/",
+      "inDegree": 36,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/recommend/light-users/",
+      "inDegree": 36,
+      "outDegree": 31,
+      "depth": 1
+    },
+    {
+      "route": "/sitemap/",
+      "inDegree": 30,
+      "outDegree": 31,
+      "depth": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "滚动三十天日历详解"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版与一次性对比"
+    },
+    {
+      "from": "/billing/",
+      "to": "/contact/",
+      "anchor": "站长联系页"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制详解"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性"
+    },
+    {
+      "from": "/billing/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/billing/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/billing/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/billing/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/billing/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/billing/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/billing/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/billing/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/billing/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/billing/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/billing/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/billing/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/billing/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/billing/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/billing/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/contact/",
+      "to": "/privacy/",
+      "anchor": "隐私与本地计算说明"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/contact/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/contact/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/contact/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/contact/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/contact/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/contact/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/contact/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/contact/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/contact/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/contact/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/contact/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/contact/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/contact/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/contact/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径专题"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额核对清单"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/one-time-147/",
+      "anchor": "详情页"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30 天刷新机制详解"
+    },
+    {
+      "from": "/faq/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端准备指南"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/faq/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/faq/",
+      "to": "/privacy/",
+      "anchor": "隐私与本地计算说明"
+    },
+    {
+      "from": "/faq/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/faq/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/faq/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/faq/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/faq/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/faq/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/faq/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/faq/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/faq/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/faq/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/faq/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/faq/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/faq/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/faq/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/faq/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "返回首页计算器"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guide/traffic-selection-pillar/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "《光速云流量计算与七款套餐选型完全指南》"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "进入专题 →"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "进入专题 →"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "查看对比 →"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "查看对比 →"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "光速云多设备与客户端准备指南"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "月用量超过 938 GB 怎么办"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "每日 1 GB 至 50 GB 流量对照表与本地自测法"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "1 至 3 年总成本演化推演矩阵"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "流量消耗偏快与连接异常排查步骤"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "客户端准备指南"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包评估"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版与一次性对比"
+    },
+    {
+      "from": "/guides/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/guides/",
+      "to": "/contact/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/",
+      "to": "/contact/",
+      "anchor": "站长联系与纠错页"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "六项定制核对清单"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算筛选"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算筛选"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/privacy/",
+      "anchor": "隐私与本地计算说明"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/device-and-client-prep/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版（¥99/年）"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐（¥147/次）"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版详情"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐详情"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/light-b-vs-one-time/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查清单"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐详情"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/over-limit-and-custom-checklist/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版详情"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/reset-cycle-30days/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版详情"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版详情"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/speed-a-vs-stream-c/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/traffic-multiplier-math/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/privacy/",
+      "anchor": "隐私与本地计算说明"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/troubleshooting-quota/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "首页智能流量计算器"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐（147 元共 247 GB 总量）"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额核对清单"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30 天刷新机制专题"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "打开首页流量计算器"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年总成本推演"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/guides/usage-estimation-examples/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐详情页"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "首页智能流量计算器"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版与流光C版对比"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/light-b/",
+      "anchor": "查看轻量B版完整说明 →"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/one-time-147/",
+      "anchor": "查看一次性套餐详情 →"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "低频备用评估页"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "流量消耗偏快排查指南"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/boundless-a/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/custom/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐（147 元共 247 GB）"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版与一次性深度对比"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性套餐"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/light-b/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版与一次性对比"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性套餐"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/one-time-147/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/contact/",
+      "anchor": "站长联系入口"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与并发边界说明"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐详情"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/quantum-b/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版（¥34/月，268 GB/月）"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版专题"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/speed-a/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版（¥68/月，568 GB）"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "刷新周期专题"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版详情"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/plans/stream-c/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版（¥68/月，568 GB）"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版（¥138/月，938 GB）"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐（展示价 ¥680/月参考）"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版详情"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐详情"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/prices/over-60/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版（¥25/月，168 GB）"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版（¥34/月，268 GB）"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "一次性总量包评估页"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/prices/under-35/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/contact/",
+      "anchor": "联系与纠错页"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/privacy/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐（¥147/次，共 247 GB）"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐详情"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/recommend/backup-onetime/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版（¥25/月，168 GB/月）"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版（¥34/月，268 GB/月）"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版与流光C版对比专题"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版详情"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版详情"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版 vs 流光C版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/recommend/daily-users/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版（¥68/月）"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版（¥138/月）"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查清单"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版详情"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版详情"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对清单"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/recommend/heavy-users/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "一次性总量包"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版详情"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版详情"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版 vs 一次性"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/recommend/light-users/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "光速云 guangsuyun.cn.com"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "流量计算"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "套餐"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "常见问题"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "联系站长"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "首页"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "带入流量计算器"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "光速云官网｜套餐价格、流量计算器与套餐选择指南"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "光速云流量计算与七款套餐选型完全指南（旗舰支柱）"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/",
+      "anchor": "光速云套餐总览与账期决策中心｜7款套餐对照"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/",
+      "anchor": "光速云使用指南与计费排障专题中心"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/faq/",
+      "anchor": "光速云常见问题百科｜计费、刷新与条款核对"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/billing/",
+      "anchor": "光速云月付、年付与一次性套餐账期规则详解"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/light-b/",
+      "anchor": "光速云轻量B版详情｜99元年付69GB月度刷新解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/speed-a/",
+      "anchor": "光速云极速A版详情｜25元月付168GB额度解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/stream-c/",
+      "anchor": "光速云流光C版详情｜34元月付268GB额度解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/quantum-b/",
+      "anchor": "光速云量子B版详情｜68元月付568GB额度解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/boundless-a/",
+      "anchor": "光速云无界A版详情｜138元月付938GB额度解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/one-time-147/",
+      "anchor": "光速云一次性套餐详情｜147元共247GB总量包解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/custom/",
+      "anchor": "光速云定制套餐详情｜展示价680元月500GB参考解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户怎么选光速云｜每月69GB以内方案分析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常用户怎么选光速云｜69至268GB月付对比"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量用户怎么选光速云｜268至938GB档位解析"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "低频出差与备用场景｜光速云一次性总量包评估"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内光速云套餐对照｜年付折算与月付区别"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上光速云套餐对照｜高额度与定制询价"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "节点流量倍率与已计费口径解析｜避免重复计算"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "购买日起每30天刷新机制｜与自然月1日有何区别"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版99元年付与一次性147元总量包深度对比"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版与流光C版对比｜每月多9元多100GB值不值"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "光速云多设备与客户端准备指南｜系统版本与边界"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "月用量超938GB怎么办｜无界A版边界与定制清单"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "流量消耗偏快与连接异常排查步骤｜本地自查清单"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "每日1GB至50GB流量对照表｜月用量估算与自测法"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "1至3年总成本推演｜年付、月付与一次性怎么算更省"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/privacy/",
+      "anchor": "隐私与本地计算说明｜光速云官方信息页"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/contact/",
+      "anchor": "联系站长与资料纠错入口｜光速云官方信息页"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/sitemap/",
+      "anchor": "HTML网站地图｜光速云全站页面索引"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "返回流量计算器"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/",
+      "anchor": "首页计算器"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guide/traffic-selection-pillar/",
+      "anchor": "万字选型支柱指南"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/",
+      "anchor": "套餐总览"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/",
+      "anchor": "专题指南中心"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/faq/",
+      "anchor": "常见问题百科"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/billing/",
+      "anchor": "账期规则详解"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/light-b/",
+      "anchor": "轻量B版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/speed-a/",
+      "anchor": "极速A版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/stream-c/",
+      "anchor": "流光C版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/quantum-b/",
+      "anchor": "量子B版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/boundless-a/",
+      "anchor": "无界A版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/one-time-147/",
+      "anchor": "一次性套餐"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/plans/custom/",
+      "anchor": "定制套餐"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/light-users/",
+      "anchor": "轻度用户选型"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/daily-users/",
+      "anchor": "日常办公选型"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/heavy-users/",
+      "anchor": "大流量选型"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/recommend/backup-onetime/",
+      "anchor": "备用总量包选型"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/prices/under-35/",
+      "anchor": "35元以内预算"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/prices/over-60/",
+      "anchor": "60元以上预算"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/traffic-multiplier-math/",
+      "anchor": "倍率与计费口径"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/reset-cycle-30days/",
+      "anchor": "30天刷新机制"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/light-b-vs-one-time/",
+      "anchor": "轻量B版vs一次性"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/speed-a-vs-stream-c/",
+      "anchor": "极速A版vs流光C版"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/device-and-client-prep/",
+      "anchor": "多设备与客户端"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/over-limit-and-custom-checklist/",
+      "anchor": "超额与定制核对"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/troubleshooting-quota/",
+      "anchor": "消耗异常排查"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/usage-estimation-examples/",
+      "anchor": "日用量对照表"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "anchor": "多年成本推演"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/privacy/",
+      "anchor": "隐私与边界"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/contact/",
+      "anchor": "联系与纠错"
+    },
+    {
+      "from": "/sitemap/",
+      "to": "/sitemap/",
+      "anchor": "网站地图"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "total": 25,
+  "passed": 25,
+  "failed": 0,
+  "results": [
+    {
+      "id": "01",
+      "name": "5GB × 30天默认示例",
+      "expected": "150GB / 极速A版",
+      "actual": "150GB / 极速A版 / row=JC-001-P03",
+      "status": "PASS"
+    },
+    {
+      "id": "02",
+      "name": "10GB × 30天",
+      "expected": "300GB / 量子B版 / 剩余268GB",
+      "actual": "300GB / 量子B版 / rem268",
+      "status": "PASS"
+    },
+    {
+      "id": "03",
+      "name": "边界值 168 GB",
+      "expected": "极速A版",
+      "actual": "168GB / 极速A版 / row=JC-001-P03",
+      "status": "PASS"
+    },
+    {
+      "id": "04",
+      "name": "边界值 168.01 GB",
+      "expected": "流光C版",
+      "actual": "168.01GB / 流光C版 / row=JC-001-P04",
+      "status": "PASS"
+    },
+    {
+      "id": "05",
+      "name": "边界值 268 GB",
+      "expected": "流光C版",
+      "actual": "268GB / 流光C版 / row=JC-001-P04",
+      "status": "PASS"
+    },
+    {
+      "id": "06",
+      "name": "边界值 268.01 GB",
+      "expected": "量子B版",
+      "actual": "268.01GB / 量子B版 / row=JC-001-P05",
+      "status": "PASS"
+    },
+    {
+      "id": "07",
+      "name": "边界值 568 GB",
+      "expected": "量子B版",
+      "actual": "568GB / 量子B版 / row=JC-001-P05",
+      "status": "PASS"
+    },
+    {
+      "id": "08",
+      "name": "边界值 568.01 GB",
+      "expected": "无界A版",
+      "actual": "568.01GB / 无界A版 / row=JC-001-P06",
+      "status": "PASS"
+    },
+    {
+      "id": "09",
+      "name": "边界值 938 GB",
+      "expected": "无界A版",
+      "actual": "938GB / 无界A版 / row=JC-001-P06",
+      "status": "PASS"
+    },
+    {
+      "id": "10",
+      "name": "边界值 938.01 GB",
+      "expected": "现有标准月付套餐额度不足",
+      "actual": "938.01GB / 现有标准月付套餐额度不足 / row=null",
+      "status": "PASS"
+    },
+    {
+      "id": "11",
+      "name": "输入 0 GB 不强制推荐",
+      "expected": "无需求 / row=null",
+      "actual": "无需求 / 当前没有预计流量需求 / row=null",
+      "status": "PASS"
+    },
+    {
+      "id": "12",
+      "name": "负数/空白/非数字/极值校验",
+      "expected": "无 NaN/Infinity 且提示错误",
+      "actual": "全部正确拦截",
+      "status": "PASS"
+    },
+    {
+      "id": "13",
+      "name": "年付99元折算8.25元与首付说明",
+      "expected": "含 99 / 8.25 / 不支持单月支付",
+      "actual": "字段完整",
+      "status": "PASS"
+    },
+    {
+      "id": "14",
+      "name": "一次性147元总量247GB",
+      "expected": "不含247 GB/月",
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "15",
+      "name": "倍率与已计费口径防重复乘倍率",
+      "expected": "actual=20GB, billed=20GB",
+      "actual": "actual=20, billed=20",
+      "status": "PASS"
+    },
+    {
+      "id": "16",
+      "name": "7款产品名称与顺序",
+      "expected": "轻量B版/极速A版/流光C版/量子B版/无界A版/一次性套餐/定制套餐",
+      "actual": "轻量B版/极速A版/流光C版/量子B版/无界A版/一次性套餐/定制套餐",
+      "status": "PASS"
+    },
+    {
+      "id": "17",
+      "name": "500GB不自动匹配定制套餐",
+      "expected": "量子B版 (JC-001-P05)",
+      "actual": "量子B版 (JC-001-P05)",
+      "status": "PASS"
+    },
+    {
+      "id": "18",
+      "name": "页面锚点可定位",
+      "expected": "4个主锚点均存在",
+      "actual": "全部存在",
+      "status": "PASS"
+    },
+    {
+      "id": "19",
+      "name": "FAQ键盘展开/关闭",
+      "expected": "open!=null then null",
+      "actual": "opened=true, closed=true",
+      "status": "PASS"
+    },
+    {
+      "id": "20",
+      "name": "站长联系 @XXFF555333 与复制反馈",
+      "expected": "含 @XXFF555333 与反馈文字",
+      "actual": "true / 已复制：@XXFF555333",
+      "status": "PASS"
+    },
+    {
+      "id": "21",
+      "name": "规范域名 guangsuyun.cn.com",
+      "expected": "页面展示且正确",
+      "actual": "true",
+      "status": "PASS"
+    },
+    {
+      "id": "22",
+      "name": "禁用JS可读静态套餐/公式/FAQ",
+      "expected": "含 极速A版 / ¥25/月 / 预计计费流量",
+      "actual": "静态完整",
+      "status": "PASS"
+    },
+    {
+      "id": "23",
+      "name": "减少动态效果下核心功能正常",
+      "expected": "300GB",
+      "actual": "300",
+      "status": "PASS"
+    },
+    {
+      "id": "24",
+      "name": "无登录/注册/支付/订单接口",
+      "expected": "全部 false",
+      "actual": "{\"hasPass\":false,\"hasCheckout\":false,\"hasFormAction\":false}",
+      "status": "PASS"
+    },
+    {
+      "id": "25",
+      "name": "无未授权外部网络数据传输",
+      "expected": "0 条外部请求",
+      "actual": "0 条 (0 console errors)",
+      "status": "PASS"
+    }
+  ]
+}

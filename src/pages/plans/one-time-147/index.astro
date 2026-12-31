@@ -1,0 +1,86 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P01')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'name-clarification', label: '原始产品名“永久”字样风险提示' },
+  { id: 'total-pool', label: '共247GB总量池如何扣减' },
+  { id: 'unit-math', label: '为什么不能与月付做月均排名' },
+  { id: 'best-scenarios', label: '最能发挥价值的低频场景' },
+];
+
+const faqs = [
+  {
+    question: '一次性套餐是每个月发 247 GB 吗？',
+    answer: '绝对不是。247 GB 是 147 元一次付费后获得的全部总流量，不会按月刷新，每次使用都会从这同一份余额中扣减，用完即止。',
+  },
+  {
+    question: '既然原名里写了“永久C套餐”，是不是保证永久有效？',
+    answer: '本站明确不将产品原名中的“永久”二字解释为永久服务承诺。原资料表述为按次购买总量用完为止，具体有效期、是否支持多份叠加以及运营变更规则均以实际服务条款为准。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云一次性套餐详情｜147元共247GB总量包解析"
+  description="光速云一次性套餐（JC-001-P01，原名致敬斯诺克147永久C套餐）核实参数：147元/次、共247GB总量扣减，禁止误解为每月流量或永久服务承诺。"
+  canonicalPath="/plans/one-time-147/"
+  eyebrow="套餐详情｜JC-001-P01"
+  h1="光速云 · 一次性套餐"
+  lead="按总量一次性交付的特别方案（原始产品名：致敬斯诺克147永久C套餐），售价 ¥147/次、总计 247 GB。它不参与周期自动刷新，也不与月付档做月均价格排名。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '一次性套餐' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '备用总量包选型', href: '/recommend/backup-onetime/' },
+    { label: '轻量B版 vs 一次性套餐', href: '/guides/light-b-vs-one-time/' },
+    { label: '账期规则详解', href: '/billing/' },
+    { label: '套餐总览', href: '/plans/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.rfc3339]}
+  planId="JC-001-P01"
+  calcHref="/?daily=0.7&days=30&pref=one_time_check#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>一次性套餐售价 <strong>¥147/次</strong>，提供<strong>总计 247 GB</strong> 流量池（折合单价约 <strong>0.595 元/GB</strong>）。每次使用都扣减同一份 247 GB 余额，<strong>不是每月 247 GB</strong>，且不支持优惠打折及长期订阅折扣。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 原始名</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>表格展示名</td><td>{plan.displayName}</td></tr>
+        <tr><td>价格与账期</td><td>{plan.priceDisplay}（{plan.billingLabel}，一次性支付）</td></tr>
+        <tr><td>流量与刷新方式</td><td>{plan.trafficDisplay}（非月流量），{plan.resetPolicy}</td></tr>
+        <tr><td>有效期客观表述</td><td>{plan.validity}</td></tr>
+        <tr><td>折扣例外规则</td><td>{plan.renewal}</td></tr>
+        <tr><td>线路与地区摘要</td><td>{plan.lineNote}；{plan.regionNote}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="name-clarification">原始产品名“永久”字样风险提示</h2>
+  <p>“致敬斯诺克147永久C套餐”这个名称来源于台球满分 147 分的梗，定价也正好呼应 147 元。站在严谨的消费者信息披露立场，本站首页表格直接显示为中性的“一次性套餐”，并在此单独提示两层边界：第一，“永久”属于产品原始营销命名，绝不构成第三方或运营方不可变更的永久存续保证；第二，购买前如有叠加多包、是否允许长期闲置等疑问，应向客服核实最新单项条款。</p>
+
+  <h2 id="total-pool">共 247 GB 总量池如何扣减</h2>
+  <p>跟周期套餐每三十天重置一次不同，一次性套餐像一张储值流量卡：假如你一月份用了 18 GB，二月份出差用了 42 GB，三到五月一次都没打开，到了六月份余额池依然还剩 <code>247 - 18 - 42 = 187 GB</code>（前提是服务处于正常有效状态）。这种机制最大的爽点在于<strong>彻底告别“月初清零浪费焦虑”</strong>——你不需要卡着 30 天到期日赶着下载东西，也不用在不需要的月份继续续费。</p>
+
+  <h2 id="unit-math">为什么不能与月付做月均排名</h2>
+  <p>单看数字，<code>147 ÷ 247 ≈ 0.595 元/GB</code>，是量子B版满载单价的近五倍，是极速A版满载单价的四倍。但这并不意味着一次性套餐“坑”。周期套餐的低单价依赖于<strong>你在每 30 天内把大部分额度真正用掉</strong>；如果一年 12 个月里你有 9 个月处于闲置状态，那周期套餐的真实单价反而会飙升。正因统计分母与时间假设完全不同，首页计算器只在用户切换到“按总量对照一次性套餐”时才单独核对 247 GB 够不够用，从不把它放进月付排行榜里混排。</p>
+
+  <h2 id="best-scenarios">最能发挥价值的低频场景</h2>
+  <p>源资料非常恰当地概括了它的定位：<strong>偶尔出差、临时查资料或留作第二条备用线路</strong>。比如主宽带临时维护时顶替几天办公查询、假期带平板短途旅行十余天，或者一年仅需要几次集中拉取海外公开文档。相反，如果你打算天天把它当主力看高清视频，两个月就能把 247 GB 耗光，那花 147 元只换来不到两个月体验，远不如直接买两期流光C版（68 元共 536 GB）划算。更多横比请参阅 <a href="/guides/light-b-vs-one-time/">轻量B版与一次性对比</a>。</p>
+</SubPageLayout>

@@ -1,0 +1,61 @@
+{
+  "reference": {
+    "path": "design/reference/homepage-approved.png",
+    "width": 778,
+    "height": 2021
+  },
+  "actual": {
+    "path": "screenshots/capture-ref-778.png",
+    "width": 778,
+    "height": 2021
+  },
+  "comparedHeight": 2021,
+  "heightDeltaPx": 0,
+  "mismatchedPixels": 408060,
+  "pixelMatchPct": 74.05,
+  "ssim": 0.5129,
+  "regions": [
+    {
+      "region": "header",
+      "yRange": "0-68",
+      "ssim": 0.6788,
+      "pixelMatchPct": 87.03
+    },
+    {
+      "region": "hero",
+      "yRange": "68-476",
+      "ssim": 0.3514,
+      "pixelMatchPct": 55.97
+    },
+    {
+      "region": "calculator",
+      "yRange": "476-868",
+      "ssim": 0.5362,
+      "pixelMatchPct": 71.1
+    },
+    {
+      "region": "plans",
+      "yRange": "868-1380",
+      "ssim": 0.5199,
+      "pixelMatchPct": 81.99
+    },
+    {
+      "region": "scenarios",
+      "yRange": "1380-1560",
+      "ssim": 0.6312,
+      "pixelMatchPct": 81.3
+    },
+    {
+      "region": "faq",
+      "yRange": "1560-1842",
+      "ssim": 0.6008,
+      "pixelMatchPct": 88.91
+    },
+    {
+      "region": "footer",
+      "yRange": "1842-2021",
+      "ssim": 0.4279,
+      "pixelMatchPct": 63.38
+    }
+  ]
+}

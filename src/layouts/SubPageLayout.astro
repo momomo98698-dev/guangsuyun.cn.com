@@ -1,0 +1,303 @@
+---
+import '../styles/tokens.css';
+import '../styles/global.css';
+import '../styles/responsive.css';
+import '../styles/animations.css';
+import '../styles/subpage.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import brand from '../data/brand.json';
+import plansJson from '../data/plans.json';
+import type { PlanRecord } from '../lib/validation';
+
+interface TocItem {
+  id: string;
+  label: string;
+}
+
+interface CrumbItem {
+  label: string;
+  href?: string;
+}
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  eyebrow?: string;
+  h1: string;
+  lead: string;
+  breadcrumbs: CrumbItem[];
+  toc?: TocItem[];
+  faqs?: FaqItem[];
+  lastmod?: string;
+  publishedOn?: string;
+  pageType?: 'Article' | 'CollectionPage' | 'FAQPage' | 'WebPage';
+  relatedLinks?: Array<{ label: string; href: string }>;
+  ogImage?: string;
+  sources?: Array<{ label: string; url: string; note: string }>;
+  planId?: string;
+  calcHref?: string;
+  robotsOverride?: string;
+  pagefindIgnore?: boolean;
+  bodyIgnorePagefind?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  eyebrow = '光速云 JC-001 独立资料页',
+  h1,
+  lead,
+  breadcrumbs,
+  toc = [],
+  faqs = [],
+  lastmod = '2026-12-30',
+  publishedOn = '2026-12-30',
+  pageType = 'Article',
+  relatedLinks = [],
+  ogImage,
+  sources = [],
+  planId,
+  calcHref = '/#calculator',
+  robotsOverride,
+  pagefindIgnore = false,
+  bodyIgnorePagefind = false,
+} = Astro.props;
+
+const isIndexable = process.env.INDEXABLE !== 'false';
+const promoEnabled = process.env.PROMO_ENABLED !== 'false';
+const robotsContent = robotsOverride ?? (isIndexable ? 'index, follow' : 'noindex, nofollow');
+const canonicalUrl = new URL(canonicalPath, brand.canonicalUrl).toString();
+const fullTitle = title.includes('光速云') ? title : `${title}｜光速云`;
+const resolvedOgImage = ogImage ? new URL(ogImage, brand.canonicalUrl).toString() : brand.seo.ogImage;
+
+const graph: Record<string, unknown>[] = [
+  {
+    '@type': 'Organization',
+    '@id': `${brand.canonicalUrl}#organization`,
+    name: brand.nameZh,
+    alternateName: brand.nameEn,
+    url: brand.canonicalUrl,
+    sameAs: [brand.telegramUrl],
+  },
+  {
+    '@type': 'WebSite',
+    '@id': `${brand.canonicalUrl}#website`,
+    url: brand.canonicalUrl,
+    name: `${brand.nameZh}官网`,
+    inLanguage: 'zh-CN',
+    publisher: { '@id': `${brand.canonicalUrl}#organization` },
+  },
+  {
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: breadcrumbs.map((crumb, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: crumb.label,
+      item: crumb.href ? new URL(crumb.href, brand.canonicalUrl).toString() : canonicalUrl,
+    })),
+  },
+  {
+    '@type': pageType,
+    '@id': `${canonicalUrl}#main`,
+    url: canonicalUrl,
+    name: fullTitle,
+    headline: h1,
+    description,
+    inLanguage: 'zh-CN',
+    ...(pageType === 'Article' ? { datePublished: publishedOn } : {}),
+    dateModified: lastmod,
+    isPartOf: { '@id': `${brand.canonicalUrl}#website` },
+    author: { '@id': `${brand.canonicalUrl}#organization` },
+    publisher: { '@id': `${brand.canonicalUrl}#organization` },
+  },
+];
+
+if (planId) {
+  const matchedPlan = (plansJson as PlanRecord[]).find((p) => p.planId === planId);
+  if (matchedPlan) {
+    graph.push({
+      '@type': 'Product',
+      '@id': `${canonicalUrl}#product`,
+      name: `${brand.nameZh} ${matchedPlan.displayName}`,
+      alternateName: matchedPlan.name !== matchedPlan.displayName ? matchedPlan.name : undefined,
+      sku: matchedPlan.planId,
+      brand: { '@id': `${brand.canonicalUrl}#organization` },
+      description: matchedPlan.usageNote ?? `${matchedPlan.displayName}，${matchedPlan.trafficDisplay}`,
+      offers: {
+        '@type': 'Offer',
+        price: matchedPlan.price,
+        priceCurrency: matchedPlan.currency,
+        url: canonicalUrl,
+        description: matchedPlan.custom
+          ? `展示价 ${matchedPlan.priceDisplay}，实际报价需联系站长确认`
+          : `${matchedPlan.priceDisplay}，${matchedPlan.trafficDisplay}`,
+      },
+    });
+  }
+}
+
+if (faqs.length > 0) {
+  graph.push({
+    '@type': 'FAQPage',
+    '@id': `${canonicalUrl}#faq`,
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
+
+const schemaJson = { '@context': 'https://schema.org', '@graph': graph };
+const hasSidebar = toc.length > 0;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title={`${brand.nameZh}指南订阅`} href="/rss.xml" />
+    <meta name="theme-color" content="#031433" />
+
+    <meta property="og:type" content={pageType === 'Article' ? 'article' : 'website'} />
+    <meta property="og:locale" content={brand.seo.locale} />
+    <meta property="og:site_name" content={brand.nameZh} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={resolvedOgImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={resolvedOgImage} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(schemaJson)}></script>
+  </head>
+  <body class="subpage-body" id="top" data-pagefind-ignore={bodyIgnorePagefind ? 'all' : undefined}>
+    <a class="skip-link" href="#main-content">跳到正文</a>
+    <Header isSubPage={true} />
+
+    <section class="subpage-hero">
+      <div class="container">
+        <nav class="breadcrumb-nav" aria-label="面包屑导航">
+          {breadcrumbs.map((crumb, idx) => (
+            <>
+              {idx > 0 && <span aria-hidden="true">/</span>}
+              {crumb.href ? (
+                <a href={crumb.href}>{crumb.label}</a>
+              ) : (
+                <span aria-current="page">{crumb.label}</span>
+              )}
+            </>
+          ))}
+        </nav>
+        <p class="subpage-eyebrow">{eyebrow}</p>
+        <h1 class="subpage-h1">{h1}</h1>
+        <p class="subpage-lead">{lead}</p>
+        <div class="subpage-meta">
+          <span>资料核实日期：{brand.confirmedOn}</span>
+          <span>页面更新日期：{lastmod}</span>
+          <span>品牌实体：{brand.brandId}</span>
+        </div>
+      </div>
+    </section>
+
+    <main id="main-content" class="container subpage-shell" data-pagefind-ignore={pagefindIgnore ? 'all' : undefined}>
+      <div class:list={['subpage-layout', { 'has-sidebar': hasSidebar }]}>
+        {hasSidebar && (
+          <aside class="toc-sidebar" aria-label="本页目录与快捷入口">
+            <p class="toc-title">本页目录</p>
+            <ul class="toc-list">
+              {toc.map((item) => (
+                <li><a href={`#${item.id}`}>{item.label}</a></li>
+              ))}
+            </ul>
+            <div class="sidebar-cta-box">
+              <a class="sidebar-cta-link is-outline" href={calcHref}>带入流量计算器</a>
+              <a class="sidebar-cta-link is-outline" href="/search/">站内全文检索</a>
+              {promoEnabled && (
+                <>
+                  <a
+                    class="sidebar-cta-link is-primary"
+                    href={brand.registerUrl}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                  >官网注册入口</a>
+                  <p class="disclosure-micro">含推广链接，通过链接注册可能为本站带来佣金。关闭推广不影响本文核算逻辑。</p>
+                </>
+              )}
+            </div>
+          </aside>
+        )}
+
+        <article class="article-card">
+          <div class="article-prose">
+            <slot />
+          </div>
+
+          {faqs.length > 0 && (
+            <section class="subpage-faq" aria-labelledby="subpage-faq-title">
+              <h2 id="subpage-faq-title" style="margin:0 0 8px;border:0;padding:0;font-size:20px;color:var(--color-ink-title);">本页常见问答</h2>
+              {faqs.map((faq) => (
+                <details class="faq-item">
+                  <summary>
+                    <span>{faq.question}</span>
+                    <span class="faq-plus" aria-hidden="true"></span>
+                  </summary>
+                  <div class="faq-answer">
+                    <p>{faq.answer}</p>
+                  </div>
+                </details>
+              ))}
+            </section>
+          )}
+
+          {sources.length > 0 && (
+            <section class="sources-box" aria-label="参考标准与官方来源" data-pagefind-ignore="all">
+              <h2>参考标准与官方来源</h2>
+              <ul class="sources-list">
+                {sources.map((src) => (
+                  <li>
+                    <a href={src.url} target="_blank" rel="noopener noreferrer">{src.label}</a>
+                    <span class="source-note"> — {src.note}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {relatedLinks.length > 0 && (
+            <section class="related-links-box" aria-label="延伸阅读与相关页面">
+              <h2>延伸阅读与相关入口</h2>
+              <div class="related-links-grid">
+                {relatedLinks.map((lnk) => (
+                  <a class="related-chip" href={lnk.href}>{lnk.label}</a>
+                ))}
+              </div>
+            </section>
+          )}
+        </article>
+      </div>
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,91 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P02')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'annual-warning', label: '8.25元折算与99元首付区别' },
+  { id: 'network-diff', label: 'IPLC线路与地区差异' },
+  { id: 'who-fits', label: '适合与不适合人群' },
+  { id: 'compare-next', label: '与极速A版及一次性对比' },
+];
+
+const faqs = [
+  {
+    question: '轻量B版是否支持使用优惠码折上折？',
+    answer: '不支持。源资料明确注明轻量B版属于特殊套餐，不支持优惠打折；标价 ¥99/年为一次付清金额。',
+  },
+  {
+    question: '购买轻量B版后如果第 4 个月需要 120 GB 怎么办？',
+    answer: '轻量B版每月额度上限固定为 69 GB（从购买日起每 30 天自动刷新），单期 120 GB 会明显超出本档承载能力，因此存在季节性大流量波动的用户更适合标准月付档。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云轻量B版详情｜99元年付69GB月度刷新解析"
+  description="光速云轻量B版（JC-001-P02）完整核实参数：99元一次付清全年、每月69GB购买日起每30天刷新、折算8.25元并非月付价格及全IPLC节点说明。"
+  canonicalPath="/plans/light-b/"
+  eyebrow="套餐详情｜JC-001-P02"
+  h1="光速云 · 轻量B版"
+  lead="面向全年低波动轻量需求设计的年付套餐。一次付清 ¥99 获得连续十二个 30 天刷新周期，每期固定 69 GB 月度额度，不参加额外折扣活动。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '轻量B版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '轻量B版 vs 一次性套餐', href: '/guides/light-b-vs-one-time/' },
+    { label: '轻度用户选型', href: '/recommend/light-users/' },
+    { label: '35元以内预算', href: '/prices/under-35/' },
+    { label: '30天刷新机制', href: '/guides/reset-cycle-30days/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.rfc3339, OFFICIAL_SOURCES.nistBinary]}
+  planId="JC-001-P02"
+  calcHref="/?daily=2&days=30&pref=annual_ok#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>轻量B版实际首付为 <strong>¥99/年</strong>，折合月均 <strong>8.25 元</strong>（非单月可购价），每月额度 <strong>69 GB</strong>（约每天 2.3 GB）。只有当你能接受全年资金一次性支出、且最高单月用量稳稳低于 69 GB 时，它才会出现在首页计算器的“年付可选方案”里。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>实际首付 / 账期</td><td>¥{plan.firstPayment} / {plan.billingLabel}（一次付清）</td></tr>
+        <tr><td>折算月均参考</td><td>¥{plan.monthlyEquivalent?.toFixed(2)}/月（仅作财务折算，不支持月付）</td></tr>
+        <tr><td>月度流量与刷新</td><td>{plan.trafficDisplay}，{plan.resetPolicy}</td></tr>
+        <tr><td>线路与标称峰值</td><td>{plan.lineNote}</td></tr>
+        <tr><td>地区清单摘录</td><td>{plan.regionNote}</td></tr>
+        <tr><td>优惠与打折资格</td><td>{plan.renewal}</td></tr>
+        <tr><td>未明示字段（结转）</td><td>未明确承诺跨周期结转，按保守清零估算</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="annual-warning">8.25 元折算与 99 元首付的区别</h2>
+  <p>很多初次对比年付档的读者会把“8.25 元”直接填入自己的月预算表格，甚至误以为第一个月只需要付 8.25 元试用。这是选购轻量B版时最需要提前划清的红线：你的银行卡或支付账单在下单当下会产生完整 <strong>99 元</strong>的支出。只有当你实际把十二个三十天周期全部用完，平均到每个月的摊销成本才会落在 8.25 元。</p>
+  <p>如果只用了半年就停止使用，真实成本就变成每月 16.5 元；如果仅仅用了一个月就不合需求，等效单月支出则是 99 元，将近四倍于标准月付入门档极速A版（25 元/月）。因此，对服务体验尚无把握的纯新用户，往往值得先掏 25 元跑一个月极速A版确认真实兼容性与消耗水平，再考虑是否转入年付。</p>
+
+  <h2 id="network-diff">IPLC 线路与地区差异</h2>
+  <p>翻看七款产品的源资料明细会发现一个很容易被忽略的细节：四款常规月付和一次性套餐标注的是全 IEPL 接入，而轻量B版（以及定制套餐）单独标注为<strong>全 IPLC</strong>，且节点分布里台湾标注为 10 个、额外列出了韩国与阿根廷节点（其余地区清单包含香港、日本、新加坡、美国以及马来西亚、越南、菲律宾、泰国、印度、德国、法国、英国等，有明确数字地区合计 64 个）。不过必须客观提示：这些线路与地区数量均系商家源资料描述，未经本站独立测速或在线探测验证，不能凭“IPLC”字样直接断言晚高峰表现优于 IEPL。</p>
+
+  <h2 id="who-fits">适合与不适合人群</h2>
+  <ul>
+    <li><strong>适合人群：</strong>每天主要进行文字检索、邮箱办公、即时通讯、轻量网页阅读或偶发短视频浏览，月均值长期落在 30–55 GB 区间、峰值很少突破 65 GB，且希望一次性付完全年省去每月续费动作的用户。</li>
+    <li><strong>不适合人群：</strong>频繁观看 4K 流媒体、需要下载游戏更新包或大体积镜像文件、对资金流动性敏感只接受单月试用的用户，以及全年只出门旅行两三次、其余月份几乎零消耗的人群。</li>
+  </ul>
+
+  <h2 id="compare-next">与极速A版及一次性对比</h2>
+  <p>如果你每月正好需要 60 GB 左右且愿意长期持有，连续一年买极速A版的总价是 300 元，轻量B版仅需 99 元，节省空间达到 201 元。但如果你的需求并非按月均匀分布，而是集中在寒暑假或个别出差周里累计消耗 150–220 GB，那么每月 69 GB 的固定节奏反而是掣肘——此时应优先转看 <a href="/plans/one-time-147/">一次性套餐（147 元共 247 GB）</a>，或精读专题 <a href="/guides/light-b-vs-one-time/">轻量B版与一次性深度对比</a>。</p>
+</SubPageLayout>

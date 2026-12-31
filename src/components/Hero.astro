@@ -1,0 +1,123 @@
+---
+import { Image } from 'astro:assets';
+import heroSky from '../assets/hero/hero-sky-horizon.webp';
+import heroCloud from '../assets/cloud/hero-glass-cloud.webp';
+import heroReflection from '../assets/cloud/hero-cloud-reflection.webp';
+import brand from '../data/brand.json';
+
+const promoEnabled = process.env.PROMO_ENABLED !== 'false';
+
+const stars = [
+  { top: '12%', left: '8%', size: 2, dur: '4.2s', delay: '0s' },
+  { top: '24%', left: '19%', size: 2.5, dur: '5.1s', delay: '0.8s' },
+  { top: '9%', left: '38%', size: 2, dur: '3.9s', delay: '1.3s' },
+  { top: '18%', left: '47%', size: 3, dur: '5.8s', delay: '0.4s' },
+  { top: '36%', left: '42%', size: 2, dur: '4.6s', delay: '2.1s' },
+  { top: '52%', left: '50%', size: 2, dur: '4.9s', delay: '1.6s' },
+  { top: '14%', left: '68%', size: 2.2, dur: '5.3s', delay: '0.7s' },
+  { top: '22%', left: '92%', size: 2.4, dur: '4.4s', delay: '1.9s' },
+];
+---
+
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-backdrop" aria-hidden="true">
+    <Image
+      src={heroSky}
+      alt=""
+      class="hero-sky-img"
+      width={1600}
+      height={900}
+      loading="eager"
+      fetchpriority="high"
+      decoding="sync"
+    />
+  </div>
+
+  <div class="hero-stars" aria-hidden="true">
+    {stars.map((s) => (
+      <span
+        class="star-dot"
+        style={`top:${s.top};left:${s.left};width:${s.size}px;height:${s.size}px;--twinkle-dur:${s.dur};--twinkle-delay:${s.delay};`}
+      />
+    ))}
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <h1 class="hero-title" id="hero-title">{brand.nameZh}</h1>
+      <p class="hero-subtitle">{brand.slogan}</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#plans">查看套餐</a>
+        {promoEnabled ? (
+          <a
+            class="btn-secondary"
+            href={brand.registerUrl}
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            aria-label="官网注册入口（新窗口打开）"
+          >官网注册入口</a>
+        ) : (
+          <a class="btn-secondary" href="#contact">联系站长</a>
+        )}
+      </div>
+      {promoEnabled && (
+        <p class="hero-promo-note">注：「官网注册入口」含推广链接，通过链接注册可能为本站带来佣金。</p>
+      )}
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-cloud-stage">
+        <Image
+          src={heroCloud}
+          alt="光速云蓝色玻璃云朵与金色环绕星环主视觉"
+          class="hero-cloud-img"
+          width={948}
+          height={610}
+          loading="eager"
+          fetchpriority="high"
+          decoding="sync"
+        />
+        <svg
+          class="hero-orbit-overlay"
+          viewBox="0 0 948 610"
+          width="948"
+          height="610"
+          fill="none"
+          aria-hidden="true"
+        >
+          <ellipse
+            class="orbit-spark-path"
+            cx="474"
+            cy="346"
+            rx="428"
+            ry="108"
+            transform="rotate(-17 474 346)"
+            stroke="url(#orbitSparkGrad)"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            stroke-dasharray="90 330"
+          />
+          <defs>
+            <linearGradient id="orbitSparkGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#ffe6a3" stop-opacity="0" />
+              <stop offset="50%" stop-color="#fff4c9" stop-opacity="0.92" />
+              <stop offset="100%" stop-color="#f4c15d" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <Image
+          src={heroReflection}
+          alt=""
+          class="hero-cloud-reflection"
+          width={948}
+          height={342}
+          loading="eager"
+          decoding="async"
+          aria-hidden="true"
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-bottom-fade" aria-hidden="true"></div>
+</section>

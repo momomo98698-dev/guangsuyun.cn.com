@@ -1,0 +1,6 @@
+{
+  "targetDir": "dist-no-promo",
+  "noPromoMode": true,
+  "filesScanned": 90,
+  "findings": []
+}

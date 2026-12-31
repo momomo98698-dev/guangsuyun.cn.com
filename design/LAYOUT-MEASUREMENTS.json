@@ -1,0 +1,60 @@
+{
+  "referenceFile": "design/reference/homepage-approved.png",
+  "uploadedCopy": "design/reference/homepage-approved-upload.jpg",
+  "referenceSha256": "869313d625a5e3e80cd607716a91d925259568fba6a783971b99e32e6d18edd8",
+  "uploadedSha256": "aa9c9805b3b342c90eaf131d66623c85501f00538f5677fba015ceb6a776f78b",
+  "canvas": { "width": 778, "height": 2021, "aspectRatio": 0.385 },
+  "sections": {
+    "header": { "y": 0, "height": 68, "logoBox": { "x": 30, "y": 12, "w": 66, "h": 42 } },
+    "hero": {
+      "y": 68,
+      "height": 408,
+      "titleBox": { "x": 36, "y": 132, "w": 305, "h": 94 },
+      "primaryButton": { "x": 35, "y": 305, "w": 147, "h": 51 },
+      "secondaryButton": { "x": 201, "y": 301, "w": 155, "h": 51 }
+    },
+    "calculatorCard": {
+      "x": 16,
+      "y": 476,
+      "width": 744,
+      "height": 392,
+      "sideMargin": 17,
+      "gaugeBox": { "x": 462, "y": 567, "w": 268, "h": 161 },
+      "slider1TrackY": 624,
+      "slider2TrackY": 726,
+      "resultBar": { "x": 34, "y": 787, "w": 710, "h": 60 }
+    },
+    "plansTable": {
+      "headerY": 964,
+      "headerHeight": 48,
+      "rowStartY": 1012,
+      "rowEndY": 1330,
+      "x": 26,
+      "width": 726,
+      "columns": 3,
+      "rows": 7,
+      "activeRow": 2
+    },
+    "scenariosCard": {
+      "y": 1396,
+      "height": 156,
+      "icons": {
+        "light": { "x": 89, "y": 1417, "w": 108, "h": 75 },
+        "daily": { "x": 347, "y": 1407, "w": 88, "h": 88 },
+        "heavy": { "x": 595, "y": 1407, "w": 87, "h": 89 }
+      }
+    },
+    "faq": {
+      "row1Y": 1640,
+      "row1H": 52,
+      "row2Y": 1706,
+      "row2H": 52,
+      "row3Y": 1772,
+      "row3H": 52
+    },
+    "footer": {
+      "y": 1842,
+      "height": 179
+    }
+  }
+}

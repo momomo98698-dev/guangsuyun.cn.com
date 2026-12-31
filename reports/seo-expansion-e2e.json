@@ -1,0 +1,505 @@
+{
+  "searchTests": [
+    {
+      "label": "core term 光速云",
+      "query": "光速云",
+      "count": 20,
+      "statusText": "共找到 27 个匹配页面（当前展示前 20 条）。",
+      "pass": true
+    },
+    {
+      "label": "entity alias 147",
+      "query": "147",
+      "count": 17,
+      "statusText": "共找到 17 个匹配页面（当前展示前 17 条）。",
+      "pass": true
+    },
+    {
+      "label": "long-tail 30天刷新",
+      "query": "30天刷新",
+      "count": 20,
+      "statusText": "共找到 22 个匹配页面（当前展示前 20 条）。",
+      "pass": true
+    },
+    {
+      "label": "empty input",
+      "query": "   ",
+      "count": 0,
+      "statusText": "请输入至少一个关键词（如“光速云”“147”或“30天刷新”），空输入不执行检索。",
+      "pass": true
+    },
+    {
+      "label": "unknown term",
+      "query": "qqzzwwxx9988",
+      "count": 0,
+      "statusText": "未找到与「qqzzwwxx9988」匹配的页面。可尝试缩短关键词（如“轻量B版”“938”“年付”），或前往 HTML 网站地图浏览全部目录。",
+      "pass": true
+    },
+    {
+      "label": "special chars XSS probe",
+      "query": "<script>alert(1)</script>",
+      "count": 0,
+      "statusText": "未找到与「<script>alert(1)</script>」匹配的页面。可尝试缩短关键词（如“轻量B版”“938”“年付”），或前往 HTML 网站地图浏览全",
+      "pass": true
+    }
+  ],
+  "parityTests": [
+    {
+      "prodCalc": {
+        "defaultResult": "按额度初筛 极速A版 168 GB/月 ¥25/月",
+        "changedResult": "按额度初筛 量子B版 568 GB/月 ¥68/月",
+        "promoLinks": 1
+      },
+      "npCalc": {
+        "defaultResult": "按额度初筛 极速A版 168 GB/月 ¥25/月",
+        "changedResult": "按额度初筛 量子B版 568 GB/月 ¥68/月",
+        "promoLinks": 0
+      },
+      "pass": true
+    },
+    {
+      "label": "no-promo Pagefind search 0 exact promo hits",
+      "hits": {
+        "sahude.gsyvipaff.com": 0,
+        "keqgvT5Y": 0,
+        "官网注册入口": 0
+      },
+      "pass": true
+    }
+  ],
+  "viewportTests": [
+    {
+      "route": "/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 9,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "360x780",
+      "scrollWidth": 360,
+      "innerWidth": 360,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "390x844",
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "768x1024",
+      "scrollWidth": 768,
+      "innerWidth": 768,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "1280x900",
+      "scrollWidth": 1280,
+      "innerWidth": 1280,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "1440x900",
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    },
+    {
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "vp": "1920x1080",
+      "scrollWidth": 1920,
+      "innerWidth": 1920,
+      "overflowX": false,
+      "totalImages": 3,
+      "brokenImages": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "pass": true
+    }
+  ],
+  "failed": 0
+}

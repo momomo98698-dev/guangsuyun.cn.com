@@ -1,0 +1,35 @@
+[
+  {
+    "id": "light",
+    "title": "轻度使用",
+    "dailyGB": 2,
+    "days": 30,
+    "exampleMonthlyGB": 60,
+    "label": "示例参数：2 GB/天 × 30 天 = 60 GB",
+    "description": "日常查资料、收发消息与网页浏览示例；若接受年付，可另外对照轻量B版（69 GB/月）。",
+    "acceptsAnnual": true,
+    "icon": "light"
+  },
+  {
+    "id": "daily",
+    "title": "日常使用",
+    "dailyGB": 5,
+    "days": 30,
+    "exampleMonthlyGB": 150,
+    "label": "示例参数：5 GB/天 × 30 天 = 150 GB",
+    "description": "与默认演示一致，按月付初筛对应极速A版（168 GB/月）。",
+    "acceptsAnnual": false,
+    "icon": "daily"
+  },
+  {
+    "id": "heavy",
+    "title": "大流量需求",
+    "dailyGB": 18,
+    "days": 30,
+    "exampleMonthlyGB": 540,
+    "label": "示例参数：18 GB/天 × 30 天 = 540 GB",
+    "description": "高清流媒体或较多文件下载示例，按月付初筛对应量子B版（568 GB/月）。",
+    "acceptsAnnual": false,
+    "icon": "heavy"
+  }
+]

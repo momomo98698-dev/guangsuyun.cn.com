@@ -1,0 +1,87 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P05')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'lowest-unit', label: '满载0.120元每GB的成本逻辑' },
+  { id: 'support-diff', label: '与其他三档月付的细节差异' },
+  { id: 'why-500-hits', label: '为什么输入500GB也匹配本档而非定制' },
+  { id: 'who-fits', label: '适合的高强度使用画像' },
+];
+
+const faqs = [
+  {
+    question: '每天消耗 10 GB、一个月 30 天（共 300 GB），该选量子B版吗？',
+    answer: '是的。300 GB 超过流光C版的 268 GB 上限，首页计算器会准确匹配量子B版（568 GB/月，¥68/月），并为你留出 268 GB 的充足剩余空间。',
+  },
+  {
+    question: '量子B版的源资料有没有单独写明 7×24 运维？',
+    answer: '核对 V4.1.1 源资料发现，极速A版、流光C版和无界A版标注了 7×24 专业运维，而量子B版写的是“专业客服”、未单列 7×24 运维。实际售后响应时间请以官方服务说明为准。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云量子B版详情｜68元月付568GB额度解析"
+  description="光速云量子B版（JC-001-P05）核实详情：68元/月、568GB/月，四款标准月付中满载单位标价最低（约0.120元/GB），详述售后措辞差异与500GB匹配逻辑。"
+  canonicalPath="/plans/quantum-b/"
+  eyebrow="套餐详情｜JC-001-P05"
+  h1="光速云 · 量子B版"
+  lead="面向中高强度创作者、家庭多端共享与重度流媒体用户的核心主力档。月付 ¥68 换取 568 GB 大额池子，在四款常规月付全部用满的前提下，单位 GB 标价触及最低点。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '量子B版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '大流量选型', href: '/recommend/heavy-users/' },
+    { label: '60元以上预算', href: '/prices/over-60/' },
+    { label: '无界A版详情', href: '/plans/boundless-a/' },
+    { label: '定制套餐详情', href: '/plans/custom/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.rfc3339]}
+  planId="JC-001-P05"
+  calcHref="/?daily=10&days=30#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>量子B版售价 <strong>¥68/月</strong>，提供 <strong>568 GB/月</strong>（按 30 天折合每日平均约 <strong>18.93 GB</strong>），满载每 GB 标价仅 <strong>约 0.120 元</strong>。标准月付需求落在 <code>268.01–568 GB</code>（包括正好 500 GB）时，自动初筛全部落在此档。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>价格与账期</td><td>{plan.priceDisplay}（{plan.billingLabel}）</td></tr>
+        <tr><td>月度流量与刷新</td><td>{plan.trafficDisplay}，{plan.resetPolicy}</td></tr>
+        <tr><td>满载理论单价</td><td>68 ÷ 568 ≈ ¥0.120 / GB（常规月付最低）</td></tr>
+        <tr><td>线路与支持措辞</td><td>{plan.lineNote}；源资料列“专业客服”（未单列 7×24）</td></tr>
+        <tr><td>地区清单摘录</td><td>{plan.regionNote}</td></tr>
+        <tr><td>源资料倍率与设备</td><td>全节点 {plan.trafficMultiplier} 倍计费；不限多设备同时在线</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="lowest-unit">满载 0.120 元每 GB 的成本逻辑</h2>
+  <p>把四款月付价格做成阶梯比较时，量子B版恰好处于性价比拐点。相比流光C版（34 元 / 268 GB），量子B版价格正好翻倍到 68 元，但流量额从 268 GB 猛增到了 568 GB，多出来的这 300 GB 增量单价约为 0.113 元/GB。如果往上一档无界A版（138 元 / 938 GB）跨，价格要多花 70 元却只增加 370 GB（增量单价反弹到 0.189 元/GB）。</p>
+  <p>换句话说，对于实际月耗稳定落在 350–560 GB 区间的人，量子B版是最“吃得饱又不贵”的落点；反过来，如果你的实际需求只有 290–310 GB，虽然依然只能选量子B版才能覆盖，但账面余量超过两百 GB，此时可以留意能否把非必要的后台高码率缓存关掉，看看是否能回落至流光C版（268 GB）区间节约一半月费。</p>
+
+  <h2 id="support-diff">与其他三档月付的细节差异</h2>
+  <p>认真比对 V4.1.1 源件文字能抓到一个真实细节：极速A版、流光C版和无界A版均标注了“7×24 专业运维”，而量子B版条目写的是“专业客服”，没有单列“7×24 运维”。本站不擅自把未单列的字样补写进去。如果全天候实时响应对你属于硬性指标，下单前可在结算说明或通过 <a href="/contact/">站长联系入口</a> 二次确认。</p>
+
+  <h2 id="why-500-hits">为什么输入 500 GB 也匹配本档而非定制</h2>
+  <p>细心的读者会发现：<a href="/plans/custom/">定制套餐</a> 写着“展示价 ¥680/月、500 GB/月”。那当我在计算器里输入恰好 500 GB 时，为什么高亮的依然是量子B版？答案非常清楚：定制套餐的价格是针对专属 IPLC、原生家宽与 1 对 1 协助的独立询价示例，并非普通大流量用户的自助月付选择。量子B版只需十分之一的价格（68 元）就能覆盖 568 GB 标准月度需求，当然是标准初筛的唯一合理结果。</p>
+
+  <h2 id="who-fits">适合的高强度使用画像</h2>
+  <p>典型的量子B版用户包括：每天固定观看数小时高清或 4K 流媒体影片的影音爱好者、家庭路由器挂接多部终端共享日常访问的小家庭，以及需要定期同步设计工程、远程桌面和研发依赖包的独立开发者。在购买前，建议顺便查看 <a href="/guides/device-and-client-prep/">多设备与并发边界说明</a>，避免把“不限客户端”误解为多人异地无限制共享。</p>
+</SubPageLayout>

@@ -1,0 +1,86 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P06')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'not-unlimited', label: '“无界”不等于无限流量' },
+  { id: 'jump-from-quantum', label: '从量子B版升级的70元差价分析' },
+  { id: 'over-938', label: '超过938GB时为什么会拦截提示' },
+  { id: 'usage-audit', label: '选此档前的流量自审建议' },
+];
+
+const faqs = [
+  {
+    question: '如果我每月需要 1,000 GB（约 1 TB），无界A版够不够用？',
+    answer: '不够用。无界A版月度上限为明确记载的 938 GB，1,000 GB 会产生约 62 GB 的缺口。此时计算器会提示标准月付套餐额度不足，建议联系站长确认可行方案。',
+  },
+  {
+    question: '无界A版的单位 GB 标价为什么比量子B版略高？',
+    answer: '138 ÷ 938 ≈ 0.147 元/GB，略高于量子B版的 0.120 元/GB。这说明从量子B版往上升档主要卖的是“单账号更高封顶容量”，而非单纯压缩每 GB 成本。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云无界A版详情｜138元月付938GB额度解析"
+  description="光速云无界A版（JC-001-P06）完整核实参数：138元/月、938GB/月上限，明确说明“无界”不代表无限流量，以及超过938GB后的处理路径。"
+  canonicalPath="/plans/boundless-a/"
+  eyebrow="套餐详情｜JC-001-P06"
+  h1="光速云 · 无界A版"
+  lead="四款标准月付套餐的容量天花板，售价 ¥138/月，每 30 天刷新 938 GB 流量额度。产品命名带有“无界”二字，但实际仍设有清晰月上限，并不代表无限流量。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '无界A版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+    { label: '大流量选型', href: '/recommend/heavy-users/' },
+    { label: '60元以上预算', href: '/prices/over-60/' },
+    { label: '消耗异常排查', href: '/guides/troubleshooting-quota/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.rfc8446]}
+  planId="JC-001-P06"
+  calcHref="/?daily=25&days=30#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>无界A版售价 <strong>¥138/月</strong>，提供明确封顶的 <strong>938 GB/月</strong>（按 30 天折合每日平均约 <strong>31.27 GB</strong>），满载理论单价约 <strong>0.147 元/GB</strong>。它仅覆盖 <code>568.01–938 GB</code> 区间，超过 938 GB 即超出标准月付上限。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>价格与账期</td><td>{plan.priceDisplay}（{plan.billingLabel}）</td></tr>
+        <tr><td>月度流量上限</td><td>{plan.trafficDisplay}（“无界”≠ 无限流量）</td></tr>
+        <tr><td>刷新与计费倍率</td><td>{plan.resetPolicy}；全节点 {plan.trafficMultiplier} 倍计费</td></tr>
+        <tr><td>相对量子B版增量</td><td>每月 +¥70，增加 +370 GB（增量单价 ¥0.189/GB）</td></tr>
+        <tr><td>线路与运维描述</td><td>{plan.lineNote}；页面标注 7×24 专业运维</td></tr>
+        <tr><td>地区清单摘录</td><td>{plan.regionNote}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="not-unlimited">“无界”不等于无限流量</h2>
+  <p>数字服务命名中常用偏意象化的词汇，无界A版就是典型例子。为了杜绝误导，本站计算器、表格和百科页一律把 <strong>938 GB/月</strong> 明确写死在名称旁边。接近 1 TB 的容量对个人或重度创作者来说确实非常宽裕，但如果用于无人值守的大规模爬虫抓取、全天候云端镜像同步或高并发多人视频推流，938 GB 其实几天之内就可能消耗殆尽。</p>
+
+  <h2 id="jump-from-quantum">从量子B版升级的 70 元差价分析</h2>
+  <p>如果你的实际月消耗处于 569–620 GB 这种“刚刚越过量子B版上限一点点”的尴尬区间，需要额外算清一笔账：升级无界A版意味着每月多花 70 元，总价直接从 68 元翻倍还多到 138 元，而新增的那 370 GB 增量单价达到 0.189 元/GB，显著高于量子B版的 0.120 元/GB。这时候值得先检查一下自己的客户端分流规则，看看是不是有几十 GB 的本地测速、系统更新或国内软件误走了代理通道。只要把无效跑量剥离干净，不少用户都能轻松回到 568 GB 以内。排查步骤详见 <a href="/guides/troubleshooting-quota/">流量消耗偏快排查指南</a>。</p>
+
+  <h2 id="over-938">超过 938 GB 时为什么会拦截提示</h2>
+  <p>当你在首页计算器里输入 <code>938.01 GB</code> 或更高数字时，结果条不会随意推荐定制套餐，而是老老实实提示“现有标准月付套餐额度不足”并提供站长联系入口。这样设计的初衷是不做无依据的容量承诺——定制套餐写明的参考额度本身也只有 500 GB/月，能否扩容至 1 TB、2 TB 或更高必须通过人工核价确认。准备咨询前，推荐对照 <a href="/guides/over-limit-and-custom-checklist/">超额与定制核对清单</a> 列出峰值与地区要求。</p>
+
+  <h2 id="usage-audit">选此档前的流量自审建议</h2>
+  <p>在决定每月投入 138 元之前，不妨打开你当前设备系统的“网络流量使用统计”，确认过去 30 天内排名前三消耗最高的应用分别是谁。如果是真实的业务刚需（如跨国素材上传下载、高频 4K 直播学习或小型工作室多端办公），无界A版能提供充足的 938 GB 单月额度与 7×24 运维标注支持；如果其中夹杂了大量可直连的软件更新，先优化分流规则往往比盲目升档更划算。</p>
+</SubPageLayout>

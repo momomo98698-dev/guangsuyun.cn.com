@@ -1,0 +1,134 @@
+---
+import plansJson from '../data/plans.json';
+import type { PlanRecord } from '../lib/validation';
+
+const plans = (plansJson as PlanRecord[]).slice().sort((a, b) => a.tableOrder - b.tableOrder);
+const defaultMatchedId = 'JC-001-P03';
+---
+
+<section class="plans-section" id="plans" aria-labelledby="plans-heading">
+  <div class="container">
+    <h2 class="section-heading" id="plans-heading">套餐一览</h2>
+
+    <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="plans-heading">
+      <table class="plans-table">
+        <thead>
+          <tr>
+            <th scope="col">套餐</th>
+            <th scope="col">价格</th>
+            <th scope="col">流量额度</th>
+          </tr>
+        </thead>
+        <tbody>
+          {plans.map((plan, idx) => {
+            const isMatched = plan.planId === defaultMatchedId;
+            const isStripeBlue = idx === 2 || idx === 4 || idx === 6;
+            const detailId = `detail-${plan.planId.toLowerCase()}`;
+            return (
+              <>
+                <tr
+                  class:list={['plan-row', { 'is-matched': isMatched, 'is-stripe-blue': isStripeBlue }]}
+                  data-plan-id={plan.planId}
+                  data-billing-type={plan.billingType}
+                  data-matched={isMatched ? 'true' : 'false'}
+                >
+                  <td>
+                    <button
+                      type="button"
+                      class="plan-name-btn"
+                      aria-expanded="false"
+                      aria-controls={detailId}
+                      data-toggle-detail={detailId}
+                    >
+                      <span>{plan.displayName}</span>
+                      <span class="plan-caret" aria-hidden="true"></span>
+                    </button>
+                  </td>
+                  <td>{plan.priceDisplay}</td>
+                  <td>{plan.trafficDisplay}</td>
+                </tr>
+                <tr class="plan-detail-row" id={detailId} hidden>
+                  <td colspan="3">
+                    <dl class="plan-detail-box">
+                      {plan.name !== plan.displayName && (
+                        <div>
+                          <dt>原始产品名：</dt>
+                          <dd>{plan.name}</dd>
+                        </div>
+                      )}
+                      <div>
+                        <dt>付款周期：</dt>
+                        <dd>{plan.billingLabel}</dd>
+                      </div>
+                      {plan.firstPayment !== null && (
+                        <div>
+                          <dt>当期首付：</dt>
+                          <dd>¥{plan.firstPayment}</dd>
+                        </div>
+                      )}
+                      {plan.billingType === 'annual' && plan.monthlyEquivalent !== null && (
+                        <div>
+                          <dt>折算月均：</dt>
+                          <dd>约 ¥{plan.monthlyEquivalent.toFixed(2)}/月（仅作折算，不支持单月支付）</dd>
+                        </div>
+                      )}
+                      {plan.trafficMultiplier !== null && (
+                        <div>
+                          <dt>源资料倍率：</dt>
+                          <dd>全节点 {plan.trafficMultiplier} 倍计费</dd>
+                        </div>
+                      )}
+                      {plan.resetPolicy && (
+                        <div>
+                          <dt>刷新机制：</dt>
+                          <dd>{plan.resetPolicy}</dd>
+                        </div>
+                      )}
+                      {plan.validity && (
+                        <div>
+                          <dt>有效期说明：</dt>
+                          <dd>{plan.validity}</dd>
+                        </div>
+                      )}
+                      {plan.deviceLimit && (
+                        <div>
+                          <dt>设备说明：</dt>
+                          <dd>{plan.deviceLimit}</dd>
+                        </div>
+                      )}
+                      {plan.lineNote && (
+                        <div>
+                          <dt>线路备注：</dt>
+                          <dd>{plan.lineNote}</dd>
+                        </div>
+                      )}
+                      {plan.usageNote && (
+                        <div class="plan-detail-note">{plan.usageNote}</div>
+                      )}
+                    </dl>
+                  </td>
+                </tr>
+              </>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="plans-footnote">年付一次付清，一次性套餐按总量计。</p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('button[data-toggle-detail]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.toggleDetail;
+      if (!targetId) return;
+      const row = document.getElementById(targetId);
+      if (!row) return;
+      const willOpen = row.hidden;
+      row.hidden = !willOpen;
+      btn.setAttribute('aria-expanded', String(willOpen));
+    });
+  });
+</script>

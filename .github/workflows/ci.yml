@@ -1,0 +1,56 @@
+name: CI (Check Only - No Deploy)
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate data and plans
+        run: |
+          npm run data:validate
+          npm run plans:validate
+
+      - name: Astro / TypeScript check (0/0/0)
+        run: npm run check
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build preview, production, and no-promo outputs
+        run: |
+          npm run build:preview
+          npm run build:production
+          npm run build:no-promo
+
+      - name: Run V4.3, SEO, links, and dual privacy audits
+        run: |
+          node scripts/v43-audit.mjs
+          npm run seo:audit
+          AUDIT_DIR=dist-preview npm run seo:audit
+          AUDIT_DIR=dist-no-promo npm run seo:audit
+          npm run links:audit
+          AUDIT_DIR=dist-no-promo npm run links:audit
+          npm run privacy:audit
+          AUDIT_DIR=dist-no-promo NO_PROMO=true npm run privacy:audit
+
+      - name: Run offline deep schema/OG/FAQ audit (skip live curl in sandbox CI)
+        run: SKIP_EXTERNAL_HTTP=true node scripts/deep-audit.mjs

@@ -1,0 +1,88 @@
+---
+interface Props {
+  initialGB?: number;
+  initialMax?: number;
+}
+
+const { initialGB = 150 } = Astro.props;
+// Semicircle arc length = pi * r; with r = 114, pi * 114 ≈ 358.14
+const radius = 114;
+const arcLength = Math.PI * radius;
+---
+
+<div class="gauge-box">
+  <div class="gauge-svg-wrap" aria-live="polite">
+    <svg
+      class="gauge-svg"
+      viewBox="0 0 272 162"
+      width="272"
+      height="162"
+      role="img"
+      aria-label={`预计月用量 ${initialGB} GB 仪表盘`}
+      id="traffic-gauge-svg"
+    >
+      <defs>
+        <linearGradient id="gaugeGradient" x1="20" y1="142" x2="252" y2="142" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0a5be4" />
+          <stop offset="38%" stop-color="#227cf2" />
+          <stop offset="68%" stop-color="#9cbce6" />
+          <stop offset="86%" stop-color="#ebc67b" />
+          <stop offset="100%" stop-color="#f2ba54" />
+        </linearGradient>
+      </defs>
+
+      <!-- Track semicircle -->
+      <path
+        d="M 22 140 A 114 114 0 0 1 250 140"
+        fill="none"
+        stroke="#d8e7fa"
+        stroke-width="24"
+        stroke-linecap="round"
+      />
+
+      <!-- Vivid full blue-to-gold reference arc (shows rich approved palette at all widths) -->
+      <path
+        id="gauge-arc-base"
+        d="M 22 140 A 114 114 0 0 1 250 140"
+        fill="none"
+        stroke="url(#gaugeGradient)"
+        stroke-width="26"
+        stroke-linecap="butt"
+        opacity="0.34"
+      />
+
+      <!-- Active dynamic arc (default 150 GB shows full vivid blue-to-gold sweep per approved design) -->
+      <path
+        id="gauge-arc-fill"
+        class="gauge-arc-fill"
+        d="M 22 140 A 114 114 0 0 1 250 140"
+        fill="none"
+        stroke="url(#gaugeGradient)"
+        stroke-width="26"
+        stroke-linecap="butt"
+        stroke-dasharray={arcLength.toFixed(2)}
+        stroke-dashoffset="0"
+      />
+
+      <!-- Subtle live dial indicator dot (appears/moves when user edits value) -->
+      <circle
+        id="gauge-dot"
+        cx="136"
+        cy="26"
+        r="7"
+        fill="#ffffff"
+        stroke="#0a5be4"
+        stroke-width="3.5"
+        opacity="0"
+      />
+    </svg>
+
+    <div class="gauge-center">
+      <div class="gauge-number-row">
+        <span class="gauge-value" id="gauge-value">{initialGB}</span>
+        <span class="gauge-unit">GB</span>
+      </div>
+      <span class="gauge-caption" id="gauge-caption">预计月用量 · 示例</span>
+    </div>
+  </div>
+</div>

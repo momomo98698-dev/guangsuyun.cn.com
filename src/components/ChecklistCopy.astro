@@ -1,0 +1,122 @@
+---
+interface Props {
+  idPrefix?: string;
+  hint?: string;
+}
+const {
+  idPrefix = 'inquiry-tpl',
+  hint = '安全提示：沟通前请移除密码、验证码或个人订阅链接。',
+} = Astro.props;
+
+const templateText = [
+  '【光速云定制/超额咨询清单（不含密码与订阅地址）】',
+  '1. 预计每月总流量（GB）与峰值月份：',
+  '2. 目标地区与 IP 属性需求（如原生家宽/静态/普通）：',
+  '3. 独享与共享偏好（IP/带宽是否需要独享）：',
+  '4. 流量超额规则期望（断流限速/按量加购/自动停用）：',
+  '5. 带宽保障与部署调优需求：',
+  '6. 期望的售后响应时段与沟通方式：',
+].join('\n');
+---
+
+<div class="checklist-copy-card" data-pagefind-ignore="all">
+  <div class="checklist-copy-head">
+    <strong>六项定制核对沟通模板（可直接复制发给 @XXFF555333）</strong>
+    <button
+      type="button"
+      class="checklist-copy-btn"
+      data-copy-target={idPrefix}
+    >一键复制模板</button>
+  </div>
+  <textarea
+    id={idPrefix}
+    class="checklist-copy-area"
+    readonly
+    rows="7"
+    aria-label="六项定制核对沟通模板内容"
+  >{templateText}</textarea>
+  <p class="checklist-copy-hint" role="status" aria-live="polite" data-copy-status-for={idPrefix}>
+    {hint}
+  </p>
+</div>
+
+<style>
+  .checklist-copy-card {
+    margin-block: 18px 22px;
+    padding: 16px 18px;
+    border-radius: 14px;
+    background: #eef5ff;
+    border: 1.5px solid rgba(112, 158, 224, 0.48);
+  }
+  .checklist-copy-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-block-end: 10px;
+    font-size: 14px;
+    color: var(--color-ink-title);
+  }
+  .checklist-copy-btn {
+    padding: 7px 14px;
+    border-radius: 9px;
+    border: 0;
+    background: linear-gradient(180deg, #ffecb4 0%, #f4c15d 100%);
+    color: #0b1c3e;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .checklist-copy-btn:hover {
+    filter: brightness(1.04);
+  }
+  .checklist-copy-area {
+    inline-size: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(154, 190, 232, 0.65);
+    background: #ffffff;
+    color: var(--color-ink-body);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12.5px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  .checklist-copy-hint {
+    margin: 8px 0 0;
+    font-size: 12.5px;
+    color: var(--color-ink-muted);
+  }
+</style>
+
+<script is:inline>
+  document.querySelectorAll('.checklist-copy-btn').forEach((btn) => {
+    if (btn.dataset.bound === '1') return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', async () => {
+      const id = btn.getAttribute('data-copy-target');
+      const area = id ? document.getElementById(id) : null;
+      const status = id ? document.querySelector(`[data-copy-status-for="${id}"]`) : null;
+      if (!area) return;
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(area.value);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+      if (!copied && area instanceof HTMLTextAreaElement) {
+        area.focus();
+        area.select();
+      }
+      if (status) {
+        status.textContent = copied
+          ? '已复制六项核对模板，请补充数值后再发送（切勿包含密码或订阅链接）。'
+          : '已为你选中文本，请按 Ctrl/Cmd+C 手动复制。';
+      }
+    });
+  });
+</script>

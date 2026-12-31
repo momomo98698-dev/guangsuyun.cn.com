@@ -1,0 +1,620 @@
+---
+import TrafficGauge from './TrafficGauge.astro';
+import PlanResult from './PlanResult.astro';
+import plansJson from '../data/plans.json';
+import type { PlanRecord } from '../lib/validation';
+import { calculateTrafficAndMatch, DEFAULT_CALCULATOR_INPUT } from '../lib/calculator';
+
+const plans = plansJson as PlanRecord[];
+const initial = calculateTrafficAndMatch(DEFAULT_CALCULATOR_INPUT, plans);
+---
+
+<section class="calculator-section" id="calculator" aria-labelledby="calc-heading">
+  <div class="container">
+    <div class="calc-card">
+      <h2 class="section-heading" id="calc-heading">每月需要多少流量？</h2>
+
+      <div class="calc-grid">
+        <div class="calc-controls">
+          <div class="control-group">
+            <div class="control-header">
+              <label class="control-label" for="daily-gb-slider">每日用量</label>
+              <span class="control-value-wrap">
+                <label class="sr-only" for="daily-gb-input">每日用量数值（GB）</label>
+                <input
+                  id="daily-gb-input"
+                  class="control-number-input"
+                  type="text"
+                  inputmode="decimal"
+                  value="5"
+                  aria-describedby="calc-feedback"
+                  autocomplete="off"
+                />
+                <span>GB</span>
+              </span>
+            </div>
+            <input
+              id="daily-gb-slider"
+              class="calc-slider"
+              type="range"
+              min="0"
+              max="25"
+              step="0.5"
+              value="5"
+              style="--attr-min: 0; --attr-max: 25; --control-value: 5;"
+              aria-valuetext="每日 5 GB"
+            />
+          </div>
+
+          <div class="control-group">
+            <div class="control-header">
+              <label class="control-label" for="days-slider">使用天数</label>
+              <span class="control-value-wrap">
+                <label class="sr-only" for="days-input">使用天数数值（1至31天）</label>
+                <input
+                  id="days-input"
+                  class="control-number-input"
+                  type="text"
+                  inputmode="numeric"
+                  value="30"
+                  aria-describedby="calc-feedback"
+                  autocomplete="off"
+                  style="inline-size: 3ch;"
+                />
+                <span>天</span>
+              </span>
+            </div>
+            <input
+              id="days-slider"
+              class="calc-slider"
+              type="range"
+              min="1"
+              max="31"
+              step="1"
+              value="30"
+              style="--attr-min: 1; --attr-max: 31; --control-value: 30;"
+              aria-valuetext="30 天"
+            />
+          </div>
+        </div>
+
+        <div class="calc-divider" aria-hidden="true"></div>
+
+        <TrafficGauge initialGB={150} initialMax={300} />
+      </div>
+
+      <PlanResult initialMatch={initial.match} />
+
+      <div class="calc-feedback" id="calc-feedback" hidden role="status" aria-live="polite">
+        <div id="feedback-main"></div>
+        <div class="feedback-extra" id="feedback-extra"></div>
+      </div>
+
+      <details class="calc-advanced" id="calc-advanced">
+        <summary>高级选项（倍率 / 计费口径 / 周期偏好 / 直填总量）</summary>
+        <div class="calc-advanced-panel">
+          <div class="adv-field">
+            <label for="input-basis-select">流量输入口径</label>
+            <select id="input-basis-select">
+              <option value="actual_transfer" selected>实际传输量（需乘倍率）</option>
+              <option value="already_billed">已是计费量（不重复乘倍率）</option>
+            </select>
+          </div>
+          <div class="adv-field">
+            <label for="multiplier-input">已知流量倍率（默认 1 倍）</label>
+            <input id="multiplier-input" type="text" inputmode="decimal" value="1" placeholder="1" autocomplete="off" />
+          </div>
+          <div class="adv-field">
+            <label for="billing-pref-select">付款周期偏好</label>
+            <select id="billing-pref-select">
+              <option value="monthly" selected>标准月付初筛（默认）</option>
+              <option value="annual_ok">接受年付（≤69 GB 显示轻量B版）</option>
+              <option value="one_time_check">按总量对照一次性套餐（247 GB）</option>
+            </select>
+          </div>
+          <div class="adv-field">
+            <label for="direct-total-input">直接输入总流量 GB（可选）</label>
+            <input id="direct-total-input" type="text" inputmode="decimal" value="" placeholder="例如 168.01" autocomplete="off" />
+          </div>
+          <div class="adv-field">
+            <label for="active-months-input">预计每年使用月数（1–12 月）</label>
+            <input id="active-months-input" type="number" min="1" max="12" step="1" value="12" />
+          </div>
+          <div class="annual-compare-box" id="annual-compare-box" aria-live="polite">
+            <div class="compare-title">年度现金流横比（仅按已核实标价本地估算）</div>
+            <div class="compare-grid" id="annual-compare-grid"></div>
+          </div>
+          <div class="adv-actions">
+            <span>仅在本地浏览器实时计算，不上传任何用户输入。</span>
+            <div class="adv-btn-group">
+              <button type="button" class="btn-reset" id="copy-share-url-btn">复制分享链接</button>
+              <button type="button" class="btn-reset" id="calc-reset-btn">重置为示例参数</button>
+            </div>
+          </div>
+          <div class="share-url-status" id="share-url-status" role="status" aria-live="polite"></div>
+        </div>
+      </details>
+
+      <style>
+        .annual-compare-box {
+          grid-column: 1 / -1;
+          padding: 12px 14px;
+          border-radius: 12px;
+          background: rgba(235, 244, 255, 0.85);
+          border: 1px solid rgba(132, 174, 228, 0.45);
+        }
+        .compare-title {
+          font-size: 12.5px;
+          font-weight: 700;
+          color: #0e2e63;
+          margin-block-end: 8px;
+        }
+        .compare-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+          gap: 8px;
+        }
+        .compare-grid :global(.cmp-card) {
+          padding: 9px 11px;
+          border-radius: 10px;
+          background: #ffffff;
+          border: 1px solid rgba(154, 190, 232, 0.55);
+          font-size: 12.5px;
+          line-height: 1.5;
+          color: #1f3557;
+        }
+        .compare-grid :global(.cmp-card strong) {
+          display: block;
+          font-size: 13px;
+          color: #09224d;
+        }
+        .compare-grid :global(.cmp-price) {
+          color: #075bde;
+          font-weight: 800;
+        }
+        .adv-btn-group {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+        }
+        .share-url-status {
+          grid-column: 1 / -1;
+          font-size: 12px;
+          color: #0a5837;
+          min-block-size: 1em;
+        }
+      </style>
+
+      <noscript>
+        <div class="noscript-calc">
+          <strong>静态计算公式：</strong>预计计费流量 = 每日用量（GB）× 使用天数（1–31 天）× 适用倍率（示例按 1 倍估算）。例如 5 GB × 30 天 = 150 GB，对照下方表格标准月付档位，极速A版（168 GB/月，¥25/月）可覆盖需求。
+        </div>
+      </noscript>
+    </div>
+  </div>
+</section>
+
+<script id="plans-data-json" type="application/json" set:html={JSON.stringify(plans)}></script>
+
+<script>
+  import { calculateTrafficAndMatch, compareAnnualBillingStrategies, formatGB } from '../lib/calculator';
+  import type { BillingPreference, InputBasis, PlanRecord } from '../lib/validation';
+
+  const rawData = document.getElementById('plans-data-json')?.textContent ?? '[]';
+  const plans = JSON.parse(rawData) as PlanRecord[];
+
+  const dailySlider = document.getElementById('daily-gb-slider') as HTMLInputElement | null;
+  const dailyInput = document.getElementById('daily-gb-input') as HTMLInputElement | null;
+  const daysSlider = document.getElementById('days-slider') as HTMLInputElement | null;
+  const daysInput = document.getElementById('days-input') as HTMLInputElement | null;
+  const basisSelect = document.getElementById('input-basis-select') as HTMLSelectElement | null;
+  const multiplierInput = document.getElementById('multiplier-input') as HTMLInputElement | null;
+  const prefSelect = document.getElementById('billing-pref-select') as HTMLSelectElement | null;
+  const directTotalInput = document.getElementById('direct-total-input') as HTMLInputElement | null;
+  const activeMonthsInput = document.getElementById('active-months-input') as HTMLInputElement | null;
+  const compareGrid = document.getElementById('annual-compare-grid');
+  const copyShareBtn = document.getElementById('copy-share-url-btn') as HTMLButtonElement | null;
+  const shareStatus = document.getElementById('share-url-status');
+  const advDetails = document.getElementById('calc-advanced') as HTMLDetailsElement | null;
+  const resetBtn = document.getElementById('calc-reset-btn') as HTMLButtonElement | null;
+
+  const gaugeValue = document.getElementById('gauge-value');
+  const gaugeCaption = document.getElementById('gauge-caption');
+  const gaugeSvg = document.getElementById('traffic-gauge-svg');
+  const gaugeArc = document.getElementById('gauge-arc-fill');
+  const gaugeDot = document.getElementById('gauge-dot');
+
+  const resBadge = document.getElementById('res-badge');
+  const resName = document.getElementById('res-name');
+  const resSep2 = document.getElementById('res-sep-2');
+  const resTraffic = document.getElementById('res-traffic');
+  const resSep3 = document.getElementById('res-sep-3');
+  const resPrice = document.getElementById('res-price');
+
+  const feedbackBox = document.getElementById('calc-feedback');
+  const feedbackMain = document.getElementById('feedback-main');
+  const feedbackExtra = document.getElementById('feedback-extra');
+
+  const ARC_LEN = Math.PI * 114;
+  let userModified = false;
+
+  function syncSliderVisual(slider: HTMLInputElement) {
+    slider.style.setProperty('--attr-min', slider.min || '0');
+    slider.style.setProperty('--attr-max', slider.max || '100');
+    slider.style.setProperty('--control-value', slider.value);
+  }
+
+  function updateTableHighlight(matchedPlanId: string | null, annualOptionPlanId: string | null) {
+    const rows = document.querySelectorAll<HTMLTableRowElement>('tr.plan-row[data-plan-id]');
+    rows.forEach((row) => {
+      const id = row.dataset.planId;
+      const isMatched = Boolean(matchedPlanId && id === matchedPlanId);
+      const isAnnualOpt = Boolean(!isMatched && annualOptionPlanId && id === annualOptionPlanId);
+      row.classList.toggle('is-matched', isMatched);
+      row.classList.toggle('is-annual-option', isAnnualOpt);
+      row.setAttribute('data-matched', isMatched ? 'true' : 'false');
+    });
+  }
+
+  function renderCalculation(isUserAction: boolean) {
+    if (isUserAction) userModified = true;
+
+    const directRaw = directTotalInput?.value.trim() ?? '';
+    const multRaw = multiplierInput?.value.trim() ?? '';
+    const result = calculateTrafficAndMatch(
+      {
+        dailyGB: dailyInput?.value ?? '5',
+        days: daysInput?.value ?? '30',
+        multiplier: multRaw === '' ? undefined : multRaw,
+        inputBasis: (basisSelect?.value as InputBasis) ?? 'actual_transfer',
+        billingPreference: (prefSelect?.value as BillingPreference) ?? 'monthly',
+        multiplierIsAssumed: multRaw === '' || multRaw === '1',
+        directTotalGB: directRaw === '' ? null : directRaw,
+      },
+      plans
+    );
+
+    if (gaugeCaption) {
+      gaugeCaption.textContent = userModified ? '预计月用量' : '预计月用量 · 示例';
+    }
+
+    if (!result.validation.ok || result.billedTrafficGB === null) {
+      if (gaugeValue) gaugeValue.textContent = '—';
+      if (gaugeArc) gaugeArc.setAttribute('stroke-dashoffset', ARC_LEN.toFixed(2));
+      if (gaugeSvg) gaugeSvg.setAttribute('aria-label', '流量输入有误，请修正');
+
+      if (resBadge) resBadge.textContent = '输入提示';
+      if (resName) resName.textContent = result.validation.errors[0] ?? '请检查输入数值';
+      if (resSep2) resSep2.style.display = 'none';
+      if (resTraffic) resTraffic.style.display = 'none';
+      if (resSep3) resSep3.style.display = 'none';
+      if (resPrice) resPrice.style.display = 'none';
+
+      if (feedbackBox && feedbackMain && feedbackExtra) {
+        feedbackBox.hidden = false;
+        feedbackBox.classList.add('is-error');
+        feedbackMain.textContent = result.validation.errors.join(' ');
+        feedbackExtra.textContent = '提示：不支持负数、空白、非数字或无穷大，请填写有效数值。';
+      }
+      updateTableHighlight(null, null);
+      if (compareGrid) compareGrid.textContent = '';
+      return;
+    }
+
+    const billed = result.billedTrafficGB;
+    const formattedBilled = formatGB(billed);
+
+    if (compareGrid) {
+      const monthsVal = Number(activeMonthsInput?.value ?? '12');
+      const cmp = compareAnnualBillingStrategies(billed, monthsVal, plans);
+      while (compareGrid.firstChild) compareGrid.removeChild(compareGrid.firstChild);
+
+      const cards: Array<{ title: string; price: string; note: string }> = [
+        {
+          title: `年付 · ${cmp.annualPlan.planName}`,
+          price: cmp.annualPlan.annualCost !== null ? `¥${cmp.annualPlan.annualCost}/年` : '不适用',
+          note: cmp.annualPlan.note,
+        },
+        {
+          title: `按需月付（${cmp.activeMonths} 个月）`,
+          price: cmp.monthlyOnDemand.annualCost !== null ? `¥${cmp.monthlyOnDemand.annualCost}` : '人工评估',
+          note: cmp.monthlyOnDemand.note,
+        },
+      ];
+      if (cmp.oneTimePool) {
+        cards.push({
+          title: `一次性总量包（${cmp.oneTimePool.packsNeeded} 份）`,
+          price: `¥${cmp.oneTimePool.annualCost}`,
+          note: cmp.oneTimePool.note,
+        });
+      }
+      for (const c of cards) {
+        const div = document.createElement('div');
+        div.className = 'cmp-card';
+        const st = document.createElement('strong');
+        st.textContent = c.title;
+        const sp = document.createElement('div');
+        sp.className = 'cmp-price';
+        sp.textContent = c.price;
+        const nt = document.createElement('div');
+        nt.textContent = c.note;
+        div.appendChild(st);
+        div.appendChild(sp);
+        div.appendChild(nt);
+        compareGrid.appendChild(div);
+      }
+    }
+
+    if (gaugeValue) gaugeValue.textContent = formattedBilled;
+    if (gaugeSvg) gaugeSvg.setAttribute('aria-label', `预计月用量 ${formattedBilled} GB 仪表盘`);
+
+    // Default untouched example (150 GB) displays full vivid blue-to-gold gradient sweep matching approved mockup.
+    // Once modified, arc sweep & dial indicator dynamically track expected demand relative to range.
+    if (!userModified && billed === 150) {
+      if (gaugeArc) gaugeArc.setAttribute('stroke-dashoffset', '0');
+      if (gaugeDot) gaugeDot.setAttribute('opacity', '0');
+    } else {
+      const dynamicMax = billed <= 168 ? 200 : billed <= 568 ? 600 : 1000;
+      const ratio = billed === 0 ? 0 : Math.min(1, Math.max(0.03, billed / dynamicMax));
+      if (gaugeArc) {
+        gaugeArc.setAttribute('stroke-dashoffset', (ARC_LEN * (1 - ratio)).toFixed(2));
+      }
+      if (gaugeDot) {
+        const theta = Math.PI * (1 - ratio);
+        const cx = 136 + 114 * Math.cos(theta);
+        const cy = 140 - 114 * Math.sin(theta);
+        gaugeDot.setAttribute('cx', cx.toFixed(1));
+        gaugeDot.setAttribute('cy', cy.toFixed(1));
+        gaugeDot.setAttribute('opacity', billed > 0 ? '1' : '0');
+      }
+    }
+
+    const match = result.match;
+    if (match.status === 'matched' && match.matchedPlan) {
+      const p = match.matchedPlan;
+      if (resBadge) resBadge.textContent = match.summaryBadge;
+      if (resName) resName.textContent = p.displayName;
+      if (resSep2) resSep2.style.display = '';
+      if (resTraffic) {
+        resTraffic.style.display = '';
+        resTraffic.textContent = p.trafficDisplay;
+      }
+      if (resSep3) resSep3.style.display = '';
+      if (resPrice) {
+        resPrice.style.display = '';
+        resPrice.textContent = p.priceDisplay;
+      }
+      updateTableHighlight(p.planId, match.annualOption?.plan.planId ?? null);
+    } else if (match.status === 'zero') {
+      if (resBadge) resBadge.textContent = '无需求';
+      if (resName) resName.textContent = match.summaryTitle;
+      if (resSep2) resSep2.style.display = 'none';
+      if (resTraffic) resTraffic.style.display = 'none';
+      if (resSep3) resSep3.style.display = 'none';
+      if (resPrice) resPrice.style.display = 'none';
+      updateTableHighlight(null, null);
+    } else {
+      if (resBadge) resBadge.textContent = match.summaryBadge;
+      if (resName) resName.textContent = '现有标准月付套餐额度不足';
+      if (resSep2) resSep2.style.display = '';
+      if (resTraffic) {
+        resTraffic.style.display = '';
+        resTraffic.textContent = '上限 938 GB/月';
+      }
+      if (resSep3) resSep3.style.display = '';
+      if (resPrice) {
+        resPrice.style.display = '';
+        resPrice.innerHTML = '<a class="result-contact-link" href="#contact">联系站长咨询</a>';
+      }
+      updateTableHighlight(null, null);
+    }
+
+    if (feedbackBox && feedbackMain && feedbackExtra) {
+      feedbackBox.classList.remove('is-error');
+      const shouldShow = userModified || match.annualOption !== null || result.inputBasis === 'already_billed' || directRaw !== '';
+      feedbackBox.hidden = !shouldShow;
+      if (shouldShow) {
+        const extraLines: string[] = [];
+        extraLines.push(result.assumptionNote ?? '');
+        if (match.status === 'matched' && match.remainingGB !== null) {
+          extraLines.push(`预计剩余额度：${formatGB(match.remainingGB)} GB。`);
+        }
+        if (match.annualOption) {
+          extraLines.push(match.annualOption.note);
+        }
+        if (result.billingPreference === 'one_time_check' && match.oneTimeOption) {
+          extraLines.push(match.oneTimeOption.note);
+        }
+        if (match.status === 'exceeds_standard') {
+          extraLines.push(match.summaryDetail);
+        }
+        extraLines.push(match.disclaimer);
+        feedbackMain.textContent = `计算依据：${result.formulaText}`;
+        feedbackExtra.textContent = extraLines.filter(Boolean).join(' ');
+      }
+    }
+  }
+
+  // Sync sliders -> inputs
+  dailySlider?.addEventListener('input', () => {
+    if (!dailySlider || !dailyInput) return;
+    if (directTotalInput) directTotalInput.value = '';
+    dailyInput.value = dailySlider.value;
+    syncSliderVisual(dailySlider);
+    dailySlider.setAttribute('aria-valuetext', `每日 ${dailySlider.value} GB`);
+    renderCalculation(true);
+  });
+
+  daysSlider?.addEventListener('input', () => {
+    if (!daysSlider || !daysInput) return;
+    if (directTotalInput) directTotalInput.value = '';
+    daysInput.value = daysSlider.value;
+    syncSliderVisual(daysSlider);
+    daysSlider.setAttribute('aria-valuetext', `${daysSlider.value} 天`);
+    renderCalculation(true);
+  });
+
+  // Sync inputs -> sliders (clamp visual slider only, preserve exact typed number for calculation!)
+  dailyInput?.addEventListener('input', () => {
+    if (!dailyInput || !dailySlider) return;
+    if (directTotalInput) directTotalInput.value = '';
+    const v = Number(dailyInput.value.trim());
+    if (Number.isFinite(v) && v >= 0) {
+      dailySlider.value = String(Math.min(25, Math.max(0, v)));
+      syncSliderVisual(dailySlider);
+      dailySlider.setAttribute('aria-valuetext', `每日 ${dailyInput.value} GB`);
+    }
+    renderCalculation(true);
+  });
+
+  daysInput?.addEventListener('input', () => {
+    if (!daysInput || !daysSlider) return;
+    if (directTotalInput) directTotalInput.value = '';
+    const v = Number(daysInput.value.trim());
+    if (Number.isFinite(v) && v >= 1 && v <= 31) {
+      daysSlider.value = String(Math.round(v));
+      syncSliderVisual(daysSlider);
+      daysSlider.setAttribute('aria-valuetext', `${Math.round(v)} 天`);
+    }
+    renderCalculation(true);
+  });
+
+  basisSelect?.addEventListener('change', () => renderCalculation(true));
+  multiplierInput?.addEventListener('input', () => renderCalculation(true));
+  prefSelect?.addEventListener('change', () => renderCalculation(true));
+  directTotalInput?.addEventListener('input', () => renderCalculation(true));
+  activeMonthsInput?.addEventListener('input', () => renderCalculation(true));
+
+  copyShareBtn?.addEventListener('click', async () => {
+    const shareUrl = new URL(window.location.href);
+    shareUrl.search = '';
+    const dVal = dailyInput?.value.trim() ?? '5';
+    const dayVal = daysInput?.value.trim() ?? '30';
+    const multVal = multiplierInput?.value.trim() ?? '1';
+    const totVal = directTotalInput?.value.trim() ?? '';
+    const monthsVal = activeMonthsInput?.value.trim() ?? '12';
+    if (totVal) shareUrl.searchParams.set('total', totVal);
+    else {
+      shareUrl.searchParams.set('daily', dVal);
+      shareUrl.searchParams.set('days', dayVal);
+    }
+    if (basisSelect && basisSelect.value !== 'actual_transfer') shareUrl.searchParams.set('basis', basisSelect.value);
+    if (multVal && multVal !== '1') shareUrl.searchParams.set('mult', multVal);
+    if (prefSelect && prefSelect.value !== 'monthly') shareUrl.searchParams.set('pref', prefSelect.value);
+    if (monthsVal && monthsVal !== '12') shareUrl.searchParams.set('months', monthsVal);
+    shareUrl.hash = 'calculator';
+
+    let ok = false;
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(shareUrl.toString());
+        ok = true;
+      } catch {
+        ok = false;
+      }
+    }
+    if (shareStatus) {
+      shareStatus.textContent = ok
+        ? `已复制本地参数链接：${shareUrl.search}`
+        : `请手动复制参数链接：${shareUrl.toString()}`;
+    }
+  });
+
+  resetBtn?.addEventListener('click', () => {
+    if (dailyInput) dailyInput.value = '5';
+    if (dailySlider) {
+      dailySlider.value = '5';
+      syncSliderVisual(dailySlider);
+      dailySlider.setAttribute('aria-valuetext', '每日 5 GB');
+    }
+    if (daysInput) daysInput.value = '30';
+    if (daysSlider) {
+      daysSlider.value = '30';
+      syncSliderVisual(daysSlider);
+      daysSlider.setAttribute('aria-valuetext', '30 天');
+    }
+    if (basisSelect) basisSelect.value = 'actual_transfer';
+    if (multiplierInput) multiplierInput.value = '1';
+    if (prefSelect) prefSelect.value = 'monthly';
+    if (directTotalInput) directTotalInput.value = '';
+    if (activeMonthsInput) activeMonthsInput.value = '12';
+    if (shareStatus) shareStatus.textContent = '';
+    userModified = false;
+    document.querySelectorAll('.scenario-btn').forEach((b) => b.classList.remove('is-selected'));
+    renderCalculation(false);
+  });
+
+  // Expose scenario loader custom event listener
+  window.addEventListener('gsy:load-scenario', (ev) => {
+    const detail = (ev as CustomEvent<{ dailyGB: number; days: number; acceptsAnnual?: boolean }>).detail;
+    if (!detail) return;
+    if (directTotalInput) directTotalInput.value = '';
+    if (dailyInput) dailyInput.value = String(detail.dailyGB);
+    if (dailySlider) {
+      dailySlider.value = String(Math.min(25, Math.max(0, detail.dailyGB)));
+      syncSliderVisual(dailySlider);
+      dailySlider.setAttribute('aria-valuetext', `每日 ${detail.dailyGB} GB`);
+    }
+    if (daysInput) daysInput.value = String(detail.days);
+    if (daysSlider) {
+      daysSlider.value = String(Math.min(31, Math.max(1, detail.days)));
+      syncSliderVisual(daysSlider);
+      daysSlider.setAttribute('aria-valuetext', `${detail.days} 天`);
+    }
+    if (prefSelect) {
+      prefSelect.value = detail.acceptsAnnual ? 'annual_ok' : 'monthly';
+    }
+    renderCalculation(true);
+    document.getElementById('calculator')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Apply optional URL query parameters safely (pure client-side, zero upload)
+  const sp = new URLSearchParams(window.location.search);
+  let loadedFromUrl = false;
+  const qDaily = sp.get('daily');
+  const qDays = sp.get('days');
+  const qTotal = sp.get('total');
+  const qMult = sp.get('mult');
+  const qBasis = sp.get('basis');
+  const qPref = sp.get('pref');
+  const qMonths = sp.get('months');
+
+  if (qDaily && /^\d{1,5}(?:\.\d{1,2})?$/.test(qDaily) && dailyInput && dailySlider) {
+    dailyInput.value = qDaily;
+    dailySlider.value = String(Math.min(25, Math.max(0, Number(qDaily))));
+    dailySlider.setAttribute('aria-valuetext', `每日 ${qDaily} GB`);
+    loadedFromUrl = true;
+  }
+  if (qDays && /^\d{1,2}$/.test(qDays) && Number(qDays) >= 1 && Number(qDays) <= 31 && daysInput && daysSlider) {
+    daysInput.value = qDays;
+    daysSlider.value = qDays;
+    daysSlider.setAttribute('aria-valuetext', `${qDays} 天`);
+    loadedFromUrl = true;
+  }
+  if (qTotal && /^\d{1,6}(?:\.\d{1,2})?$/.test(qTotal) && directTotalInput) {
+    directTotalInput.value = qTotal;
+    loadedFromUrl = true;
+  }
+  if (qMult && /^\d{1,2}(?:\.\d{1,2})?$/.test(qMult) && Number(qMult) > 0 && multiplierInput) {
+    multiplierInput.value = qMult;
+    loadedFromUrl = true;
+  }
+  if ((qBasis === 'actual_transfer' || qBasis === 'already_billed') && basisSelect) {
+    basisSelect.value = qBasis;
+    loadedFromUrl = true;
+  }
+  if ((qPref === 'monthly' || qPref === 'annual_ok' || qPref === 'one_time_check') && prefSelect) {
+    prefSelect.value = qPref;
+    loadedFromUrl = true;
+  }
+  if (qMonths && /^\d{1,2}$/.test(qMonths) && Number(qMonths) >= 1 && Number(qMonths) <= 12 && activeMonthsInput) {
+    activeMonthsInput.value = qMonths;
+    loadedFromUrl = true;
+    if (advDetails) advDetails.open = true;
+  }
+
+  // Initial sync without marking userModified unless URL presets supplied
+  if (dailySlider) syncSliderVisual(dailySlider);
+  if (daysSlider) syncSliderVisual(daysSlider);
+  renderCalculation(loadedFromUrl);
+</script>

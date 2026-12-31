@@ -1,0 +1,84 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'os-matrix', label: '源资料标注的平台与系统版本' },
+  { id: 'device-vs-ip', label: '设备数量、并发公网IP与共享边界' },
+  { id: 'platform-clues', label: 'AI与流媒体标注的核验口径' },
+  { id: 'prep-steps', label: '开始使用前的四项本地准备' },
+];
+
+const faqs = [
+  {
+    question: '老款 macOS 10.14 或 Android 4.4 还能使用源资料列出的客户端吗？',
+    answer: '源资料客户端入口标注的系统下限为 Android 5.0+、iOS 12.0+、macOS 10.15+ 和 Windows 10+。低于这些版本时可能出现兼容性风险，请以实际客户端发布说明为准。',
+  },
+  {
+    question: '“不限设备数量”是不是允许把订阅链接发到公开群里大家一起用？',
+    answer: '绝对不行。设备数、并发公网 IP 数与账号共享许可属于不同条款维度，公开传播订阅地址既会导致流量瞬间耗尽，也可能触发风控并泄露个人使用凭据。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云多设备与客户端准备指南｜系统版本与边界"
+  description="梳理光速云 V4.1.1 源资料记载的四大操作系统客户端版本要求、多设备在线与并发公网 IP 的区别，以及 AI 与流媒体兼容核验口径。"
+  canonicalPath="/guides/device-and-client-prep/"
+  eyebrow="专题指南｜设备与兼容"
+  h1="光速云多设备与客户端准备指南：系统版本与使用边界"
+  lead="选好套餐并不等于马上能顺畅在手机、电脑和路由器上跑起来。本页梳理了源资料中可核实的客户端系统门槛、多端在线边界与平台兼容提示，帮你提前避开环境踩坑。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '多设备与客户端' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '消耗异常排查', href: '/guides/troubleshooting-quota/' },
+    { label: '常见问题百科', href: '/faq/' },
+    { label: '隐私与本地计算说明', href: '/privacy/' },
+    { label: '套餐总览', href: '/plans/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.androidVersions, OFFICIAL_SOURCES.appleIos, OFFICIAL_SOURCES.appleMacos, OFFICIAL_SOURCES.msWindows]}
+>
+  <div class="answer-first">
+    <strong>核实摘要：</strong>源资料客户端入口列明四大主流系统门槛：<strong>Android 5.0+</strong>（2 个客户端）、<strong>iOS 12.0+</strong>（1 个）、<strong>macOS 10.15+</strong>（1 个）与 <strong>Windows 10+</strong>（1 个），均提供直接下载与扫码方式线索。具体安装包与兼容版本需在目标官方渠道获取并自行校验。
+  </div>
+
+  <h2 id="os-matrix">源资料标注的平台与系统版本</h2>
+  <div class="callout-info">
+    说明：下表整理自项目方 2026-12-27 确认的 V4.1.1 源资料摘录；四个平台在源资料中均记载支持“直接下载、扫码”两种获取方式。本站不托管任何可执行安装包，亦不对具体第三方软件版本做持续可用性保证。
+  </div>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">操作系统</th>
+          <th scope="col">源资料标注版本下限</th>
+          <th scope="col">列出入口数量</th>
+          <th scope="col">典型设备核查要点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Android</td><td>5.0 及以上</td><td>2 个客户端</td><td>留意后台省电限制与系统更新直连</td></tr>
+        <tr><td>iOS</td><td>12.0 及以上</td><td>1 个客户端</td><td>留意蜂窝数据切换与系统代理权限</td></tr>
+        <tr><td>macOS</td><td>10.15 及以上</td><td>1 个客户端</td><td>留意系统时间校准与终端命令行代理变量</td></tr>
+        <tr><td>Windows</td><td>10 及以上</td><td>1 个客户端</td><td>留意安全软件网页盾与旧浏览器扩展冲突</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="device-vs-ip">设备数量、并发公网 IP 与共享边界</h2>
+  <p>看套餐介绍时，“不限设备数量”或“多设备不限量同时在线（列举电脑、手机和路由器）”很容易让人放松警惕。但从网络工程角度看，至少有三层概念必须严格区分：</p>
+  <ol>
+    <li><strong>终端数量（设备数）：</strong>同一个人名下的笔记本、台式机、主力手机、平板和软路由加起来可能就有五六台设备，同时登录通常落在个人合理多端范围内。</li>
+    <li><strong>并发公网 IP 数：</strong>家里所有设备连同一个 Wi-Fi 出口时共享同一个公网 IP，但如果你在公司电脑、蜂窝网络手机以及异地平板上同时大量拉流，就产生了多个并发公网 IP。部分服务风控规则会关注异常多 IP 并发。</li>
+    <li><strong>账号共享许可：</strong>把个人订阅凭据交给多位亲友甚至陌生人长期共享，不仅存在安全与流量被偷跑的风险，也违背常规单人服务约定，实际权限务必以服务条款为准。</li>
+  </ol>
+
+  <h2 id="platform-clues">AI 与流媒体标注的核验口径</h2>
+  <p>源资料记载前六款套餐列出了 Netflix、Disney+、ChatGPT 和 TikTok 等常见平台场景；定制套餐则列举了 ChatGPT、Claude、TikTok 直播及流媒体访问，但未逐项单列 Netflix 与 Disney+。必须客观强调：<strong>“页面列举支持场景”不等于“分地区实测 100% 解锁”</strong>。各平台的风控策略、登录验证机制与地区版权库随时在变动，如需依赖特定服务办公或直播，应先以低门槛单月档（如极速A版）在自己的真实终端与地区网络环境下亲测验证。</p>
+
+  <h2 id="prep-steps">开始使用前的四项本地准备</h2>
+  <p>正式切换设备前，建议做好四件零成本的小事：第一，检查手机与电脑系统时间是否已开启自动校准，因为误差超过几十秒常会导致加密握手直接失败；第二，确认旧代理软件、系统 VPN 插件或浏览器分流扩展不会互相抢占系统代理端口；第三，提前在路由器或客户端中规划好“国内直连/局域网绕过”规则，防止微信传图、网盘备份或系统更新白白吃掉套餐流量；第四，妥善保管自己的订阅信息，切勿在公开论坛、网盘或不明测速网站中粘贴。</p>
+  <p>另外，如果家里准备在软路由上统一配置透明代理，务必提前梳理局域网内哪些电视盒子、游戏主机或监控摄像头其实根本不需要走外部节点。很多用户第一次装好路由器全局代理后，短短几天就惊讶地发现流量耗尽，复盘才发现原来是电视盒子后台缓存国内电视剧和游戏主机自动更新补丁所致。按设备或域名做好分流规划，不仅能省下大笔不必要的流量成本，还能让日常访问本地服务更顺滑。</p>
+</SubPageLayout>

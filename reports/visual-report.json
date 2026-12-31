@@ -1,0 +1,63 @@
+{
+  "generatedOn": "2026-12-30",
+  "overallSSIM": 0.5129,
+  "pixelMatchPct": 74.05,
+  "heightDeltaPx": 0,
+  "regionScores": [
+    {
+      "region": "header",
+      "yRange": "0-68",
+      "ssim": 0.6788,
+      "pixelMatchPct": 87.03
+    },
+    {
+      "region": "hero",
+      "yRange": "68-476",
+      "ssim": 0.3514,
+      "pixelMatchPct": 55.97
+    },
+    {
+      "region": "calculator",
+      "yRange": "476-868",
+      "ssim": 0.5362,
+      "pixelMatchPct": 71.1
+    },
+    {
+      "region": "plans",
+      "yRange": "868-1380",
+      "ssim": 0.5199,
+      "pixelMatchPct": 81.99
+    },
+    {
+      "region": "scenarios",
+      "yRange": "1380-1560",
+      "ssim": 0.6312,
+      "pixelMatchPct": 81.3
+    },
+    {
+      "region": "faq",
+      "yRange": "1560-1842",
+      "ssim": 0.6008,
+      "pixelMatchPct": 88.91
+    },
+    {
+      "region": "footer",
+      "yRange": "1842-2021",
+      "ssim": 0.4279,
+      "pixelMatchPct": 63.38
+    }
+  ],
+  "horizontalOverflowViewports": [],
+  "artifacts": [
+    "screenshots/compare-side-by-side.png",
+    "screenshots/compare-overlay-50.png",
+    "screenshots/diff-ref-vs-actual.png",
+    "screenshots/capture-ref-778.png",
+    "screenshots/capture-desktop-1280.png",
+    "screenshots/capture-desktop-1440.png",
+    "screenshots/capture-desktop-1920.png",
+    "screenshots/capture-tablet-768.png",
+    "screenshots/capture-mobile-390.png",
+    "screenshots/capture-mobile-360.png"
+  ]
+}

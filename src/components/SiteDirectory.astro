@@ -1,0 +1,29 @@
+---
+import { DIRECTORY_GROUPS, SITE_PAGES } from '../data/site-nav';
+import brand from '../data/brand.json';
+
+const promoEnabled = process.env.PROMO_ENABLED !== 'false';
+---
+
+<nav class="site-directory" aria-label="全站栏目与套餐目录" data-pagefind-ignore="all">
+  <div class="container directory-grid">
+    {DIRECTORY_GROUPS.map((grp) => {
+      const items = SITE_PAGES.filter((p) => p.group === grp.key && (p.indexable || p.url === '/search/'));
+      return (
+        <div class="directory-row">
+          <span class="directory-label">{grp.label}</span>
+          {items.map((item) => (
+            <a href={item.url}>{item.navLabel}</a>
+          ))}
+        </div>
+      );
+    })}
+    <p class="directory-note">
+      {promoEnabled ? (
+        <>提示：首屏「官网注册入口」为推广外链（已标注 <code>nofollow sponsored</code>），通过该链接注册可能为本站带来佣金；本站不含站内登录、注册、支付或订单系统，计算均在本地浏览器完成。信息核实日期：{brand.confirmedOn}。</>
+      ) : (
+        <>提示：当前为无推广纯净构建版本，不含任何推广外链或站内登录、注册、支付与订单系统；全部流量计算与检索均在本地浏览器完成。信息核实日期：{brand.confirmedOn}。</>
+      )}
+    </p>
+  </div>
+</nav>

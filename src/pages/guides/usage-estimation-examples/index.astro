@@ -1,0 +1,125 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'quick-ref', label: '每日1GB至50GB速查表' },
+  { id: 'how-to-read', label: '怎么看贴线临界与余量' },
+  { id: 'self-measure', label: '三天与七天本地自测法' },
+  { id: 'scenarios-math', label: '典型日耗来源拆解' },
+  { id: 'faq-boundary', label: '常见估算偏差提醒' },
+];
+
+const rows = [
+  { daily: '1 GB/天', month30: '30 GB', month31: '31 GB', annualOk: '可兼看轻量B版（69 GB）', monthlyPlan: '极速A版（168 GB）', buffer: '138 GB' },
+  { daily: '2 GB/天', month30: '60 GB', month31: '62 GB', annualOk: '稳贴轻量B版上限', monthlyPlan: '极速A版（168 GB）', buffer: '108 GB' },
+  { daily: '2.3 GB/天', month30: '69 GB', month31: '71.3 GB', annualOk: '30天恰好满额、31天超标', monthlyPlan: '极速A版（168 GB）', buffer: '99 GB' },
+  { daily: '3 GB/天', month30: '90 GB', month31: '93 GB', annualOk: '已超出轻量B版', monthlyPlan: '极速A版（168 GB）', buffer: '78 GB' },
+  { daily: '5 GB/天', month30: '150 GB', month31: '155 GB', annualOk: '不适用年付轻量档', monthlyPlan: '极速A版（168 GB）', buffer: '18 GB' },
+  { daily: '5.6 GB/天', month30: '168 GB', month31: '173.6 GB', annualOk: '需考虑升档缓冲', monthlyPlan: '极速A版满线（贴线谨慎）', buffer: '0 GB' },
+  { daily: '8 GB/天', month30: '240 GB', month31: '248 GB', annualOk: '建议直选主力月付', monthlyPlan: '流光C版（268 GB）', buffer: '28 GB' },
+  { daily: '10 GB/天', month30: '300 GB', month31: '310 GB', annualOk: '跨入中高流量区间', monthlyPlan: '量子B版（568 GB）', buffer: '268 GB' },
+  { daily: '15 GB/天', month30: '450 GB', month31: '465 GB', annualOk: '满载效率较突出', monthlyPlan: '量子B版（568 GB）', buffer: '118 GB' },
+  { daily: '20 GB/天', month30: '600 GB', month31: '620 GB', annualOk: '先排查偷跑再决定', monthlyPlan: '无界A版（938 GB）', buffer: '338 GB' },
+  { daily: '30 GB/天', month30: '900 GB', month31: '930 GB', annualOk: '接近常规封顶红线', monthlyPlan: '无界A版（938 GB）', buffer: '38 GB' },
+  { daily: '40 GB/天', month30: '1,200 GB', month31: '1,240 GB', annualOk: '超出标准月付上限', monthlyPlan: '需联系站长人工评估', buffer: '超额 262 GB' },
+  { daily: '50 GB/天', month30: '1,500 GB', month31: '1,550 GB', annualOk: '高强度业务级需求', monthlyPlan: '需联系站长人工评估', buffer: '超额 562 GB' },
+];
+
+const faqs = [
+  {
+    question: '为什么表中 2.3 GB/天在 30 天和 31 天下的结论不一样？',
+    answer: '轻量B版每月额定 69 GB，按 30 天平均正好是 2.3 GB/天；但遇到需要按自然月 31 天估算时，2.3 × 31 等于 71.3 GB，会小幅超过 69 GB。规划预算时务必按你真实使用的最大周期天数检查余量。',
+  },
+  {
+    question: '每天 5.6 GB 刚好等于 168 GB，我应该选极速A版还是流光C版？',
+    answer: '按数学公式 5.6 × 30 = 168 GB，极速A版在零误差情况下刚好够用；但实际使用中系统补丁、视频预加载和网页重传很容易产生几个 GB 的波动。如果你长期贴着 160–168 GB 边缘，多付 9 元升至流光C版（268 GB）通常更稳妥。',
+  },
+  {
+    question: '这张对照表假设的流量倍率是多少？',
+    answer: '本表全部数值均基于 1 倍计费（即已计费流量等于实际传输量）计算，与光速云 V4.1.1 源资料中 P01 至 P06 标注的 1× 口径一致。若未来使用到其他高倍率线路，需先用首页计算器调整倍率后再查档。',
+  },
+];
+---
+
+<SubPageLayout
+  title="每日1GB至50GB流量对照表｜月用量估算与自测法"
+  description="覆盖每日 1 GB 到 50 GB 的光速云月用量对照表（同时列出 30 天与 31 天差异），配套三天与七天本地自测步骤、贴线余量判断和各档落点分析。"
+  canonicalPath="/guides/usage-estimation-examples/"
+  eyebrow="专题指南｜日用量对照与自测"
+  h1="每日 1 GB 至 50 GB 流量对照表与本地自测法"
+  lead="只知道“自己每天大概用几个 G”却不想来回拖滑杆？本页把从每天 1 GB 到 50 GB 的常见区间一次性算清，同时给出不依赖任何账号权限的三天与七天真实自测流程。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '日用量对照表' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '打开首页流量计算器', href: '/#calculator' },
+    { label: '多年总成本推演', href: '/guides/annual-vs-monthly-vs-onetime-matrix/' },
+    { label: '倍率与计费口径', href: '/guides/traffic-multiplier-math/' },
+    { label: '极速A版 vs 流光C版', href: '/guides/speed-a-vs-stream-c/' },
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+  ]}
+  ogImage="/images/og-usage-table.png"
+  sources={[OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.rfc3339]}
+>
+  <div class="answer-first">
+    <strong>对照结论速读：</strong>按 30 天与 1× 倍率折算，<strong>每日 ≤ 2.3 GB</strong> 才触及年付轻量B版（69 GB）门槛；<strong>每日 ≤ 5.6 GB</strong> 落入极速A版（168 GB）；<strong>5.7–8.9 GB</strong> 落入流光C版（268 GB）；<strong>9.0–18.9 GB</strong> 落入量子B版（568 GB）；<strong>19.0–31.2 GB</strong> 落入无界A版（938 GB，封顶非无限）；超过 <strong>31.27 GB/天</strong> 就会突破标准月付上限。
+  </div>
+
+  <h2 id="quick-ref">每日 1 GB 至 50 GB 速查表</h2>
+  <div class="callout-info">
+    <strong>统一计算前提：</strong>下表按光速云 2026-12-27 核实价格与额度快照生成，所有数值均为假设每日匀速消耗且倍率为 1× 时的数学演示（非平台统计数据）；余量列按 30 天周期与推荐标准月付上限之差计算。
+  </div>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">假设日用量</th>
+          <th scope="col">30天合计</th>
+          <th scope="col">31天合计</th>
+          <th scope="col">周期/阶梯说明</th>
+          <th scope="col">标准月付落点</th>
+          <th scope="col">30天余量/缺口</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><strong>{r.daily}</strong></td>
+            <td>{r.month30}</td>
+            <td>{r.month31}</td>
+            <td>{r.annualOk}</td>
+            <td>{r.monthlyPlan}</td>
+            <td>{r.buffer}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="how-to-read">怎么看“贴线临界”与安全余量</h2>
+  <p>查表最容易犯的一个错误，就是把某一行算出来的“余量 0 GB”当成“可以放心买”。真实网络行为从来不会像钟表一样每天分毫不差地消耗 5.6 GB。周一到周五你可能每天只查资料用掉 2.5 GB，可到了周六晚上看了一部高码率纪录片或者顺手更新了两套大型软件环境，单日消耗就能猛蹿到 18 GB。只要月末两三天里碰上一次这样的尖峰，卡死在 0 GB 余量上的套餐就会提前断流。</p>
+  <p>因此更稳妥的选档习惯是先给表里的平均日用量乘以 1.15 到 1.25 的弹性系数。举个直观的例子：如果你觉得自己平均每天大约消耗 4.8 GB（30 天合计 144 GB），乘以 1.15 后就是 165.6 GB，依然处于极速A版之内但已经贴着天花板；乘以 1.25 后是 180 GB，此时直接观察流光C版（268 GB）往往能换来更从容的体验。反过来，如果你的余量已经超过 250 GB 且连续两个周期都用不到一半，就可以在下次续费时安心往回调一档。</p>
+
+  <h2 id="self-measure">三天与七天本地自测法（零账号依赖）</h2>
+  <p>比起猜测“看视频一小时耗多少”，用自己手头设备做一次短周期采样准确得多。具体步骤完全在终端本地完成，无需把任何日志或凭据发给第三方：</p>
+  <ol>
+    <li><strong>挑选典型采样日：</strong>如果是上班族，务必把至少两个工作日和一个周末休息日放进三天采样窗口；如果是学生或自由职业者，直接连续记录七天更能抹平某一天追剧或赶项目的偶然波动。</li>
+    <li><strong>清零或抄录起点读数：</strong>在电脑客户端或手机系统“蜂窝网络/无线局域网流量统计”里，记录开始时刻的累计字节值。留意要同时看上传与下载之和，因为大多数代理账单按双向计费。</li>
+    <li><strong>区分直连与代理比例：</strong>在常规规则分流模式下照常工作学习，观察三天或七天结束后外部代理通道实际产生的累计 GB 数，千万别把国内看本地直播或拉取内网镜像包的流量混进来。</li>
+    <li><strong>放大并预留缓冲：</strong>将三天累计值乘以 10（或七天累计值乘以 4.3），得到月度原始基准线；再按前文建议加上百分之十五的突发缓冲带，填进 <a href="/#calculator">首页智能流量计算器</a> 即可获得专属落点。</li>
+  </ol>
+
+  <h2 id="scenarios-math">典型日耗来源拆解：你的 5 GB 到底花在哪</h2>
+  <p>许多人看到“每天 5 GB”的第一反应是觉得不可思议：“我既不天天下载电影，怎么可能用掉那么多？”实际上，把日常碎屑加起来往往会让人吃一惊。下面列出几类常见活动的大致量级估算（均为常见码率下的粗略规划参考，并非实测统计）：</p>
+  <ul>
+    <li><strong>纯文字网页、收发邮件与轻量代码拉取：</strong>通常每小时仅数十兆字节，全天高强度浏览八小时也很少突破 1 GB。</li>
+    <li><strong>在线标清与高清视频流：</strong>720p 每小时大约 0.9–1.5 GB，1080p 往往达到 1.5–3 GB，如果是高帧率 4K 画面，一小时就可能冲高到 6–10 GB 以上。</li>
+    <li><strong>远程视频会议与共享屏幕：</strong>双向音视频流叠加桌面共享，开启高清摄像头连续开会两小时，上行加下行合计消耗 1.5–3 GB 并不少见。</li>
+    <li><strong>设计素材上传与云盘备份：</strong>很多创作者容易忽略上行计费，一次同步 4 GB 工程压缩包，哪怕当天什么网页都没开，账面流量也会立刻跳涨 4 GB。</li>
+  </ul>
+
+  <h2 id="faq-boundary">常见估算偏差提醒</h2>
+  <p>对照速查表做决定前，再快速核对三个边界：第一，表内推荐仅按<strong>标准月付额度</strong>初筛，如果你属于一年只偶尔出境两三次、累计总需求不超过 247 GB 的低频场景，请改看 <a href="/plans/one-time-147/">一次性套餐（147 元共 247 GB 总量）</a>，不要被表里“月付落点”误导去按月持续空耗；第二，如果你确实发现 30 天净需求稳超 938 GB，请先排查客户端是不是误开了全局代理导致国内业务走错通道，确认无误后再翻阅 <a href="/guides/over-limit-and-custom-checklist/">超额核对清单</a>；第三，表里列出 30 天与 31 天两列是为了提醒大月错位效应，而光速云现有五款周期套餐统一采用“购买日起每 30 天刷新”，详细日历推演请跳转 <a href="/guides/reset-cycle-30days/">30 天刷新机制专题</a>。</p>
+</SubPageLayout>

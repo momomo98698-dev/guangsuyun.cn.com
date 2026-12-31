@@ -1,0 +1,70 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import ChecklistCopy from '../../../components/ChecklistCopy.astro';
+import brand from '../../../data/brand.json';
+
+const toc = [
+  { id: 'over-938-meaning', label: '突破938GB意味着什么' },
+  { id: 'two-paths', label: '先排除虚耗还是直接询价定制' },
+  { id: 'six-questions', label: '联系站长前必问的六项核对清单' },
+  { id: 'boundary', label: '切忌做的三个错误假设' },
+];
+
+const faqs = [
+  {
+    question: '为什么定制套餐不直接标出每 100 GB 加收多少钱？',
+    answer: '因为定制配置涉及 IPLC 路由、地区 IP 属性、带宽保障以及是否独享等多重变量，没有统一自助单价。所有超额计费与扩容报价均需根据具体业务需求人工核定。',
+  },
+  {
+    question: '如果我的净月耗是 1,200 GB，可以先买无界A版再叠加其他方案吗？',
+    answer: '当前源资料未明确说明多份月付套餐能否在同一账号内叠加或按需重置流量，请直接联系站长确认可行组合，切勿未经核实自行重复下单。',
+  },
+];
+---
+
+<SubPageLayout
+  title="月用量超938GB怎么办｜无界A版边界与定制清单"
+  description="说明预计月流量超过无界A版 938 GB/月上限后的合规应对路径，整理联系站长定制询价前建议书面确认的六项关键条款。"
+  canonicalPath="/guides/over-limit-and-custom-checklist/"
+  eyebrow="专题指南｜超额与定制"
+  h1="月用量超过 938 GB 怎么办：无界A版边界与定制核对清单"
+  lead="当首页计算器跳出“现有标准月付套餐额度不足”时，说明你的预计月度需求已经冲破了光速云常规套餐的最高封顶线。与其胡乱猜测“定制一定无限量”，不如先按这份清单理清需求。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '超额与定制核对' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '无界A版详情', href: '/plans/boundless-a/' },
+    { label: '定制套餐详情', href: '/plans/custom/' },
+    { label: '消耗异常排查', href: '/guides/troubleshooting-quota/' },
+    { label: '联系与纠错', href: '/contact/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.rfc8446]}
+>
+  <div class="answer-first">
+    <strong>处理顺序：</strong>先确认 938 GB+ 是否全是净业务刚需（排除误走代理的国内下载与网盘备份）；若确属刚需，请带着目标地区、预计总流量、峰值带宽与 IP 属性需求联系官方唯一登记 Telegram <a href={brand.telegramUrl} target="_blank" rel="noopener noreferrer">{brand.telegramHandle}</a> 人工确认配置与报价。
+  </div>
+
+  <h2 id="over-938-meaning">突破 938 GB 意味着什么</h2>
+  <p>无界A版（¥138/月，938 GB/月）是光速云常规标准月付中额度最大的一档，按 30 天算平均每天约 31.27 GB。对单人日常工作而言，这已经是一个非常大的容量。所以一旦你的计算结果突破 938 GB，通常只有两种可能：第一种是<strong>计算口径出了偏差</strong>——比如把已计费流量误乘了高倍率，或者把局域网/国内大文件备份也算了进来；第二种则是你确实属于高并发工作室、跨境直播团队、重度视频剪辑传输或高频云端同步场景。</p>
+
+  <h2 id="two-paths">先排除虚耗还是直接询价定制</h2>
+  <p>如果是第一种可能，花十分钟照着 <a href="/guides/troubleshooting-quota/">消耗异常排查清单</a> 检查一次客户端分流设置和倍率口径，很多时候能把虚假的 1,200 GB 估算值直接压回到 500–800 GB，稳稳落进量子B版或无界A版里省下一大笔预算。只有当你核实过历史账单确实每个月都要跑出 1 TB 以上的有效外部数据，才真正需要进入人工定制咨询环节。</p>
+
+  <h2 id="six-questions">联系站长前必问的六项核对清单</h2>
+  <p>源资料专门提示了定制询价的关键风险点。沟通时建议逐条写清楚并留存书面确认，避免交付后出现预期落差：</p>
+  <ol>
+    <li><strong>IP 所属地区与类型：</strong>明确是否指定美国或其他地区，是否要求原生家宽、静态纯净属性，以及是否承诺非机房广播段或非 IDC 属性。</li>
+    <li><strong>独享与共享条件：</strong>确认所选 IP 与对应接入带宽究竟是个人/团队独享，还是与其他定制客户共享资源池。</li>
+    <li><strong>总流量上限与刷新日：</strong>写清每月赠送或购买的精确 GB 数、刷新基准日、流量倍率是否为 1 倍，以及未使用额度是否清零。</li>
+    <li><strong>流量超额收费规则：</strong>确认当月意外跑超合同流量时，是直接断流限速、按每 GB 单价后付费，还是支持手动加购流量包。</li>
+    <li><strong>带宽承诺与部署费用：</strong>确认是否保证基础下行/上行带宽、有没有一次性初装部署费以及协助调优的交付边界。</li>
+    <li><strong>售后响应时间：</strong>确认一对一技术支持与优先客服通道的工作时段及故障响应预期。</li>
+  </ol>
+
+  <ChecklistCopy idPrefix="guide-inquiry-tpl" hint="发单询价前可逐行填好这六项需求，保留书面确认，避免隐性超额条款。" />
+
+  <h2 id="boundary">切忌做的三个错误假设</h2>
+  <p>第一，不要以为“无界A版”没写数字上限——它明文封顶 938 GB/月。第二，不要以为“定制套餐展示价 680 元/月”能够默认包揽任意 TB 级流量——它仅标注参考赠送 500 GB/月。第三，沟通时不要发送你的密码、私钥或既有第三方订阅地址，只需客观陈述业务量级与配置偏好即可。</p>
+</SubPageLayout>

@@ -1,0 +1,55 @@
+---
+import faqJson from '../data/faq.json';
+import type { FAQItem } from '../lib/seo';
+
+const allFaqs = faqJson as FAQItem[];
+const featuredFaqs = allFaqs.filter((f) => f.featured);
+const moreFaqs = allFaqs.filter((f) => !f.featured);
+---
+
+<section class="faq-section" id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <h2 class="section-heading" id="faq-heading">常见问题</h2>
+
+    <div class="faq-list">
+      {featuredFaqs.map((item) => (
+        <details class="faq-item" id={item.id}>
+          <summary>
+            <span>{item.question}</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            {item.id === 'faq-contact' ? (
+              <p>
+                可通过官方唯一登记的 Telegram 联系方式{' '}
+                <a href="https://t.me/XXFF555333" rel="noopener noreferrer">@XXFF555333</a>{' '}
+                联系站长咨询套餐详情、超过 938 GB/月的大额需求或定制方案。页面底部同时提供一键复制联系方式按钮。
+              </p>
+            ) : (
+              <p>{item.answer}</p>
+            )}
+          </div>
+        </details>
+      ))}
+    </div>
+
+    {moreFaqs.length > 0 && (
+      <details class="faq-more-wrapper">
+        <summary>查看更多问题（{moreFaqs.length}）</summary>
+        <div class="faq-more-list">
+          {moreFaqs.map((item) => (
+            <details class="faq-item" id={item.id}>
+              <summary>
+                <span>{item.question}</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </summary>
+              <div class="faq-answer">
+                <p>{item.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </details>
+    )}
+  </div>
+</section>

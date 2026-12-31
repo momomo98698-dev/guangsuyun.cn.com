@@ -1,0 +1,75 @@
+{
+  "generatedOn": "2026-12-30",
+  "gates": {
+    "totalPages": 31,
+    "belowFloorCount": 0,
+    "belowFloor": [],
+    "crossPageDuplicateParagraphs": 0,
+    "highSimilarityPairsGE080": 0,
+    "max5GramJaccard": 0.0858,
+    "overLongTitles": 0,
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0,
+    "unparsedBold": 0,
+    "dupH2Count": 0,
+    "faqMismatch": 0,
+    "deadLinks": 0,
+    "orphanPages": 0,
+    "maxClickDepth": 1,
+    "unreachablePages": 0,
+    "constantColTables": 0
+  },
+  "tierSummary": [
+    {
+      "tier": "home",
+      "count": 1,
+      "minHan": 1053,
+      "medianHan": 1053,
+      "maxHan": 1053
+    },
+    {
+      "tier": "hub",
+      "count": 4,
+      "minHan": 2277,
+      "medianHan": 2330,
+      "maxHan": 2348
+    },
+    {
+      "tier": "utility",
+      "count": 3,
+      "minHan": 498,
+      "medianHan": 634,
+      "maxHan": 948
+    },
+    {
+      "tier": "pillar",
+      "count": 1,
+      "minHan": 13261,
+      "medianHan": 13261,
+      "maxHan": 13261
+    },
+    {
+      "tier": "guide",
+      "count": 9,
+      "minHan": 920,
+      "medianHan": 1085,
+      "maxHan": 1412
+    },
+    {
+      "tier": "entity",
+      "count": 7,
+      "minHan": 660,
+      "medianHan": 748,
+      "maxHan": 875
+    },
+    {
+      "tier": "filter",
+      "count": 6,
+      "minHan": 576,
+      "medianHan": 598,
+      "maxHan": 615
+    }
+  ],
+  "duplicateParagraphSamples": [],
+  "highSimPairs": []
+}

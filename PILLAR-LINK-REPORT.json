@@ -1,0 +1,9 @@
+{
+  "pillarUrl": "/guide/traffic-selection-pillar/",
+  "hanChars": 13261,
+  "minRequired": 10000,
+  "inboundEdgeCount": 39,
+  "outboundEdgeCount": 46,
+  "uniqueInboundPages": 31,
+  "uniqueOutboundPages": 31
+}

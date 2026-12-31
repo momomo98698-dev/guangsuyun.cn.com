@@ -1,0 +1,83 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'core-diff', label: '核心结构差异一目了然' },
+  { id: 'three-cases', label: '三类真实使用节奏盈亏演算' },
+  { id: 'hidden-constraints', label: '容易忽略的四项共同与差异点' },
+  { id: 'how-decide', label: '一句话拍板法' },
+];
+
+const faqs = [
+  {
+    question: '这两款特殊套餐能叠加页面其他优惠码吗？',
+    answer: '不能。V4.1.1 原资料对轻量B版和一次性套餐都明确标注为“不支持优惠打折”，下单预算请直接按 99 元和 147 元准备。',
+  },
+  {
+    question: '如果我只想留作半年后的出差备用，平时一丁点不用，选哪个？',
+    answer: '平时完全不用只等半年后集中用一次时，一次性套餐（共 247 GB）避免了前六个月每月 69 GB 白白刷新浪费；但请提前确认长期未使用的有效期限规则。',
+  },
+];
+---
+
+<SubPageLayout
+  title="轻量B版99元年付与一次性147元总量包深度对比"
+  description="逐项拆解光速云两款最易混淆的特殊套餐：99元年付轻量B版（69GB/月）与147元一次性套餐（共247GB）的适用节奏、单价与限制。"
+  canonicalPath="/guides/light-b-vs-one-time/"
+  eyebrow="专题指南｜热门横比"
+  h1="轻量B版（¥99/年）与一次性套餐（¥147/次）深度对比"
+  lead="这两档恰恰是光速云里咨询量最高、也最容易买混的一对产品：一个是花 99 元全年每月刷新 69 GB，一个是花 147 元一次买下 247 GB 总量。谁更值，全看你的流量是“均匀细水长流”还是“集中突发脉冲”。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '轻量B版vs一次性' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '轻量B版详情', href: '/plans/light-b/' },
+    { label: '一次性套餐详情', href: '/plans/one-time-147/' },
+    { label: '轻度用户选型', href: '/recommend/light-users/' },
+    { label: '备用总量包选型', href: '/recommend/backup-onetime/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.rfc3339, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.brandTelegram]}
+>
+  <div class="answer-first">
+    <strong>核心判据：</strong>如果你<strong>每个月都稳定开机</strong>、月均消耗 30–65 GB 且全年基本不断档，选 <a href="/plans/light-b/">轻量B版（¥99/年）</a> 更便宜（最高 828 GB/年总额）；如果你<strong>只在少数月份集中联网</strong>、或某一次需要用掉 100–247 GB，选 <a href="/plans/one-time-147/">一次性套餐（¥147/次）</a> 才不会被 69 GB 月上限卡脖子。
+  </div>
+
+  <h2 id="core-diff">核心结构差异一目了然</h2>
+  <div class="callout-info">
+    数据依据：2026-12-27 确认版本 V4.1.1。两者均为不支持优惠打折的特殊档位，且源资料均标注全节点 1 倍计费。
+  </div>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">对比维度</th>
+          <th scope="col">轻量B版（JC-001-P02）</th>
+          <th scope="col">一次性套餐（JC-001-P01）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>标价与支付</td><td>¥99/年（折算约 ¥8.25/月，非月付）</td><td>¥147/次（一次买断总量）</td></tr>
+        <tr><td>流量上限形态</td><td>69 GB/月（12 期合计最高 828 GB）</td><td>总计 247 GB（不按月刷新）</td></tr>
+        <tr><td>单月爆发承受力</td><td>单期严禁超过 69 GB</td><td>只要余额够，单月可一次用完 247 GB</td></tr>
+        <tr><td>线路标注差异</td><td>全 IPLC（含韩国、阿根廷等清单）</td><td>全 IEPL（常规地区清单）</td></tr>
+        <tr><td>时间风险表述</td><td>全年绑定，中途停用成本上升</td><td>原名含“永久”不作永久服务承诺</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="three-cases">三类真实使用节奏盈亏演算</h2>
+  <p>光背参数表还是容易犹豫，我们直接代入三个生活中最常出现的剧本，看看钱和流量各自会怎么走：</p>
+  <ol>
+    <li><strong>剧本一｜全年均匀轻办公（每月 45 GB × 12 个月 = 540 GB）：</strong>轻量B版 99 元轻松全覆盖，真实成本低至约 0.183 元/GB；如果错买了 147 元一次性套餐，第 6 个月就会彻底用光 247 GB，整年算下来还得再补买第三份才能撑完全年（441 元），足足贵了四倍多。</li>
+    <li><strong>剧本二｜寒暑假与季度出差脉冲（全年仅用 3 次，每次 80 GB = 240 GB）：</strong>一次性套餐一份 147 元刚好全部拿下还余 7 GB，完全不担心闲置月份过期；反观轻量B版虽然只要 99 元，但单月 69 GB 上限会在每一次出差第 20 多天就见底断流，反而误事。</li>
+    <li><strong>剧本三｜纯备用兜底（全年偶尔救急，累计 50 GB）：</strong>此时如果单纯看金额，轻量B版 99 元确实比一次性套餐 147 元便宜 48 元！前提是你确认一年内就只打算留 12 个月备用。如果第二年仍想延续备用状态，轻量B版第二年要再付 99 元（两年累计 198 元），而一次性套餐那 247 GB 只要服务状态正常且条款允许，第二年还有 197 GB 余额可用，长期持有成本反倒低于连续续费年付。</li>
+  </ol>
+
+  <h2 id="hidden-constraints">容易忽略的四项共同与差异点</h2>
+  <p>除了金额和流量，两者在细节标注上也藏着值得留意的区别：第一，地区清单里轻量B版把台湾列为 10 个并多出韩国与阿根廷，有明确数字地区共 64 个；一次性套餐台湾为 5 个，按常规清单列示且未单列总数。第二，线路名词上轻量B版写全 IPLC、一次性套餐写全 IEPL，但双方均无本站独立实测数据，不可据此直接断定速度快慢。第三，两者均注明不支持打折，且都未明确支持跨条件任意退款或更改套餐类型。第四，一次性套餐原名包含“致敬斯诺克147永久C套餐”，再次提醒不得把“永久”当成绝对无限期承诺。</p>
+
+  <h2 id="how-decide">一句话拍板法</h2>
+  <p>最后送你一个 3 秒判断问题：<strong>“我未来十二个月里，会不会经常在某一个 30 天内超过 69 GB？”</strong> 如果答案是“会”，直接淘汰轻量B版，按集中程度在 <a href="/plans/speed-a/">极速A版</a> 和一次性套餐之间选；如果答案是“绝不会，且我确定全年每月都要用”，那么轻量B版就是 99 元拿稳全年的实在选择；如果你既想要不断流、又不想绑定一年，先去 <a href="/#calculator">首页计算器</a> 算清真实单月值再起步永远最稳妥。</p>
+</SubPageLayout>

@@ -1,0 +1,213 @@
+{
+  "targetDir": "dist-no-promo",
+  "expectedIndexable": true,
+  "totalChecks": 41,
+  "failures": 0,
+  "checks": [
+    {
+      "name": "title present",
+      "status": "PASS",
+      "detail": "光速云官网｜套餐价格、流量计算器与套餐选择指南"
+    },
+    {
+      "name": "meta description present",
+      "status": "PASS",
+      "detail": "len=61"
+    },
+    {
+      "name": "robots meta matches mode",
+      "status": "PASS",
+      "detail": "expected index, follow"
+    },
+    {
+      "name": "canonical absolute URL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "Open Graph tags",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "favicon linked",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "single H1 == 光速云",
+      "status": "PASS",
+      "detail": "count=1"
+    },
+    {
+      "name": "no duplicate H2 headings",
+      "status": "PASS",
+      "detail": "h2=每月需要多少流量？, 套餐一览, 使用场景, 常见问题"
+    },
+    {
+      "name": "zero unparsed ** tokens",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 轻量B版",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 极速A版",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 流光C版",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 量子B版",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 无界A版",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 一次性套餐",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 定制套餐",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥99/年",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥25/月",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥34/月",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥68/月",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥138/月",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains ¥147/次",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 展示价 ¥680/月",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "static HTML contains 共247 GB",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no false 247 GB/月 claim",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no raw ISO T00:00:00 dates",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD includes Organization",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD includes WebSite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD includes WebPage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD includes ItemList",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "JSON-LD includes FAQPage",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no fake AggregateRating/Review schema",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "FAQPage JSON-LD matches visible summary verbatim",
+      "status": "PASS",
+      "detail": "schema=8, dom=8"
+    },
+    {
+      "name": "all <img> declare width & height",
+      "status": "PASS",
+      "detail": "total=9, missing=0"
+    },
+    {
+      "name": "production robots.txt Allow / + Sitemap",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "sitemap.xml has real lastmod",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "sitemap.xml excludes /search/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "/search/ emits noindex, nofollow",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "HTML /sitemap/ page built",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "404.html emits noindex, nofollow",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "_headers has no X-Robots-Tag noindex",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+---
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'range', label: '哪些消耗特征算轻度使用' },
+  { id: 'options', label: '三条候选路线对比' },
+  { id: 'decision', label: '拍板前的风险自查' },
+];
+
+const faqs = [
+  {
+    question: '每天 2 GB × 30 天 = 60 GB，首页为什么还高亮极速A版？',
+    answer: '因为首页默认执行“标准月付初筛”，且不擅自假定用户愿意一次性预付全年费用。在高级选项中将付款周期偏好改为“接受年付”后，系统才会单独把轻量B版列为年付可选方案。',
+  },
+  {
+    question: '每月稳稳只用 35 GB，有必要买极速A版吗？',
+    answer: '如果你不确定未来一年会不会长期使用，先花 25 元用一个月极速A版校验真实需求更稳妥；如果确定全年稳定且低于 69 GB/月，转入轻量B版能省下不少年支出。',
+  },
+];
+---
+
+<SubPageLayout
+  title="轻度用户怎么选光速云｜每月69GB以内方案分析"
+  description="针对每月预计流量在 69 GB 以内的轻度用户，拆解轻量B版年付、极速A版首月校验与一次性总量包三种真实可选方案。"
+  canonicalPath="/recommend/light-users/"
+  eyebrow="场景筛选｜轻度使用"
+  h1="轻度用户怎么选光速云（≤69 GB/月）"
+  lead="如果你平时主要查资料、回邮件、刷网页或使用文字类 AI 对话，每月流量往往不超过 69 GB。低用量反而最容易选错账期——买月付怕贵，买年付又怕偶尔超额或用不满一年。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '轻度用户选型' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '轻量B版详情', href: '/plans/light-b/' },
+    { label: '极速A版详情', href: '/plans/speed-a/' },
+    { label: '轻量B版 vs 一次性', href: '/guides/light-b-vs-one-time/' },
+    { label: '35元以内预算', href: '/prices/under-35/' },
+  ]}
+>
+  <div class="answer-first">
+    <strong>直接建议：</strong>先判断你能否接受 <strong>99 元一次付清全年</strong>：长期稳定低用量（月均 40–65 GB 且持续一年）优先看 <a href="/plans/light-b/">轻量B版</a>；只打算先试一两个月或未来可能变重度，选 <a href="/plans/speed-a/">极速A版</a>；一年只断断续续用几次，转看 <a href="/recommend/backup-onetime/">一次性总量包</a>。
+  </div>
+
+  <h2 id="range">哪些消耗特征算轻度使用</h2>
+  <p>在首页“使用场景”卡片里，“轻度使用”示例设定为 <code>2 GB/天 × 30 天 = 60 GB</code>（仅为演示参数，不代表平台用户平均值）。落实到真实生活行为里，这个量级大约对应：工作日每天处理邮件和办公网页几小时、偶尔用图文版 AI 工具辅助写作翻译、周末零星看看标清视频且不在手机上自动后台下载大型系统安装包。只要你没有高码率追剧或批量云同步习惯，基本都落在这个安全区内。</p>
+
+  <h2 id="options">三条候选路线对比</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">候选方案</th>
+          <th scope="col">首付现金</th>
+          <th scope="col">额度与节奏</th>
+          <th scope="col">更适合的情况</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="/plans/light-b/">轻量B版</a></td>
+          <td>¥99/年</td>
+          <td>69 GB/月（每 30 天刷新）</td>
+          <td>确定全年持续使用且月峰值 ≤65 GB</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/speed-a/">极速A版</a></td>
+          <td>¥25/月</td>
+          <td>168 GB/月（每 30 天刷新）</td>
+          <td>首月摸底体验或某月可能冲到 80–150 GB</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/one-time-147/">一次性套餐</a></td>
+          <td>¥147/次</td>
+          <td>共 247 GB（不按月清零）</td>
+          <td>仅节假日或出差开机，全年总耗 ≤247 GB</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="decision">拍板前的风险自查</h2>
+  <p>轻度用户最常踩的坑是看到折算月均 8.25 元就冲动买下年付，结果忽略了两件事：第一，轻量B版原资料明确注明不支持优惠打折，也不能按 8.25 元单月试买；第二，如果你恰好遇上某个月出国出差或者重装电脑拉取环境，单月用量很容易飙到 90 GB，届时 69 GB 上限就必须另行应对。花 25 元跑一个月极速A版看清自己的真实曲线，常常是更省心的起步方式。</p>
+  <p>如果你平时仅在手机和笔记本上轻度办公，并且确认自己已经连续数月没有产生大文件下载习惯，同时未来一年内预计不会改变联网频率，那么再切换到轻量B版一次性锁定全年 99 元预算就非常稳妥，既省去月月续费的心思，也能把年均开销控制到极低水平。</p>
+</SubPageLayout>

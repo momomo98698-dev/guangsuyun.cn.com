@@ -1,0 +1,114 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'cost-matrix', label: '1至3年标价总成本演化表' },
+  { id: 'idle-months', label: '加入“闲置月份”后的翻转' },
+  { id: 'switch-cost', label: '升降档切换与沉没成本' },
+  { id: 'decision-rules', label: '四条可直接套用的算账规则' },
+  { id: 'caveats', label: '长期推演的前提与风险边界' },
+];
+
+const costRows = [
+  { plan: '轻量B版（年付）', unitRule: '¥99/年 · 69 GB/月', y1: '¥99', y2: '¥198', y3: '¥297', perGbFull: '约 ¥0.120/GB（满载）', note: '一次付清全年，不参与折扣' },
+  { plan: '极速A版（月付）', unitRule: '¥25/月 · 168 GB/月', y1: '¥300', y2: '¥600', y3: '¥900', perGbFull: '约 ¥0.149/GB（满载）', note: '按需续费，停用月零支出' },
+  { plan: '流光C版（月付）', unitRule: '¥34/月 · 268 GB/月', y1: '¥408', y2: '¥816', y3: '¥1,224', perGbFull: '约 ¥0.127/GB（满载）', note: '主力缓冲档，边际加价低' },
+  { plan: '量子B版（月付）', unitRule: '¥68/月 · 568 GB/月', y1: '¥816', y2: '¥1,632', y3: '¥2,448', perGbFull: '约 ¥0.120/GB（满载）', note: '高容量月付理论单价甜点' },
+  { plan: '无界A版（月付）', unitRule: '¥138/月 · 938 GB/月', y1: '¥1,656', y2: '¥3,312', y3: '¥4,968', perGbFull: '约 ¥0.147/GB（满载）', note: '常规封顶档，非无限流量' },
+  { plan: '一次性套餐（按总量）', unitRule: '¥147/次 · 共247 GB', y1: '¥147（1份）', y2: '按耗尽补购', y3: '按耗尽补购', perGbFull: '约 ¥0.595/GB（按总量）', note: '仅适合低频，不按年自动扣费' },
+];
+
+const faqs = [
+  {
+    question: '推演三年总支出时，为什么没有把“年付折算优惠”或续费涨价算进去？',
+    answer: '因为光速云 2026-12-27 确认的源资料中，轻量B版与一次性套餐明确不支持优惠打折，其他月付套餐也未承诺未来三年固定不变价或长期折扣率。推演表只做当前核实标价的静态等比放大，避免凭空编造未核实的折扣假设。',
+  },
+  {
+    question: '如果我一年只稳定使用 4 个月，连续三年下来选极速A版还是一次性套餐更省？',
+    answer: '假设每次使用只耗掉 40 GB、三年累计 480 GB，按需买 12 个独立月份极速A版（每次停开无闲置）需 300 元，而买两份一次性套餐（共 494 GB）需 294 元，两者几乎打平但一次性方案少了反复启停的麻烦；如果单月用量冲到 120 GB，还是按需启停极速A版明显更划算。',
+  },
+  {
+    question: '轻量B版三年满载理论单价和量子B版接近，那两者能互换吗？',
+    answer: '不能。两者虽然满载每 GB 理论标价都约在 0.120 元附近，但轻量B版上限仅 69 GB/月且需全年预付锁期；量子B版上限高达 568 GB/月且按月灵活启停。它们服务的是完全不同体量的需求层级。',
+  },
+];
+---
+
+<SubPageLayout
+  title="1至3年总成本推演｜年付、月付与一次性怎么算更省"
+  description="横向推演光速云六款标准及总量产品在 1 年、2 年、3 年连续持有与间歇使用条件下的总支出、满载理论单价与沉没成本翻转点。"
+  canonicalPath="/guides/annual-vs-monthly-vs-onetime-matrix/"
+  eyebrow="专题指南｜多年总成本演练"
+  h1="1 至 3 年总成本演化推演：年付、月付与一次性矩阵"
+  lead="看单月价格容易低估长期支出，看“折算月均”又容易忽略闲置浪费。把时间轴拉长到一年、两年乃至三年，不同现金流模型的真实成本曲线会清晰得多。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '多年成本推演' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '账期规则详解', href: '/billing/' },
+    { label: '轻量B版 vs 一次性', href: '/guides/light-b-vs-one-time/' },
+    { label: '日用量对照表', href: '/guides/usage-estimation-examples/' },
+    { label: '35元以内预算筛选', href: '/prices/under-35/' },
+    { label: '60元以上预算筛选', href: '/prices/over-60/' },
+  ]}
+  ogImage="/images/og-cost-matrix.png"
+  sources={[OFFICIAL_SOURCES.rfc3339, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.brandTelegram]}
+>
+  <div class="answer-first">
+    <strong>推演核心结论：</strong>假设全年十二个月不停机连续持有，轻量B版三年累计 <strong>¥297</strong>、极速A版 <strong>¥900</strong>、流光C版 <strong>¥1,224</strong>、量子B版 <strong>¥2,448</strong>、无界A版 <strong>¥4,968</strong>。但只要每年存在超过三个月的空置期，或者单月需求波动剧烈，“按需停开月付”与“一次性总量包”就能立刻逆转标价排名。
+  </div>
+
+  <h2 id="cost-matrix">1 至 3 年标价总成本演化表</h2>
+  <div class="callout-info">
+    <strong>口径说明：</strong>本表基于 2026-12-27 核实标价做静态等比累加（月付按每年 12 个 30 天周期计，年付按每年 1 次续费计），未计入未来可能的价格变动、税费或未核实折扣；定制套餐属一对一询价产品，故不纳入标准化推演表。
+  </div>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">套餐名称</th>
+          <th scope="col">标价与额度</th>
+          <th scope="col" style="white-space:nowrap;">1年累计</th>
+          <th scope="col" style="white-space:nowrap;">2年累计</th>
+          <th scope="col" style="white-space:nowrap;">3年累计</th>
+          <th scope="col">满载理论单价</th>
+          <th scope="col">关键约束</th>
+        </tr>
+      </thead>
+      <tbody>
+        {costRows.map((r) => (
+          <tr>
+            <td><strong>{r.plan}</strong></td>
+            <td>{r.unitRule}</td>
+            <td>{r.y1}</td>
+            <td>{r.y2}</td>
+            <td>{r.y3}</td>
+            <td>{r.perGbFull}</td>
+            <td>{r.note}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="idle-months">加入“闲置月份”后的反转算账</h2>
+  <p>大多数推演表之所以误导读者，是因为默认了“一年十二个月每天都在均匀跑满流量”。现实里真正符合这个假设的人其实只占一部分，更多人面临的是学期制、项目制或者差旅驱动的波浪形曲线。一旦把闲置月份加回公式，账本就会发生有趣的变化。</p>
+  <p>假设一位研究者每年只在暑期会议和冬季写作这两个高强度窗口各用一个月，每次需要大约 130 GB。假如他嫌麻烦一直挂着极速A版自动续费，三年要掏出 900 元，其中整整 750 元都打给了空置月份；而如果他仅在这六个实际需要的月份手动单次购入极速A版，三年真实总成本骤降至 <strong>150 元</strong>，省下了整整八成以上预算。再换个场景：假设他每次出差只消耗 35 GB，三年六个窗口合计 210 GB，此时甚至连反复买六次月付（150 元）都不如直接买一份一次性套餐（147 元共 247 GB）省事，既省下 3 元又还剩 37 GB 随时备用。</p>
+
+  <h2 id="switch-cost">升降档切换与年付沉没成本</h2>
+  <p>时间轴拉长到两年和三年后，年付最大的隐藏成本其实是<strong>失去中途调整档位的自由</strong>。比如一位读者第一年确实每月稳低于 55 GB，于是果断花 99 元买了轻量B版并享受了一整年低价。到了第二年刚开年第三个月，因为换了工作需要每天开海外高清视频会议，月耗猛增到 180 GB。此时原轻量B版剩余九个月的额度既不够用，也无法保证按剩余月份比例退回差价，结果他只能再叠加一份极速A版或流光C版，相当于白白产生了额外沉没支出。</p>
+  <p>相比之下，月付组合拥有天然的“季节性换档红利”。假设你一年有九个月属于轻中度（110 GB/月）使用极速A版，三个月旺季（230 GB/月）临时切到流光C版，一年实际总花费是 <code>25 × 9 + 34 × 3 = 327 元</code>，三年 981 元——比盲目三年死守流光C版（1,224 元）净省下 243 元，同时全年没有哪一天面临断流风险。真正精明的长期预算管理，往往是<strong>“用稳定基线配低价年付，用波动部分配灵活月付”</strong>。</p>
+
+  <h2 id="decision-rules">四条可直接套用的长期算账规则</h2>
+  <ol>
+    <li><strong>连续低载且高确定性（年总耗稳定且单月 ≤ 65 GB）：</strong>直接对比连续持有轻量B版（¥99/年），这是三年尺度下绝对现金流最低的常规选项。</li>
+    <li><strong>需求仍在爬坡或波动幅度超过 50%：</strong>前三个月一律走月付摸底，哪怕暂时比折算年付贵几元，买来的真实曲线数据能防止后面两三年反复交学费。</li>
+    <li><strong>总耗极低但分散在多年偶发场景（累计 ≤ 247 GB）：</strong>将一次性套餐纳入候选，重点核对官方最新有效期限与闲置说明，别拿满载单价去否定它的灵活价值。</li>
+    <li><strong>单月需求在 300–550 GB 稳定徘徊：</strong>量子B版（¥68/月）是满载理论单价与常规月付上限的最佳交叉点，不建议轻信任何更高档位会更便宜的直觉。</li>
+  </ol>
+
+  <h2 id="caveats">长期推演的前提与风险边界</h2>
+  <p>在参考三年累积数字规划预算时，请务必保留三份清醒：第一，商业服务条款、节点配置与结算单价可能随运营成本发生变化，本站所有数据仅对应 2026-12-27 核实快照，<strong>不承诺未来三年锁价</strong>；第二，源资料未明文承诺任何周期档位的未使用额度可以跨月结转，推演时均按“当期清零不叠加”计算；第三，如果你涉及长期企业级项目或跨境运营且准备投入高于数千元的年度预算，不要仅凭自助公开页下单，请提前整理 <a href="/guides/over-limit-and-custom-checklist/">六项定制核对清单</a> 并通过官方登记渠道 <code>@XXFF555333</code> 核验最新书面条款。</p>
+</SubPageLayout>

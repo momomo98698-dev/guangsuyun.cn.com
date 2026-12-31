@@ -1,0 +1,339 @@
+{
+  "generatedOn": "2026-12-30",
+  "totalIndexablePages": 31,
+  "maxClickDepth": 1,
+  "unreachablePages": [],
+  "orphanPages": [],
+  "tierSummary": [
+    {
+      "tier": "home",
+      "count": 1,
+      "minHan": 1053,
+      "medianHan": 1053,
+      "maxHan": 1053
+    },
+    {
+      "tier": "hub",
+      "count": 4,
+      "minHan": 2277,
+      "medianHan": 2330,
+      "maxHan": 2348
+    },
+    {
+      "tier": "utility",
+      "count": 3,
+      "minHan": 498,
+      "medianHan": 634,
+      "maxHan": 948
+    },
+    {
+      "tier": "pillar",
+      "count": 1,
+      "minHan": 13261,
+      "medianHan": 13261,
+      "maxHan": 13261
+    },
+    {
+      "tier": "guide",
+      "count": 9,
+      "minHan": 920,
+      "medianHan": 1085,
+      "maxHan": 1412
+    },
+    {
+      "tier": "entity",
+      "count": 7,
+      "minHan": 660,
+      "medianHan": 748,
+      "maxHan": 875
+    },
+    {
+      "tier": "filter",
+      "count": 6,
+      "minHan": 576,
+      "medianHan": 598,
+      "maxHan": 615
+    }
+  ],
+  "pages": [
+    {
+      "pageId": "P-001",
+      "route": "/",
+      "tier": "home",
+      "clickDepth": 0,
+      "hanChars": 1053,
+      "minHan": 0,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-002",
+      "route": "/billing/",
+      "tier": "hub",
+      "clickDepth": 1,
+      "hanChars": 2277,
+      "minHan": 2200,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-003",
+      "route": "/contact/",
+      "tier": "utility",
+      "clickDepth": 1,
+      "hanChars": 634,
+      "minHan": 0,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-004",
+      "route": "/faq/",
+      "tier": "hub",
+      "clickDepth": 1,
+      "hanChars": 2320,
+      "minHan": 2200,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-005",
+      "route": "/guide/traffic-selection-pillar/",
+      "tier": "pillar",
+      "clickDepth": 1,
+      "hanChars": 13261,
+      "minHan": 10000,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-006",
+      "route": "/guides/",
+      "tier": "hub",
+      "clickDepth": 1,
+      "hanChars": 2348,
+      "minHan": 2200,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-007",
+      "route": "/guides/annual-vs-monthly-vs-onetime-matrix/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1317,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-008",
+      "route": "/guides/device-and-client-prep/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1050,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-009",
+      "route": "/guides/light-b-vs-one-time/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 920,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-010",
+      "route": "/guides/over-limit-and-custom-checklist/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1067,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-011",
+      "route": "/guides/reset-cycle-30days/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1180,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-012",
+      "route": "/guides/speed-a-vs-stream-c/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 948,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-013",
+      "route": "/guides/traffic-multiplier-math/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1321,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-014",
+      "route": "/guides/troubleshooting-quota/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1085,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-015",
+      "route": "/guides/usage-estimation-examples/",
+      "tier": "guide",
+      "clickDepth": 1,
+      "hanChars": 1412,
+      "minHan": 900,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-016",
+      "route": "/plans/",
+      "tier": "hub",
+      "clickDepth": 1,
+      "hanChars": 2330,
+      "minHan": 2200,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-017",
+      "route": "/plans/boundless-a/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 748,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-018",
+      "route": "/plans/custom/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 660,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-019",
+      "route": "/plans/light-b/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 875,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-020",
+      "route": "/plans/one-time-147/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 768,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-021",
+      "route": "/plans/quantum-b/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 743,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-022",
+      "route": "/plans/speed-a/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 748,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-023",
+      "route": "/plans/stream-c/",
+      "tier": "entity",
+      "clickDepth": 1,
+      "hanChars": 688,
+      "minHan": 500,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-024",
+      "route": "/prices/over-60/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 596,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-025",
+      "route": "/prices/under-35/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 615,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-026",
+      "route": "/privacy/",
+      "tier": "utility",
+      "clickDepth": 1,
+      "hanChars": 498,
+      "minHan": 0,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-027",
+      "route": "/recommend/backup-onetime/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 598,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-028",
+      "route": "/recommend/daily-users/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 602,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-029",
+      "route": "/recommend/heavy-users/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 585,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-030",
+      "route": "/recommend/light-users/",
+      "tier": "filter",
+      "clickDepth": 1,
+      "hanChars": 576,
+      "minHan": 550,
+      "meetsFloor": true
+    },
+    {
+      "pageId": "P-031",
+      "route": "/sitemap/",
+      "tier": "utility",
+      "clickDepth": 1,
+      "hanChars": 948,
+      "minHan": 0,
+      "meetsFloor": true
+    }
+  ]
+}

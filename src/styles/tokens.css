@@ -1,0 +1,45 @@
+:root {
+  /* Core Palette — calibrated against design/reference/homepage-approved.png */
+  --color-space-deep: #010f2d;
+  --color-space-bg: #031433;
+  --color-nav-bg: #031231;
+  --color-brand-blue: #075bde;
+  --color-brand-blue-mid: #1470f0;
+  --color-brand-blue-dark: #072962;
+  --color-ice-top: #cfe3f9;
+  --color-ice-mid: #e5f1fd;
+  --color-ice-bg: #e9f3fe;
+  --color-card-bg: #eef6fe;
+  --color-card-white: #f7fbff;
+  --color-gold: #f4c15d;
+  --color-gold-light: #ffe6a3;
+  --color-gold-deep: #d6982e;
+  --color-gold-row: #fff1cc;
+  --color-gold-border: #dfa841;
+  --color-ink-title: #081a42;
+  --color-ink-body: #1d3152;
+  --color-ink-muted: #4a6288;
+  --color-white: #ffffff;
+
+  /* Borders & Shadows */
+  --border-glass: rgba(255, 255, 255, 0.92);
+  --border-soft: rgba(154, 190, 232, 0.45);
+  --shadow-card: 0 12px 30px rgba(24, 67, 138, 0.13), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --shadow-row: 0 6px 16px rgba(26, 70, 140, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+
+  /* Radii */
+  --radius-card: 22px;
+  --radius-table: 18px;
+  --radius-bar: 12px;
+  --radius-btn: 12px;
+  --radius-faq: 14px;
+
+  /* Layout */
+  --header-height: 68px;
+  --container-max: 1120px;
+  --container-gutter: 18px;
+
+  /* Typography */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-num: "SF Pro Display", "DIN Alternate", "Inter", "PingFang SC", system-ui, sans-serif;
+}

@@ -1,0 +1,85 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'overview', label: '两档标准月付参数同框对照' },
+  { id: 'nine-yuan', label: '每月多出9元到底买了什么' },
+  { id: 'buffer', label: '用真实波动率算清安全垫' },
+  { id: 'verdict', label: '不同场景的明确站队建议' },
+];
+
+const faqs = [
+  {
+    question: '极速A版和流光C版在节点、线路和倍率上有区别吗？',
+    answer: '按 2026-12-27 确认的 V4.1.1 源资料记载，两款均标注全 IEPL、单节点标称峰值 2.5 Gbps、60+ 节点常规地区清单、全节点 1 倍计费及 7×24 专业运维，核心差异集中在价格与月度流量额度。',
+  },
+  {
+    question: '计算器刚好算出 150 GB 时，为什么推荐极速A版而不是流光C版？',
+    answer: '因为计算器的默认初筛规则是“寻找能完整覆盖需求且价格最低的标准月付档”。150 GB 距离极速A版上限 168 GB 仍有 18 GB 余量，因此优先推荐 25 元极速A版；只有超过 168 GB 时才会切至流光C版。',
+  },
+];
+---
+
+<SubPageLayout
+  title="极速A版与流光C版对比｜每月多9元多100GB值不值"
+  description="横向对比光速云极速A版（25元/168GB）与流光C版（34元/268GB）：同属全IEPL与1倍计费，深入剖析增量0.09元/GB的边际价值与缓冲策略。"
+  canonicalPath="/guides/speed-a-vs-stream-c/"
+  eyebrow="专题指南｜热门横比"
+  h1="极速A版与流光C版对比：每月多 9 元多 100 GB 值不值"
+  lead="对于日常办公与适度影音用户来说，最终二选一几乎都发生在 25 元的极速A版和 34 元的流光C版之间。两款底层标注完全一致，唯一差别就是那 9 元与 100 GB。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '极速A版vs流光C版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '极速A版详情', href: '/plans/speed-a/' },
+    { label: '流光C版详情', href: '/plans/stream-c/' },
+    { label: '日常办公选型', href: '/recommend/daily-users/' },
+    { label: '35元以内预算', href: '/prices/under-35/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.brandTelegram]}
+>
+  <div class="answer-first">
+    <strong>直接答案：</strong>只要你的实际月用量达到 <strong>168.01 GB 以上</strong>，或者长期在 <strong>150–168 GB 边缘晃动</strong>，每月多付 <strong>9 元</strong> 升级流光C版非常划算——新增 100 GB 的边际单价仅 <strong>0.09 元/GB</strong>。若月用量稳在 130 GB 以下，极速A版更省钱。
+  </div>
+
+  <h2 id="overview">两档标准月付参数同框对照</h2>
+  <div class="callout-info">
+    说明：两档套餐在 V4.1.1 源资料中共享相同的线路表述（全 IEPL、峰值 2.5 Gbps）、地区清单（60+ 节点）、倍率（1×）及 7×24 运维标注，下表聚焦真正存在差异的决策指标。
+  </div>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">差异项</th>
+          <th scope="col">极速A版（JC-001-P03）</th>
+          <th scope="col">流光C版（JC-001-P04）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>月度标价</td><td>¥25/月</td><td>¥34/月（+¥9）</td></tr>
+        <tr><td>年度 12 期总计</td><td>¥300/年（按原价算）</td><td>¥408/年（+¥108）</td></tr>
+        <tr><td>月度流量额度</td><td>168 GB/月</td><td>268 GB/月（+100 GB）</td></tr>
+        <tr><td>折合每日平均可用</td><td>约 5.60 GB/天</td><td>约 8.93 GB/天</td></tr>
+        <tr><td>满载每 GB 理论单价</td><td>约 ¥0.149 / GB</td><td>约 ¥0.127 / GB</td></tr>
+        <tr><td>新增 100 GB 增量单价</td><td>—</td><td>¥0.090 / GB</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="nine-yuan">每月多出 9 元到底买了什么</h2>
+  <p>在商业套餐设计里，商家经常靠阶梯定价引导用户往高档走。但拆开极速A版和流光C版的增量比例看，你会发现这个跳跃确实对中等用量用户非常友好：月费增加 36%（25→34），容量却暴涨近 60%（168→268）。把增量部分单独拿出来除一遍，多出的 100 GB 每 GB 只要 0.09 元，比光速云全部四款标准月付里最便宜的量子B版整体均价（0.120 元/GB）还要低一截。</p>
+  <p>换句话说，那 9 元买的不只是 100 GB 字节本身，更重要的是<strong>月底那十天的容错自由度</strong>：不必为了省几百兆流量而反复把视频画质调低到 480P，也不用在遇到临时软件大版本更新时紧张地盯着余额仪表盘。</p>
+
+  <h2 id="buffer">用真实波动率算清安全垫</h2>
+  <p>为什么我们反复建议读者看“峰值”而不是“平均值”？因为人类的网络消耗从来不是每天精准匀速的。假设你平时每天只用 4.8 GB，看起来 30 天刚好 144 GB，似乎离极速A版 168 GB 很远。但在现实中，某个周末可能一次性重装了一套开发工具（+12 GB），隔周又和家人看完了几集高清纪录片（+18 GB），整月真实消耗立刻就蹿到了 174 GB，当场击穿 168 GB 红线。</p>
+  <p>反之，如果在估算器结果上留出 15%–20% 的安全余量：<code>144 × 1.15 = 165.6 GB</code> 已经逼近临界，这时哪怕暂时选极速A版，下一个周期也值得重点监测实际消耗曲线；一旦超过 150 GB 成为常态，切去流光C版几乎不会后悔。</p>
+
+  <h2 id="verdict">不同场景的明确站队建议</h2>
+  <ul>
+    <li><strong>放心选极速A版：</strong>纯新用户首个校准月；或日常稳定消耗 70–130 GB、几乎不追剧也不常下载大文件的人。省下的 108 元/年也是实打实的现金。</li>
+    <li><strong>建议选流光C版：</strong>每天 1080P 追剧加办公混合重度使用；或估算值已经在 155–250 GB 区间内浮动、想一步到位免去月中操心的人。</li>
+  </ul>
+  <p>举一个真实的日常调整例子来帮你彻底吃下定心丸：假设某位产品经理平时用笔记本电脑写文档、开网页和查资料，月消耗大约 125 GB，他先用极速A版（25 元/月）安稳跑了四个月。第五个月因为家里新买了平板并养成晚间追剧习惯，月底前五天后台提示余额只剩 6 GB，实际总需求抬升到了约 190 GB。这时他根本不用后悔前四个月没买流光C版——前四个月省下了 36 元，从第五个月开始顺畅切换至流光C版（34 元/月）即可。由于两者同属标准月付体系、底层节点与 1 倍计费标注一致，这种“先小后大、按真实账单动态切档”的策略比第一天就盲目买高档位更加理性从容。</p>
+</SubPageLayout>

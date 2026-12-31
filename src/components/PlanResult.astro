@@ -1,0 +1,20 @@
+---
+import type { PlanMatchResult } from '../lib/plan-matcher';
+
+interface Props {
+  initialMatch: PlanMatchResult;
+}
+
+const { initialMatch } = Astro.props;
+const plan = initialMatch.matchedPlan;
+---
+
+<div class="result-bar" id="plan-result-bar" role="status" aria-live="polite">
+  <span class="result-seg" id="res-badge">{initialMatch.summaryBadge}</span>
+  <span class="result-sep" aria-hidden="true"></span>
+  <span class="result-seg result-highlight" id="res-name">{plan ? plan.displayName : initialMatch.summaryTitle}</span>
+  <span class="result-sep" id="res-sep-2" aria-hidden="true"></span>
+  <span class="result-seg result-num" id="res-traffic">{plan ? plan.trafficDisplay : '—'}</span>
+  <span class="result-sep" id="res-sep-3" aria-hidden="true"></span>
+  <span class="result-seg result-highlight result-num" id="res-price">{plan ? plan.priceDisplay : '联系站长'}</span>
+</div>

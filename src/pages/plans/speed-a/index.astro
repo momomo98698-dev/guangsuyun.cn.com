@@ -1,0 +1,87 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P03')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'default-hit', label: '为什么它是默认演示命中档' },
+  { id: 'daily-capacity', label: '168GB在日常场景里够做什么' },
+  { id: 'upgrade-border', label: '临界168GB时的升级判断' },
+  { id: 'boundary', label: '设备与计费客观边界' },
+];
+
+const faqs = [
+  {
+    question: '每天稳定用 5.6 GB，极速A版还够用吗？',
+    answer: '按 30 天计算，5.6 × 30 = 168 GB，恰好触及极速A版上限。虽然理论上刚好够用，但没有任何安全余量，只要本月遇到系统更新或额外视频浏览就会超额，建议考虑流光C版留出缓冲。',
+  },
+  {
+    question: '极速A版和轻量B版相比最大的优势是什么？',
+    answer: '极速A版首付门槛更低（仅需 25 元/月）、月额度翻倍有余（168 GB 对比 69 GB），非常适合尚不清楚自身真实消耗水平的用户做首月摸底。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云极速A版详情｜25元月付168GB额度解析"
+  description="光速云极速A版（JC-001-P03）核实详情：25元/月、168GB/月每30天自动刷新、全IEPL及1倍计费说明，分析每日用量阈值与临界升级建议。"
+  canonicalPath="/plans/speed-a/"
+  eyebrow="套餐详情｜JC-001-P03"
+  h1="光速云 · 极速A版"
+  lead="四款标准月付套餐的入门起点，月付门槛 25 元，每 30 天刷新 168 GB 额度。既适合绝大多数日常办公用户长期持有，也适合纯新用户拿来做第一个月的真实用量校准。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '极速A版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '极速A版 vs 流光C版', href: '/guides/speed-a-vs-stream-c/' },
+    { label: '日常办公选型', href: '/recommend/daily-users/' },
+    { label: '35元以内预算', href: '/prices/under-35/' },
+    { label: '返回流量计算器', href: '/#calculator' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.androidVersions]}
+  planId="JC-001-P03"
+  calcHref="/?daily=5.6&days=30#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>极速A版售价 <strong>¥25/月</strong>，提供 <strong>168 GB/月</strong>（按 30 天折合每日平均 <strong>5.6 GB</strong>），满载理论单价约 <strong>0.149 元/GB</strong>。凡是预计月用量落在 0.01–168 GB 之间的标准月付初筛需求，首页计算器均会默认高亮这一档。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>价格与账期</td><td>{plan.priceDisplay}（{plan.billingLabel}）</td></tr>
+        <tr><td>月度流量与刷新</td><td>{plan.trafficDisplay}，{plan.resetPolicy}</td></tr>
+        <tr><td>源资料流量倍率</td><td>全节点 {plan.trafficMultiplier} 倍计费</td></tr>
+        <tr><td>线路与运维描述</td><td>{plan.lineNote}；页面标注 7×24 专业运维</td></tr>
+        <tr><td>地区清单摘录</td><td>{plan.regionNote}</td></tr>
+        <tr><td>多端与设备说明</td><td>{plan.deviceLimit}</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="default-hit">为什么它是默认演示命中档</h2>
+  <p>首页智能计算器预设的演示输入为“每日 5 GB × 30 天 = 150 GB”。这个数字并非随意捏造，而是典型个人混合工作流（日常网页查询、文字对话工具、代码依赖拉取加适度在线视频）的常见参考区间。把 150 GB 放进四款常规月付阶梯里，极速A版恰好以 168 GB 完整包住需求并留下 <strong>18 GB 缓冲余量</strong>——既没有买贵造成严重浪费，也不会在月底轻易见底。</p>
+
+  <h2 id="daily-capacity">168 GB 在日常场景里够做什么</h2>
+  <p>要直观理解 168 GB 有多少，可以把它换成几类常见联网行为的粗略估算（仅供规划参考，实际消耗随码率、缓存与压缩比浮动）：如果是纯图文网页、邮件与 AI 文本对话，每日往往只消耗 0.5–1.5 GB，整月远低于 50 GB；如果叠加每天一到两小时 1080P 在线视频，加上远程桌面或网盘文档同步，每日消耗很快就会升至 4–5 GB，整月恰好落在 120–150 GB 区间，极速A版正好发挥主力作用。</p>
+  <p>相反，如果你的日常工作涉及频繁拉取几个 GB 的容器镜像、同步原始高清视频素材，或者每天长时间播放高码率 4K 影片，168 GB 往往在两周左右就会触发告警，此时不应该硬扛极速A版。</p>
+
+  <h2 id="upgrade-border">临界 168 GB 时的升级判断</h2>
+  <p>在我们的边界测试逻辑中，<code>168 GB</code> 命中极速A版，而 <code>168.01 GB</code> 会立即切换至流光C版。但在真实生活里，你的消耗不可能刚好精准停在 168.00 GB。一旦连续测算出 155–168 GB，其实就已经踏进“临界区”。此时对比下一档 <a href="/plans/stream-c/">流光C版（¥34/月，268 GB/月）</a> 会发现：只需每月多花 9 元，就能换取足足 100 GB 的额外安全垫，把突发下载导致断流的风险降到极低。完整差价推演请查阅 <a href="/guides/speed-a-vs-stream-c/">极速A版 vs 流光C版专题</a>。</p>
+
+  <h2 id="boundary">设备与计费客观边界</h2>
+  <p>源资料列举极速A版支持电脑、手机与路由器等多设备不限量同时在线，但并发公网 IP 数、账号共享许可与实时节点在线数仍须以实际服务条款为准。另请留意，标价 25 元/月不含额外优惠假设，实际续费政策以结算页面展示为准；尚未用完的额度也应按保守不结转看待。</p>
+</SubPageLayout>

@@ -1,0 +1,153 @@
+{
+  "generatedOn": "2026-12-30",
+  "environment": "local-headless-chrome-lab",
+  "fieldInpStatus": "NOT_RUN",
+  "pagesChecked": 6,
+  "failed": 0,
+  "results": [
+    {
+      "route": "/",
+      "lcpMs": 0,
+      "cls": 0,
+      "longTaskMs": 212,
+      "transferKB": 354.1,
+      "requests": 14,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    },
+    {
+      "route": "/guide/traffic-selection-pillar/",
+      "lcpMs": 628,
+      "cls": 0,
+      "longTaskMs": 325,
+      "transferKB": 112.9,
+      "requests": 6,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    },
+    {
+      "route": "/plans/",
+      "lcpMs": 536,
+      "cls": 0,
+      "longTaskMs": 223,
+      "transferKB": 76.8,
+      "requests": 6,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    },
+    {
+      "route": "/guides/usage-estimation-examples/",
+      "lcpMs": 592,
+      "cls": 0,
+      "longTaskMs": 200,
+      "transferKB": 74.4,
+      "requests": 6,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    },
+    {
+      "route": "/sitemap/",
+      "lcpMs": 464,
+      "cls": 0,
+      "longTaskMs": 157,
+      "transferKB": 79.1,
+      "requests": 6,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    },
+    {
+      "route": "/search/",
+      "lcpMs": 552,
+      "cls": 0,
+      "longTaskMs": 0,
+      "transferKB": 72.3,
+      "requests": 7,
+      "a11y": {
+        "htmlLang": "zh-CN",
+        "hasMain": true,
+        "h1Count": 1,
+        "headingSkips": 0,
+        "imgsMissingAlt": 0,
+        "unnamedButtons": 0,
+        "unlabeledInputs": 0,
+        "dupIds": 0,
+        "unsafeBlankLinks": 0,
+        "skipLink": true
+      },
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "overflowX": false,
+      "pass": true
+    }
+  ]
+}

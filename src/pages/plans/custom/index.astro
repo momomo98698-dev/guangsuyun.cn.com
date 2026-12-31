@@ -1,0 +1,86 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import brand from '../../../data/brand.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P07')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'display-only', label: '展示价与参考额度的真实含义' },
+  { id: 'why-excluded', label: '为什么强制排除出自动初筛' },
+  { id: 'listed-scenarios', label: '商家列举场景与核验边界' },
+  { id: 'inquiry-list', label: '询价前建议书面确认的事项' },
+];
+
+const faqs = [
+  {
+    question: '定制套餐是不是一定包含美国原生家宽静态 IP？',
+    answer: '源资料记载商家称提供美国原生家宽 IP、纯净静态 IP（标注非机房广播段、非 IDC 属性），其他地区 IP 类型需逐项确认。本站未执行实测，询价时请要求明确对应地区与独享条件。',
+  },
+  {
+    question: '如果我想买 1000 GB 流量，直接拍展示价 680 元可以吗？',
+    answer: '不可以这样假定。680 元/月对应的是“赠送 500 GB/月”的展示参考值，扩大流量额度、带宽保障及部署费用均需向站长单独确认报价。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云定制套餐详情｜展示价680元月500GB参考解析"
+  description="光速云定制套餐（JC-001-P07）核实档案：展示价680元/月、参考500GB/月，解释为何强制排除出自动初筛，并提供询价前必查项清单。"
+  canonicalPath="/plans/custom/"
+  eyebrow="套餐详情｜JC-001-P07"
+  h1="光速云 · 定制套餐"
+  lead="面向有特定地区 IP、高优先支持或定制带宽需求的独立询价方案。展示价 ¥680/月与 500 GB/月仅作参考，不代表标准自助月付价，亦不参与首页计算器自动推荐。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '定制套餐' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+    { label: '联系与纠错', href: '/contact/' },
+    { label: '60元以上预算', href: '/prices/over-60/' },
+    { label: '无界A版详情', href: '/plans/boundless-a/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.rfc8446, OFFICIAL_SOURCES.msWindows]}
+  planId="JC-001-P07"
+  calcHref="/?daily=40&days=30#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>定制套餐标示为 <strong>展示价 ¥680/月</strong>、含 <strong>500 GB/月</strong> 参考赠送额度，主打全 IPLC 接入、可协商配置及 1 对 1 技术支持。因核心交付参数均为“按需确认”，<strong>不参与普通月付自动初筛</strong>。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>展示价格 / 账期</td><td>{plan.priceDisplay}（最终报价以人工确认为准）</td></tr>
+        <tr><td>参考流量额度</td><td>{plan.trafficDisplay}（页面写明每月赠送参考值）</td></tr>
+        <tr><td>接入与地区说明</td><td>{plan.lineNote}；{plan.regionNote}</td></tr>
+        <tr><td>设备说明</td><td>{plan.deviceLimit}</td></tr>
+        <tr><td>待人工确认字段</td><td>刷新日期、流量倍率、带宽上限、独享 IP/带宽、超额收费、部署费与售后响应时间</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="display-only">展示价与参考额度的真实含义</h2>
+  <p>看到“680 元/月只给 500 GB”，普通个人用户往往会感到困惑——量子B版才 68 元就给 568 GB，为什么差了整整十倍？原因在于两类产品的交付标的完全不在一个维度。常规套餐卖的是<strong>共享资源池里的标准流量配额</strong>；而定制套餐针对的是商家描述中涉及跨境电商店铺运营、社媒推广、TikTok 直播、企业远程办公或内网访问等对 IP 纯净度、独立路由和一对一协助有特殊要求的场景。展示价仅起到锚定起始预算级的作用，真实合同金额会随地区稀缺度、独享与否以及总带宽要求浮动。</p>
+
+  <h2 id="why-excluded">为什么强制排除出自动初筛</h2>
+  <p>在工程校验规则中，即便你在计算器输入恰好 <code>500 GB</code>，或输入超出标准上限的 <code>1500 GB</code>，系统都<strong>严禁</strong>自动把定制套餐推出来当成“已可覆盖”。前者是为了防止用户误以为 500 GB 必须花 680 元（其实量子B版 68 元即可覆盖）；后者则是为了避免虚构“定制档包揽无限流量”的错误承诺。</p>
+
+  <h2 id="listed-scenarios">商家列举场景与核验边界</h2>
+  <p>源资料列举的定制适用场景包括跨境电商店铺管理、社媒运营、TikTok 直播、内网接入以及 ChatGPT / Claude 与流媒体访问等，但并未逐项列示 Netflix、Disney+ 的分地区实测结果，也未附带任何 IP 纯净度第三方检测报告。涉及关键业务生产环境时，务必自行在约定条件下进行验证，不要仅凭宣传文案做上线依赖。</p>
+
+  <h2 id="inquiry-list">询价前建议书面确认的事项</h2>
+  <p>如需联系站长 <a href={brand.telegramUrl} target="_blank" rel="noopener noreferrer">{brand.telegramHandle}</a> 沟通定制细节，建议一次性把目标地区、是否独享静态 IP、预估峰值带宽、刷新日、流量倍率、超额单价、部署周期及故障响应 SLA 问清楚。更完整的对照表请查阅 <a href="/guides/over-limit-and-custom-checklist/">超额与定制核对清单</a>。</p>
+</SubPageLayout>

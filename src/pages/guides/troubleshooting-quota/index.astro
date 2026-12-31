@@ -1,0 +1,71 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'six-steps', label: '纯本地六步快速排查清单' },
+  { id: 'hidden-leaks', label: '最容易偷跑流量的五类后台程序' },
+  { id: 'conn-vs-quota', label: '如何区分额度耗尽与软件异常' },
+  { id: 'privacy-safe', label: '安全排查原则（不上传凭据）' },
+];
+
+const faqs = [
+  {
+    question: '我明明没看视频，为什么两天就少了几十 GB 流量？',
+    answer: '常见元凶包括开启全局代理后系统后台自动下载更新（如 macOS/Windows 更新、游戏补丁）、云相册全量上传原图、软件安装包镜像同步，以及部分测速应用连续跑大文件测试。',
+  },
+  {
+    question: '遇到节点连不上，能把订阅链接贴给你们帮忙测吗？',
+    answer: '不能。本站不读取任何用户账号或订阅链接。请先核对剩余额度、到期时间与系统时间同步情况；若确属服务侧问题，再通过官方联系渠道反馈现象描述。',
+  },
+];
+---
+
+<SubPageLayout
+  title="流量消耗偏快与连接异常排查步骤｜本地自查清单"
+  description="不读取用户账号、不收集订阅凭据的纯本地六步排查指南：快速定位后台偷跑流量、分流误配、倍率偏差、系统时间错位与额度耗尽。"
+  canonicalPath="/guides/troubleshooting-quota/"
+  eyebrow="专题指南｜故障与排查"
+  h1="流量消耗偏快与连接异常：纯本地六步自查清单"
+  lead="觉得“流量掉得特别快”或者突然“所有页面打不开”时，先别急着怀疑套餐买错了。按这份无需账号上传的纯本地排查流程走一遍，九成以上的常见小毛病五分钟内就能定位。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '专题指南中心', href: '/guides/' }, { label: '消耗异常排查' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '倍率与计费口径', href: '/guides/traffic-multiplier-math/' },
+    { label: '30天刷新机制', href: '/guides/reset-cycle-30days/' },
+    { label: '多设备与客户端', href: '/guides/device-and-client-prep/' },
+    { label: '隐私与本地计算说明', href: '/privacy/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.rfc5905, OFFICIAL_SOURCES.rfc8446]}
+>
+  <div class="answer-first">
+    <strong>排查优先级：</strong>先查<strong>套餐余额与有效期</strong>（排除额度见底或周期未到刷新日）→ 再查<strong>代理模式是否误开全局</strong> → 再查<strong>系统/网盘后台同步</strong> → 最后查<strong>节点倍率、设备时间与旧插件冲突</strong>。全程在本地设备完成，绝不向外泄露订阅凭据。
+  </div>
+
+  <h2 id="six-steps">纯本地六步快速排查清单</h2>
+  <ol>
+    <li><strong>核对当前剩余额度与到期日：</strong>打开你的账户面板确认本期额度是否已清零、账单有没有过有效期。对于周期套餐，记住是购买日起每 30 天刷新，而不是自然月 1 号。</li>
+    <li><strong>确认是否误切到了“全局模式”：</strong>如果你日常只需要访问特定站点，却一直开着全局代理，那么国内高清视频、软件商店、网盘大文件甚至微信朋友圈缓存都会全量经过节点双向计费，一天烧掉十几 GB 一点都不奇怪。日常使用建议切回规则分流模式。</li>
+    <li><strong>打开客户端连接日志看排名前三的域名或应用：</strong>绝大多数现代桌面与移动端客户端都内置了本地流量排行面板，不需要任何外部工具就能直接看清是哪一个进程在持续上传或下载。</li>
+    <li><strong>排查是否不小心连上了高倍率节点：</strong>检查当前活跃节点的倍率标识。如果源资料未标注或某次更新后出现高倍节点，真实扣量就会成倍上升。</li>
+    <li><strong>校验系统时钟与 DNS 缓存：</strong>若表现为“有额度但连不上”，先确认电脑或手机日期时间与标准北京时间误差在几秒以内，并尝试切换 Wi-Fi / 蜂窝网络排除本地运营商路由抖动。</li>
+    <li><strong>排查多软件端口冲突：</strong>确认后台没有同时运行两个代理客户端、安全软件网页盾或互相抢占端口的浏览器扩展。</li>
+  </ol>
+
+  <h2 id="hidden-leaks">最容易偷跑流量的五类后台程序</h2>
+  <ul>
+    <li><strong>操作系统与手机应用商店自动更新：</strong>一次 macOS 或 Windows 大版本补丁可达 3–12 GB；iOS / Android 在连上 Wi-Fi 时默认静默更新数十款应用。</li>
+    <li><strong>游戏平台与 Steam/Epic 后台预载：</strong>大型游戏补丁动辄数十 GB，如果被规则误路由到代理出口，半小时就能吞光轻量B版一整月的 69 GB。</li>
+    <li><strong>云盘、NAS 与手机相册原图备份：</strong>别忘了流量是上传＋下载双向计费。手机拍完 4K 视频自动同步到云端，上传本身也会全额扣除。</li>
+    <li><strong>视频网站默认“最高画质/自动连播”：</strong>4K HDR 视频每小时消耗可达 7–15 GB，忘关标签页自动连播一晚可能掉几十 GB。</li>
+    <li><strong>频繁跑大文件测速：</strong>每次拉取高速宽带测速都会真实消耗几百 MB 到数 GB 流量，反复测十几次就能白白浪费一两周的办公预算。</li>
+  </ul>
+
+  <h2 id="conn-vs-quota">如何区分额度耗尽与软件异常</h2>
+  <p>最直观的判断办法是做“交叉对照”：在确认面板仍有充足剩余额度与有效期的情况下，如果只有某个单一网页打不开而其他站点正常，多半是分流规则、浏览器缓存或目标站自身风控；如果全部站点一起超时且更换另一个地区节点仍无效，再去排查本地网络防火墙、系统时间或旧版客户端兼容性。不要一遇到报错就立刻升级高价套餐。</p>
+
+  <h2 id="privacy-safe">安全排查原则（不上传凭据）</h2>
+  <p>排查过程中如果需要向站长或社区求助，只应提供模糊化后的现象描述（例如“macOS 14，规则模式，面板剩 80 GB，仅某单一域名超时”）。切勿截图公开带有完整订阅 Token 的 URL、个人邮箱账单或包含密码的配置文件。</p>
+</SubPageLayout>

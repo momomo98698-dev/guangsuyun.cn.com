@@ -1,0 +1,87 @@
+---
+import { OFFICIAL_SOURCES } from '../../../data/official-sources';
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+import plansJson from '../../../data/plans.json';
+import type { PlanRecord } from '../../../lib/validation';
+
+const plan = (plansJson as PlanRecord[]).find((p) => p.planId === 'JC-001-P04')!;
+
+const toc = [
+  { id: 'facts', label: '核实参数档案' },
+  { id: 'marginal-math', label: '多9元换100GB的边际算账' },
+  { id: 'sweet-spot', label: '最适合200GB上下波动人群' },
+  { id: 'when-quantum', label: '何时越过流光C版直选量子B版' },
+  { id: 'notice', label: '使用条件与核对提醒' },
+];
+
+const faqs = [
+  {
+    question: '我每个月实际只用 175 GB，选极速A版还是流光C版？',
+    answer: '175 GB 已经超过极速A版的 168 GB 月度上限，标准月付初筛会直接命中流光C版（268 GB/月，¥34/月），并额外留出 93 GB 安全余量。',
+  },
+  {
+    question: '流光C版的满载单价在四款月付里排第几？',
+    answer: '用满 268 GB 时折合每 GB 标价约 0.127 元，仅高于量子B版（约 0.120 元/GB），明显优于极速A版（约 0.149 元/GB）和无界A版（约 0.147 元/GB）。',
+  },
+];
+---
+
+<SubPageLayout
+  title="光速云流光C版详情｜34元月付268GB额度解析"
+  description="光速云流光C版（JC-001-P04）核实参数与边际价值分析：34元/月、268GB/月自动刷新，剖析每月多花9元增加100GB的甜点区间。"
+  canonicalPath="/plans/stream-c/"
+  eyebrow="套餐详情｜JC-001-P04"
+  h1="光速云 · 流光C版"
+  lead="标准月付阵营的第二阶梯，售价 ¥34/月、含 268 GB 月度额度。相比入门档仅上浮 9 元却扩容 100 GB，是月用量 170–260 GB 用户的经典“甜点缓冲档”。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '流光C版' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '极速A版 vs 流光C版', href: '/guides/speed-a-vs-stream-c/' },
+    { label: '日常办公选型', href: '/recommend/daily-users/' },
+    { label: '35元以内预算', href: '/prices/under-35/' },
+    { label: '量子B版详情', href: '/plans/quantum-b/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram, OFFICIAL_SOURCES.nistBinary, OFFICIAL_SOURCES.appleIos]}
+  planId="JC-001-P04"
+  calcHref="/?daily=8&days=30#calculator"
+>
+  <div class="answer-first">
+    <strong>一句话判断：</strong>流光C版售价 <strong>¥34/月</strong>，提供 <strong>268 GB/月</strong>（按 30 天折合每日平均约 <strong>8.93 GB</strong>），满载理论单价约 <strong>0.127 元/GB</strong>。它精准承接 <code>168.01–268 GB</code> 这一最容易因临时下载而突破入门档的黄金区间。
+  </div>
+
+  <h2 id="facts">核实参数档案</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">字段名称</th>
+          <th scope="col">已核实记录（2026-12-27）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>产品编号 / 名称</td><td>{plan.planId} / {plan.name}</td></tr>
+        <tr><td>价格与账期</td><td>{plan.priceDisplay}（{plan.billingLabel}）</td></tr>
+        <tr><td>月度流量与刷新</td><td>{plan.trafficDisplay}，{plan.resetPolicy}</td></tr>
+        <tr><td>相对入门档增量</td><td>每月 +¥9，增加 +100 GB（增量单价 ¥0.09/GB）</td></tr>
+        <tr><td>线路与运维描述</td><td>{plan.lineNote}；页面标注 7×24 专业运维</td></tr>
+        <tr><td>地区清单摘录</td><td>{plan.regionNote}</td></tr>
+        <tr><td>源资料倍率与设备</td><td>全节点 {plan.trafficMultiplier} 倍计费；不限多设备同时在线</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="marginal-math">多 9 元换 100 GB 的边际算账</h2>
+  <p>在价格阶梯设计里，流光C版是边际增量最直观的一档：从极速A版（25 元 / 168 GB）跳到流光C版（34 元 / 268 GB），价格只多了 36%，但流量额度直接膨胀了 59.5%。拆开来看，多掏的那 9 元买到的 100 GB，单价低至 <strong>0.09 元/GB</strong>——比四款套餐中任意一档的整体均价都要便宜得多。</p>
+  <p>这就是为什么我们常把流光C版称作“防焦虑保险档”。即使你的日常平均值恰好在 150–160 GB 附近晃荡，多付出不到一杯饮品的预算就能消除“月底不敢开高清视频”的心理顾虑，而且当月偶尔有大型系统升级或跨国视频会议时也能从容消化。</p>
+
+  <h2 id="sweet-spot">最适合 200 GB 上下波动人群</h2>
+  <p>若你在家里有台式机、手机、平板同时在线，白天用远程办公文档与 AI 助手辅助开发，晚间再看一到两部高清剧集，每月的真实流量往往稳定落在 190–240 GB 之间。在这个区间内，极速A版注定不够用，而直接跨到 <a href="/plans/quantum-b/">量子B版（¥68/月，568 GB）</a> 又会产生一倍的月费支出与超过三百 GB 的闲置空间。流光C版恰好卡在中间，既守住了 35 元以内的心理预算线，又把有效利用率推到高位。</p>
+
+  <h2 id="when-quantum">何时越过流光C版直选量子B版</h2>
+  <p>判断要不要跳过流光C版非常简单：看你最近两个月有没有出现过连续几天超过 10 GB/天的情况。一旦月估算值突破 <code>268 GB</code>，计算器便会自动切换至量子B版（568 GB/月，¥68/月）。此外，如果你预计本月在 250–265 GB 之间贴线运行，且后续工作负载呈上升趋势（例如即将接手视频剪辑或大文件备份），提前一步切到量子B版往往比中途补买流量更省心。</p>
+
+  <h2 id="notice">使用条件与核对提醒</h2>
+  <p>流光C版源资料同样标注 60+ 节点、全 IEPL 与全节点 1 倍计费，但该倍率为文档记载快照，实际消费仍需留意所选节点是否存在临时变动。对于需要了解 30 天刷新周期与自然月账单错位问题的读者，可延伸查阅 <a href="/guides/reset-cycle-30days/">刷新周期专题</a>。</p>
+</SubPageLayout>

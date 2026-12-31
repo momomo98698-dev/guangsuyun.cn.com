@@ -1,0 +1,64 @@
+---
+import { Image } from 'astro:assets';
+import scenarioLight from '../assets/icons/scenario-light.webp';
+import scenarioDaily from '../assets/icons/scenario-daily.webp';
+import scenarioHeavy from '../assets/icons/scenario-heavy.webp';
+import scenarios from '../data/scenarios.json';
+
+const iconMap = {
+  light: scenarioLight,
+  daily: scenarioDaily,
+  heavy: scenarioHeavy,
+} as const;
+---
+
+<section class="scenarios-section" id="scenarios" aria-labelledby="scenarios-heading">
+  <div class="container">
+    <h2 class="sr-only" id="scenarios-heading">使用场景</h2>
+    <div class="scenarios-card">
+      {scenarios.map((sc) => {
+        const iconSrc = iconMap[sc.icon as keyof typeof iconMap];
+        return (
+          <button
+            type="button"
+            class="scenario-btn"
+            data-daily={sc.dailyGB}
+            data-days={sc.days}
+            data-annual={sc.acceptsAnnual ? 'true' : 'false'}
+            aria-label={`${sc.title}（点击加载示例参数：${sc.dailyGB} GB/天 × ${sc.days} 天 = ${sc.exampleMonthlyGB} GB）`}
+            title={sc.label}
+          >
+            <Image
+              src={iconSrc}
+              alt={`${sc.title}图标`}
+              class="scenario-icon-img"
+              width={92}
+              height={82}
+              loading="eager"
+              decoding="async"
+            />
+            <span class="scenario-title">{sc.title}</span>
+            <span class="scenario-hint">示例 {sc.dailyGB}GB/天</span>
+          </button>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.scenario-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.scenario-btn').forEach((other) => other.classList.remove('is-selected'));
+      btn.classList.add('is-selected');
+      const dailyGB = Number(btn.dataset.daily ?? '5');
+      const days = Number(btn.dataset.days ?? '30');
+      const acceptsAnnual = btn.dataset.annual === 'true';
+      window.dispatchEvent(
+        new CustomEvent('gsy:load-scenario', {
+          detail: { dailyGB, days, acceptsAnnual },
+        })
+      );
+    });
+  });
+</script>

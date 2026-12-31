@@ -1,0 +1,26 @@
+{
+  "siteId": "guangsuyun-landing",
+  "brandId": "JC-001",
+  "nameZh": "光速云",
+  "nameEn": "GuangSu Cloud",
+  "domain": "guangsuyun.cn.com",
+  "canonicalUrl": "https://guangsuyun.cn.com/",
+  "slogan": "算算用量，选对套餐",
+  "designVersion": "方案D｜蓝金星环＋智能流量计算器融合旗舰版 V1.1",
+  "recordedSinceYear": 2020,
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "registerUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+  "verificationStatus": "approved",
+  "verificationSource": "project_owner",
+  "sourceVersion": "V4.1.1",
+  "confirmedOn": "2026-12-27",
+  "seo": {
+    "title": "光速云官网｜套餐价格、流量计算器与套餐选择指南",
+    "description": "光速云官方网站，查看轻量B版、极速A版、流光C版等套餐价格与流量额度，使用流量计算器估算每月需求，快速比较适合自己的套餐。",
+    "ogImage": "https://guangsuyun.cn.com/images/og-cover.png",
+    "locale": "zh_CN"
+  },
+  "dataBoundaryNote": "本站仅提供光速云已确认套餐信息展示与本地浏览器流量估算，不含登录、注册、支付或订单系统，不上传任何计算输入。",
+  "sourceNote": "套餐价格与额度数据来自项目方确认版本（2026-12-27），未另行执行测速或实时库存校验。"
+}

@@ -1,0 +1,59 @@
+---
+import { OFFICIAL_SOURCES } from '../../data/official-sources';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import ChecklistCopy from '../../components/ChecklistCopy.astro';
+import brand from '../../data/brand.json';
+
+const promoEnabled = process.env.PROMO_ENABLED !== 'false';
+
+const toc = [
+  { id: 'official-tg', label: '唯一登记站长联系方式' },
+  { id: 'when-contact', label: '哪些情况适合联系站长' },
+  { id: 'safety-tips', label: '沟通时的信息安全提醒' },
+  { id: 'register-disclosure', label: '外部注册入口说明' },
+];
+---
+
+<SubPageLayout
+  title="联系站长与资料纠错入口｜光速云官方信息页"
+  description="提供光速云官方唯一登记站长 Telegram 联系方式 @XXFF555333、定制询价核对清单与信息纠错安全提醒。"
+  canonicalPath="/contact/"
+  eyebrow="站点与合规｜联系与纠错"
+  h1="联系站长与资料纠错入口"
+  lead="本站未内置在线客服弹窗或工单表单，涉及套餐核对、超过 938 GB/月大额方案、定制套餐询价或页面数据纠错时，请通过以下唯一登记渠道沟通。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '联系与纠错' }]}
+  toc={toc}
+  pageType="WebPage"
+  relatedLinks={[
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+    { label: '隐私与本地计算说明', href: '/privacy/' },
+    { label: '套餐总览', href: '/plans/' },
+  ]}
+  sources={[OFFICIAL_SOURCES.brandTelegram]}
+>
+  <div class="answer-first">
+    <strong>唯一登记联系方式：</strong>Telegram <strong><a href={brand.telegramUrl} target="_blank" rel="noopener noreferrer">{brand.telegramHandle}</a></strong>（核对完整域名 <code>{brand.domain}</code>，谨防冒充账号）。
+  </div>
+
+  <h2 id="official-tg">唯一登记站长联系方式</h2>
+  <p>光速云信息站目前仅公开登记 <code>{brand.telegramHandle}</code> 这一个 Telegram 联系账号。点击页脚的复制图标可将账号名写入剪贴板；如果当前浏览器不支持剪贴板 API，页面也会给出明文手动复制提示。</p>
+
+  <h2 id="when-contact">哪些情况适合联系站长</h2>
+  <ul>
+    <li>预计月用量超过无界A版 938 GB/月上限，想核实是否有合适的扩容方案。</li>
+    <li>需要了解 <a href="/plans/custom/">定制套餐</a>（展示价 ¥680/月参考）对应的地区 IP 属性、带宽保障、超额收费与部署支持。</li>
+    <li>发现本站任何页面价格、额度、刷新周期或规则与实际结算页不一致，提交纠错线索。</li>
+  </ul>
+
+  <h2 id="safety-tips">沟通时的信息安全提醒</h2>
+  <p>为保护你的个人隐私和资产安全，在任何沟通中都<strong>不要</strong>发送账号登录密码、短信验证码、银行卡完整信息或私人订阅链接 URL。描述问题时只需提供套餐名称、出现差异的字段文字以及大致使用场景即可。</p>
+
+  <ChecklistCopy idPrefix="contact-inquiry-tpl" hint="填写完毕再发给站长，请不要附带登录凭据、银行卡信息或订阅链接。" />
+
+  <h2 id="register-disclosure">外部注册入口说明</h2>
+  {promoEnabled ? (
+    <p>若你已完成流量估算并打算直接前往外部注册页，可使用首屏或侧栏提供的「<a href={brand.registerUrl} target="_blank" rel="nofollow sponsored noopener noreferrer">官网注册入口</a>」。提示：含推广链接，通过该链接注册可能为本站带来佣金；页面上的所有数据展示与计算逻辑均独立运行，不因是否点击推广而改变。</p>
+  ) : (
+    <p>当前为无推广纯净构建版本，未启用任何外部推广注册链接；如需核实开通渠道或咨询大额定制方案，请直接通过上方唯一登记的站长 Telegram 账号联系确认。</p>
+  )}
+</SubPageLayout>

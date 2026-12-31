@@ -1,0 +1,84 @@
+---
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'included', label: '35元以内实际覆盖哪三款' },
+  { id: 'trap', label: '避开8.25元与25元的口径陷阱' },
+  { id: 'how-pick', label: '三档之间怎么快速落位' },
+];
+
+const faqs = [
+  {
+    question: '为什么 35 元以内预算页把 99 元/年的轻量B版也放进来？',
+    answer: '因为按月折算后轻量B版约为 8.25 元/月，属于低月均预算区间；但我们在表格和正文都明确强调实际下单需一次付清 99 元，不可按 8.25 元单月支付。',
+  },
+  {
+    question: '25 元极速A版和 34 元流光C版，差 9 元对预算党来说值不值？',
+    answer: '如果你真实月耗在 150 GB 以上，非常值——多 9 元直接换来 100 GB 增量空间（0.09 元/GB）；如果长期不到 130 GB，守住 25 元极速A版更精简。',
+  },
+];
+---
+
+<SubPageLayout
+  title="35元以内光速云套餐对照｜年付折算与月付区别"
+  description="汇总光速云月度预算在 35 元以内的全部真实选择：轻量B版（年付99元折算8.25元）、极速A版（25元/月）与流光C版（34元/月）。"
+  canonicalPath="/prices/under-35/"
+  eyebrow="预算筛选｜≤35元/月"
+  h1="每月预算 35 元以内：光速云套餐对照"
+  lead="对于把日常网络预算控制在 35 元/月以内的个人读者，光速云有两款无需长期绑定的标准月付，外加一款需一次付清全年但折算月均较低的年付轻量档。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '35元以内预算' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '账期规则详解', href: '/billing/' },
+    { label: '极速A版 vs 流光C版', href: '/guides/speed-a-vs-stream-c/' },
+    { label: '轻度用户选型', href: '/recommend/light-users/' },
+    { label: '60元以上预算', href: '/prices/over-60/' },
+  ]}
+>
+  <div class="answer-first">
+    <strong>直接对比：</strong>仅接受当月小额支出选 <a href="/plans/speed-a/">极速A版（¥25/月，168 GB）</a> 或 <a href="/plans/stream-c/">流光C版（¥34/月，268 GB）</a>；愿意一次付清 99 元换全年 69 GB/月且确定低用量，再考虑 <a href="/plans/light-b/">轻量B版</a>。
+  </div>
+
+  <h2 id="included">35 元以内实际覆盖哪三款</h2>
+  <div class="data-table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">套餐名称</th>
+          <th scope="col">实际当期首付</th>
+          <th scope="col">月均口径参考</th>
+          <th scope="col">月额度与刷新</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="/plans/light-b/">轻量B版</a></td>
+          <td>¥99（年付一次付清）</td>
+          <td>约 ¥8.25（不可月付）</td>
+          <td>69 GB/月，每 30 天刷新</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/speed-a/">极速A版</a></td>
+          <td>¥25（月付）</td>
+          <td>¥25.00</td>
+          <td>168 GB/月，每 30 天刷新</td>
+        </tr>
+        <tr>
+          <td><a href="/plans/stream-c/">流光C版</a></td>
+          <td>¥34（月付）</td>
+          <td>¥34.00</td>
+          <td>268 GB/月，每 30 天刷新</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="trap">避开 8.25 元与 25 元的口径陷阱</h2>
+  <p>预算筛选页面最容易给人造成“8.25 元就能开通体验”的错觉，这里必须再做一次硬提醒：想用最低现金成本上手验证线路与兼容性，最低门槛依然是 <strong>极速A版的 25 元</strong>，而不是轻量B版的折算月均 8.25 元。同时请留意轻量B版不支持优惠打折，且标注的是全 IPLC 接入，与极速A版/流光C版的全 IEPL 接入表述不同。</p>
+
+  <h2 id="how-pick">三档之间怎么快速落位</h2>
+  <p>按你的预算弹性与用量上限对号入座即可：如果每月只用 50 GB 左右且认准全年长期持有，轻量B版把年总成本压在 99 元极具竞争力；如果你希望每月花得少又能保留随时调整的自由，选 25 元极速A版；而当实际消耗攀升至 160–250 GB 时，把预算稍微从 25 元上调至 34 元（流光C版）即可一次性买足安全垫。</p>
+  <p>很多精打细算的读者还会问：“同样花 35 元以下预算，能不能把两期轻量B版的想法拆成半年试用？”答案是否定的，因为轻量B版属于整年一次性结算的特殊套餐，也不参与其他折扣。所以真正合理的起步策略是看你的信息确定度——对自己的真实月耗和兼容性有九成把握且确定长期低于 69 GB，直接考虑轻量B版锁定低年度支出；只要心里还有一丝不确定，先从 25 元极速A版跑满一个完整 30 天周期，拿真实消耗数字做下一步决策最稳当。如果你属于断断续续偶尔出差的类型，预算维度反而不能只盯“每月 35 元”，建议同步参照 <a href="/recommend/backup-onetime/">一次性总量包评估页</a> 用全年总现金支出再算一遍账。</p>
+</SubPageLayout>

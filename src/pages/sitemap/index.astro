@@ -1,0 +1,127 @@
+---
+import { OFFICIAL_SOURCES } from '../../data/official-sources';
+import SubPageLayout from '../../layouts/SubPageLayout.astro';
+import { DIRECTORY_GROUPS, SITE_PAGES } from '../../data/site-nav';
+
+const tierLabelMap: Record<string, string> = {
+  home: '首页工具',
+  pillar: '万字支柱',
+  hub: '核心枢纽',
+  guide: '专题指南',
+  filter: '筛选选型',
+  entity: '套餐实体',
+  utility: '站点合规',
+};
+
+const indexablePages = SITE_PAGES.filter((p) => p.indexable);
+const totalIndexable = indexablePages.length;
+const toc = [
+  ...DIRECTORY_GROUPS.map((grp) => ({ id: `sm-${grp.key}`, label: grp.label })),
+  { id: 'system-entries', label: '辅助系统入口说明' },
+];
+
+const faqs = [
+  {
+    question: 'HTML 网站地图和 sitemap.xml 有什么区别？',
+    answer: 'HTML 网站地图面向真人读者，按核心枢纽、七款套餐、场景筛选、专题指南与站点合规分组浏览；sitemap.xml 面向搜索引擎抓取器，列出所有可索引规范 URL 及其更新日期。',
+  },
+  {
+    question: '为什么站内搜索页和 404 页没有出现在网站地图中？',
+    answer: '站内搜索页（/search/）与错误提示页（/404.html）属于辅助系统页面，已明确标注 noindex, nofollow，避免将动态查询空页或报错页混入规范索引集合。',
+  },
+];
+---
+
+<SubPageLayout
+  title="HTML网站地图｜光速云全站页面索引"
+  description="光速云（JC-001）完整 HTML 网站地图，集中呈现全部 31 个可索引规范页面，涵盖流量计算器、万字选型支柱、七款套餐详情、筛选指南与合规入口。"
+  canonicalPath="/sitemap/"
+  eyebrow="站点导航｜全站索引目录"
+  h1="HTML 网站地图"
+  lead={`集中收录光速云全站 ${totalIndexable} 个可索引规范页面。无论你是想直接定位某一款套餐参数、对比多年总成本，还是排查流量消耗异常，都可以从下方分组目录一键抵达。`}
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: 'HTML 网站地图' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="CollectionPage"
+  relatedLinks={[
+    { label: '返回流量计算器', href: '/#calculator' },
+    { label: '站内全文检索', href: '/search/' },
+    { label: '万字选型支柱指南', href: '/guide/traffic-selection-pillar/' },
+    { label: '套餐总览', href: '/plans/' },
+  ]}
+  ogImage="/images/og-sitemap.png"
+  sources={[OFFICIAL_SOURCES.googleSitemaps, OFFICIAL_SOURCES.bingSitemaps, OFFICIAL_SOURCES.rfc9309]}
+>
+  <div class="answer-first">
+    <strong>导航速览：</strong>本页按业务任务分为五大板块，总计 <strong>{totalIndexable}</strong> 个可索引规范 URL；机器可读清单同步输出在 <a href="/sitemap.xml">sitemap.xml</a>，按关键词模糊检索请前往 <a href="/search/">站内全文检索</a>。
+  </div>
+
+  {DIRECTORY_GROUPS.map((grp) => {
+    const items = indexablePages.filter((p) => p.group === grp.key);
+    return (
+      <section aria-labelledby={`sm-${grp.key}`} style="margin-block-end:26px;">
+        <h2 id={`sm-${grp.key}`}>{grp.label}（{items.length} 页）</h2>
+        <ul class="sitemap-grid">
+          {items.map((item) => (
+            <li class="sitemap-item">
+              <a class="sitemap-link" href={item.url}>{item.title}</a>
+              <div class="sitemap-meta">
+                <span>{tierLabelMap[item.tier] ?? item.tier}</span>
+                <code>{item.url}</code>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+
+  <style>
+    .sitemap-grid {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+    }
+    .sitemap-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #ffffff;
+      border: 1px solid rgba(154, 190, 232, 0.55);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .sitemap-link {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--color-brand-blue);
+      text-decoration: none;
+    }
+    .sitemap-link:hover {
+      text-decoration: underline;
+    }
+    .sitemap-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      font-size: 12px;
+      color: #4f6a94;
+    }
+    .sitemap-meta code {
+      font-size: 11.5px;
+      word-break: break-all;
+    }
+  </style>
+
+  <h2 id="system-entries">辅助系统入口说明</h2>
+  <p>以下两个页面不在可索引清单中，但在日常查阅与异常处理时仍可直接访问：</p>
+  <ul>
+    <li><a href="/search/">站内全文检索（/search/）</a>：基于本地静态 Pagefind 索引执行中文分词查询，零数据上传，默认标注 <code>noindex, nofollow</code>。</li>
+    <li><code>/404.html</code>：未匹配路径时展示的友好回退页面，提供返回首页与联系站长入口，默认标注 <code>noindex, nofollow</code>。</li>
+  </ul>
+</SubPageLayout>

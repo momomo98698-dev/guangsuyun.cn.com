@@ -1,0 +1,53 @@
+---
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'tiers', label: '中高与重度流量档位边界' },
+  { id: 'cost-tip', label: '先排查分流再决定升无界A版' },
+  { id: 'over-cap', label: '超过938GB的合规处理方式' },
+];
+
+const faqs = [
+  {
+    question: '每天 18 GB × 30 天 = 540 GB，为什么首选量子B版？',
+    answer: '540 GB 恰好落在量子B版 568 GB 上限以内，月付只需 68 元且满载单价是四款常规月付里最低的；只有突破 568 GB 后才需升级至无界A版。',
+  },
+  {
+    question: '高流量场景下，定制套餐能不能替代无界A版省钱？',
+    answer: '不能。定制套餐展示价为 680 元/月（参考 500 GB/月），主要针对专属线路与 IP 属性需求，单看流量规模价格远高于无界A版（138 元/月，938 GB/月）。',
+  },
+];
+---
+
+<SubPageLayout
+  title="大流量用户怎么选光速云｜268至938GB档位解析"
+  description="覆盖 268 至 938 GB/月甚至超过 938 GB 的重度流量用户，对比量子B版、无界A版上限边界及分流省量自查技巧。"
+  canonicalPath="/recommend/heavy-users/"
+  eyebrow="场景筛选｜大流量需求"
+  h1="大流量用户怎么选光速云（268–938 GB/月）"
+  lead="当你每天需要消耗 10 GB 到 30 GB 左右，比如频繁拉取大体积研发镜像、高频播放 4K 流媒体或家用多端重度同步时，选档重心会从“省几块钱”转向“控制单位成本与守住封顶上限”。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '大流量选型' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '量子B版详情', href: '/plans/quantum-b/' },
+    { label: '无界A版详情', href: '/plans/boundless-a/' },
+    { label: '超额与定制核对清单', href: '/guides/over-limit-and-custom-checklist/' },
+    { label: '消耗异常排查', href: '/guides/troubleshooting-quota/' },
+  ]}
+>
+  <div class="answer-first">
+    <strong>直接建议：</strong>预计月需求在 <strong>268.01–568 GB</strong> 时选 <a href="/plans/quantum-b/">量子B版（¥68/月）</a>；落在 <strong>568.01–938 GB</strong> 时选 <a href="/plans/boundless-a/">无界A版（¥138/月）</a>；若长期超过 <strong>938 GB/月</strong>，标准月付已无法覆盖，请先排查代理规则再联系站长咨询。
+  </div>
+
+  <h2 id="tiers">中高与重度流量档位边界</h2>
+  <p>首页“大流量需求”演示卡采用的示例参数是 <code>18 GB/天 × 30 天 = 540 GB</code>，正好压在量子B版 568 GB 的安全线之内。一旦日均值抬升到 19 GB 以上（月总超 568 GB），就会正式跨越到无界A版（938 GB/月，折合日均约 31.27 GB）。务必牢记：两档产品均为“固定月额度每 30 天自动刷新”，名字里带着“无界”也不意味着无限量。</p>
+
+  <h2 id="cost-tip">先排查分流再决定升无界A版</h2>
+  <p>量子B版与无界A版之间存在整整 <strong>70 元/月</strong> 的价格跳跃（68 元→138 元）。如果估算出的用量仅仅是 590 GB 或 610 GB，先别急着多掏一倍月费。很多时候那多出来的三五十 GB 源自系统后台更新、云相册全量备份、国内视频网站或本地网盘误走了代理通道。照着 <a href="/guides/troubleshooting-quota/">消耗异常排查清单</a> 检查一次规则分流，通常能省下大量无意义的跑量。</p>
+
+  <h2 id="over-cap">超过 938 GB 的合规处理方式</h2>
+  <p>当你确认过去 30 天净业务刚需已经突破 938 GB（例如持续上传高清剪辑工程或小型团队多端重度办公），计算器不会糊弄性地把定制套餐标为“已覆盖”。请先整理好预估峰值流量、所需地区和并发设备说明，参照 <a href="/guides/over-limit-and-custom-checklist/">超额与定制核对清单</a> 联系站长 <code>@XXFF555333</code> 核实可行方案与真实报价。</p>
+  <p>在日常运维大流量工作流时，建议给主工作站单独记录一份按周统计的流量消耗小账本。只要能看清哪几类项目吃掉了七成以上的带宽，后续无论是控制预算还是跟站长核对扩容额度，都会更有底气和依据。</p>
+</SubPageLayout>

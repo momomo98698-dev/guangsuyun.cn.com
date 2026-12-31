@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" width="96" height="64" fill="none">
+  <defs>
+    <linearGradient id="cloudGrad" x1="18" y1="10" x2="74" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38b6ff"/>
+      <stop offset="48%" stop-color="#0d63eb"/>
+      <stop offset="100%" stop-color="#072b78"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="8" y1="46" x2="88" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d89b32"/>
+      <stop offset="45%" stop-color="#ffe6a3"/>
+      <stop offset="100%" stop-color="#f4c15d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="48" cy="34" rx="40" ry="12" transform="rotate(-17 48 34)" stroke="url(#goldRing)" stroke-width="3.2" opacity="0.65"/>
+  <path d="M28 49h40c9 0 16-6.3 16-14.2 0-7.2-5.7-13.2-13.2-14.1C68.6 12.6 60.4 7 50.6 7 39.7 7 30.6 14 28.1 23.6 20 24.4 13.5 30.3 13.5 37.5 13.5 44.1 19.9 49 28 49Z" fill="url(#cloudGrad)" stroke="#70d1ff" stroke-width="1.8"/>
+  <path d="M84 22c3.5 1.8 4.4 5.2-1 9.5-7.4 5.9-22.5 12-38.5 14.3-17.2 2.4-30.2.8-32.7-3.4" stroke="url(#goldRing)" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

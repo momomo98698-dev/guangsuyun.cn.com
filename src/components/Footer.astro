@@ -1,0 +1,113 @@
+---
+import { Image } from 'astro:assets';
+import footerWave from '../assets/backgrounds/footer-wave-bg.webp';
+import logoMark from '../assets/logo/logo-mark.webp';
+import SiteDirectory from './SiteDirectory.astro';
+import brand from '../data/brand.json';
+---
+
+<footer class="site-footer" id="contact">
+  <div class="footer-bg-layer" aria-hidden="true">
+    <Image
+      src={footerWave}
+      alt=""
+      class="footer-wave-img"
+      width={1556}
+      height={310}
+      loading="eager"
+      decoding="sync"
+    />
+  </div>
+  <div class="footer-gold-shimmer" aria-hidden="true"></div>
+
+  <div class="container footer-inner">
+    <a class="footer-brand" href="#top" aria-label={`返回 ${brand.nameZh} 顶部`}>
+      <Image
+        src={logoMark}
+        alt="光速云蓝金星环标识"
+        class="footer-logo-img"
+        width={74}
+        height={46}
+        loading="lazy"
+        decoding="async"
+      />
+      <span>
+        <span class="footer-brand-name" style="display:block;">{brand.nameZh}</span>
+        <span class="footer-brand-domain" style="display:block;">{brand.domain}</span>
+      </span>
+    </a>
+
+    <div class="footer-divider" aria-hidden="true"></div>
+
+    <div class="footer-contact">
+      <span>站长联系</span>
+      <a
+        class="footer-tg-link"
+        href={brand.telegramUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {brand.telegramHandle}
+      </a>
+      <button
+        type="button"
+        class="copy-btn"
+        id="copy-contact-btn"
+        data-copy-text={brand.telegramHandle}
+        aria-label={`复制站长联系方式 ${brand.telegramHandle}`}
+        title={`复制 ${brand.telegramHandle}`}
+      >
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="9" y="9" width="13" height="13" rx="2" />
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+        </svg>
+      </button>
+      <div class="copy-status" id="copy-status" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <p class="footer-meta">数据核实日期：{brand.confirmedOn} · 本地计算无上传 · 不含登录与支付</p>
+</footer>
+
+<SiteDirectory />
+
+<div class="mobile-quick-bar" id="mobile-quick-bar" aria-label="快捷操作">
+  <span>站长联系 {brand.telegramHandle}</span>
+  <a href={brand.telegramUrl} target="_blank" rel="noopener noreferrer">联系站长</a>
+</div>
+
+<script>
+  const quickBar = document.getElementById('mobile-quick-bar');
+  if (quickBar) {
+    const syncQuickBar = () => {
+      quickBar.classList.toggle('is-visible', window.scrollY > 360);
+    };
+    window.addEventListener('scroll', syncQuickBar, { passive: true });
+    syncQuickBar();
+  }
+
+  const copyBtn = document.getElementById('copy-contact-btn') as HTMLButtonElement | null;
+  const copyStatus = document.getElementById('copy-status');
+
+  copyBtn?.addEventListener('click', async () => {
+    const text = copyBtn.dataset.copyText ?? '@XXFF555333';
+    let copied = false;
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        copied = true;
+      } catch {
+        copied = false;
+      }
+    }
+
+    if (copyStatus) {
+      copyStatus.textContent = copied
+        ? `已复制：${text}`
+        : `请手动复制：${text}`;
+      window.setTimeout(() => {
+        if (copyStatus) copyStatus.textContent = '';
+      }, 3200);
+    }
+  });
+</script>

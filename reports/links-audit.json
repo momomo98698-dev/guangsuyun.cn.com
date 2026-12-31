@@ -1,0 +1,23 @@
+{
+  "targetDir": "dist-no-promo",
+  "pagesScanned": 33,
+  "internalChecked": 1785,
+  "externalChecked": 140,
+  "uniqueExternalCount": 13,
+  "uniqueExternal": [
+    "https://developer.android.com/about/versions",
+    "https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+    "https://learn.microsoft.com/en-us/windows/release-health/",
+    "https://physics.nist.gov/cuu/Units/binary.html",
+    "https://support.apple.com/en-us/104985",
+    "https://support.apple.com/zh-cn/guide/mac-help/welcome/mac",
+    "https://t.me/XXFF555333",
+    "https://www.bing.com/webmasters/help/sitemaps-3b5cf6ed",
+    "https://www.rfc-editor.org/info/rfc3339/",
+    "https://www.rfc-editor.org/info/rfc5905/",
+    "https://www.rfc-editor.org/info/rfc8446/",
+    "https://www.rfc-editor.org/info/rfc9309/"
+  ],
+  "errors": []
+}

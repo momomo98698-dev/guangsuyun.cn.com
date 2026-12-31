@@ -1,0 +1,53 @@
+---
+import SubPageLayout from '../../../layouts/SubPageLayout.astro';
+
+const toc = [
+  { id: 'profile', label: '69至268GB典型使用画像' },
+  { id: 'split-point', label: '168GB分水岭怎么判断' },
+  { id: 'budget-view', label: '月度支出与安全缓冲权衡' },
+];
+
+const faqs = [
+  {
+    question: '平时 130 GB 左右，偶尔看剧冲到 180 GB，应该直接选流光C版吗？',
+    answer: '建议优先关注流光C版（34 元/月，268 GB/月）。因为多出的 9 元能换回 100 GB 增量空间，避免在出现追剧高峰的那一个月被迫贴线断流。',
+  },
+  {
+    question: '日常用户有没有必要跳过流光C版直接买量子B版？',
+    answer: '只要你的峰值很少超过 250 GB，就没有必要跳过。直接买 68 元量子B版会多出一倍固定支出，并带来超过三百 GB 的闲置月额度。',
+  },
+];
+---
+
+<SubPageLayout
+  title="日常用户怎么选光速云｜69至268GB月付对比"
+  description="覆盖 69 至 268 GB/月日常办公与影音用户，深度对比极速A版（25元/168GB）与流光C版（34元/268GB）的缓冲策略与差价取舍。"
+  canonicalPath="/recommend/daily-users/"
+  eyebrow="场景筛选｜日常使用"
+  h1="日常办公与影音用户怎么选（69–268 GB/月）"
+  lead="这是绝大多数个人主力的真实区间：白天办公查询与多端协作，晚间适度影音娱乐。你不需要纠结年付或定制，只需要在极速A版与流光C版两档标准月付之间找到平衡。"
+  breadcrumbs={[{ label: '首页', href: '/' }, { label: '套餐总览', href: '/plans/' }, { label: '日常办公选型' }]}
+  toc={toc}
+  faqs={faqs}
+  pageType="Article"
+  relatedLinks={[
+    { label: '极速A版详情', href: '/plans/speed-a/' },
+    { label: '流光C版详情', href: '/plans/stream-c/' },
+    { label: '极速A版 vs 流光C版', href: '/guides/speed-a-vs-stream-c/' },
+    { label: '返回流量计算器', href: '/#calculator' },
+  ]}
+>
+  <div class="answer-first">
+    <strong>直接建议：</strong>月用量稳稳控制在 <strong>145 GB 以内</strong>，选 <a href="/plans/speed-a/">极速A版（¥25/月，168 GB/月）</a> 性价比最高；月用量经常在 <strong>150–250 GB</strong> 之间徘徊，直接加 9 元上 <a href="/plans/stream-c/">流光C版（¥34/月，268 GB/月）</a> 更稳妥。
+  </div>
+
+  <h2 id="profile">69 至 268 GB 典型使用画像</h2>
+  <p>当你同时在电脑与手机上保持连接，日常使用代码托管、在线会议、资料检索、中高频云端文档同步，并穿插每天一到两个小时的 1080P 流媒体播放时，流量就会稳稳越过轻量B版 69 GB 的天花板，进入极速A版和流光C版的主战场。首页“日常使用”场景卡给出的 <code>5 GB/天 × 30 天 = 150 GB</code> 正是落在这个核心带上。</p>
+
+  <h2 id="split-point">168 GB 分水岭怎么判断</h2>
+  <p>在数学计算上，<code>168 GB</code> 对应每天 <code>5.6 GB</code>。如果你平时每天只看半小时高清视频、其余都是办公文字，那么极速A版已经足够富余，甚至每月还会剩三四十 GB。相反，一旦你习惯在晚间连看两集高码率电视剧，或者隔几天就要拉取一两个 GB 的软件更新与设计素材，日均值很容易跳到 6–8 GB，整月轻松突破 180 GB，此时流光C版就是更舒服的起点。</p>
+
+  <h2 id="budget-view">月度支出与安全缓冲权衡</h2>
+  <p>极速A版全年 12 期总花费约 300 元，流光C版全年 12 期总花费约 408 元，相差 108 元，折合每个月仅多出 9 元却多了 1,200 GB/年的总额度空间。对于长期需要稳定办公不中断的用户来说，如果你的预测值在 150–168 GB 贴线摇摆，留出至少 15% 的弹性余量通常比卡着上限省 9 元更符合日常体验。更细的逐项账本拆解见 <a href="/guides/speed-a-vs-stream-c/">极速A版与流光C版对比专题</a>。</p>
+  <p>此外，日常用户记得每隔一两个周期核对一次手机和电脑的客户端模式，确认没有长时间忘在全局代理状态下。这样即便遇到临时需要更新软件或观看高清教程的月份，也能把每一分预算都花在刀刃上。</p>
+</SubPageLayout>
